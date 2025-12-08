@@ -18,7 +18,7 @@ struct JlG4JLRunAction: public Wrapper {
 
   JlG4JLRunAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLRunAction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:202:7
+    // defined in cpp/Geant4Wrap.h:205:7
     jlcxx::TypeWrapper<G4JLRunAction>  t = jlModule.add_type<G4JLRunAction>("G4JLRunAction",
       jlcxx::julia_base_type<G4UserRunAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLRunAction>>(new jlcxx::TypeWrapper<G4JLRunAction>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlG4JLRunAction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLRunAction::G4JLRunAction(runaction_f, void *, runaction_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:204:5
+    // defined in cpp/Geant4Wrap.h:207:5
     t.constructor<runaction_f>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("begin")    );
     t.constructor<runaction_f, void *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("begin"), jlcxx::arg("begin_d")    );
     t.constructor<runaction_f, void *, runaction_f>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("begin"), jlcxx::arg("begin_d"), jlcxx::arg("end")    );
@@ -38,13 +38,13 @@ struct JlG4JLRunAction: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4JLRunAction::BeginOfRunAction(const G4Run *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLRunAction::BeginOfRunAction(const G4Run *)
-    // defined in cpp/Geant4Wrap.h:208:18
+    // defined in cpp/Geant4Wrap.h:211:18
     t.method("BeginOfRunAction", [](G4JLRunAction& a, const G4Run * arg0)->void { a.BeginOfRunAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("run"));
     t.method("BeginOfRunAction", [](G4JLRunAction* a, const G4Run * arg0)->void { a->BeginOfRunAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("run"));
 
     DEBUG_MSG("Adding wrapper for void G4JLRunAction::EndOfRunAction(const G4Run *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLRunAction::EndOfRunAction(const G4Run *)
-    // defined in cpp/Geant4Wrap.h:209:20
+    // defined in cpp/Geant4Wrap.h:212:20
     t.method("EndOfRunAction", [](G4JLRunAction& a, const G4Run * arg0)->void { a.EndOfRunAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("run"));
     t.method("EndOfRunAction", [](G4JLRunAction* a, const G4Run * arg0)->void { a->EndOfRunAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("run"));
   }

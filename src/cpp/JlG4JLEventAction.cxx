@@ -18,7 +18,7 @@ struct JlG4JLEventAction: public Wrapper {
 
   JlG4JLEventAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLEventAction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:219:7
+    // defined in cpp/Geant4Wrap.h:222:7
     jlcxx::TypeWrapper<G4JLEventAction>  t = jlModule.add_type<G4JLEventAction>("G4JLEventAction",
       jlcxx::julia_base_type<G4UserEventAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLEventAction>>(new jlcxx::TypeWrapper<G4JLEventAction>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlG4JLEventAction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLEventAction::G4JLEventAction(eventaction_f, void *, eventaction_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:221:5
+    // defined in cpp/Geant4Wrap.h:224:5
     t.constructor<eventaction_f>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("begin")    );
     t.constructor<eventaction_f, void *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("begin"), jlcxx::arg("begin_d")    );
     t.constructor<eventaction_f, void *, eventaction_f>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("begin"), jlcxx::arg("begin_d"), jlcxx::arg("end")    );
@@ -38,13 +38,13 @@ struct JlG4JLEventAction: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4JLEventAction::BeginOfEventAction(const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLEventAction::BeginOfEventAction(const G4Event *)
-    // defined in cpp/Geant4Wrap.h:225:18
+    // defined in cpp/Geant4Wrap.h:228:18
     t.method("BeginOfEventAction", [](G4JLEventAction& a, const G4Event * arg0)->void { a.BeginOfEventAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
     t.method("BeginOfEventAction", [](G4JLEventAction* a, const G4Event * arg0)->void { a->BeginOfEventAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
 
     DEBUG_MSG("Adding wrapper for void G4JLEventAction::EndOfEventAction(const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLEventAction::EndOfEventAction(const G4Event *)
-    // defined in cpp/Geant4Wrap.h:226:20
+    // defined in cpp/Geant4Wrap.h:229:20
     t.method("EndOfEventAction", [](G4JLEventAction& a, const G4Event * arg0)->void { a.EndOfEventAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
     t.method("EndOfEventAction", [](G4JLEventAction* a, const G4Event * arg0)->void { a->EndOfEventAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
   }

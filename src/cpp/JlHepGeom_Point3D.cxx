@@ -32,7 +32,7 @@ struct JlHepGeom_Point3D: public Wrapper {
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<HepGeom::Point3D<double>>(t37_decl_methods);
+    t.apply<HepGeom::Point3D<float>, HepGeom::Point3D<double>>(t37_decl_methods);
   }
 
   void add_methods() const{

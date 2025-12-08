@@ -9,6 +9,7 @@
 namespace jlcxx {
   template<> struct IsMirroredType<G4Polyhedron> : std::false_type { };
   template<> struct DefaultConstructible<G4Polyhedron> : std::false_type { };
+template<> struct SuperType<G4Polyhedron> { typedef HepPolyhedron type; };
 }
 
 // Class generating the wrapper for type G4Polyhedron
@@ -18,13 +19,43 @@ struct JlG4Polyhedron: public Wrapper {
   JlG4Polyhedron(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4Polyhedron (" __HERE__ ")");
     // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:132:7
-    jlcxx::TypeWrapper<G4Polyhedron>  t = jlModule.add_type<G4Polyhedron>("G4Polyhedron");
+    jlcxx::TypeWrapper<G4Polyhedron>  t = jlModule.add_type<G4Polyhedron>("G4Polyhedron",
+      jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4Polyhedron>>(new jlcxx::TypeWrapper<G4Polyhedron>(jlModule, t));
   }
 
   void add_methods() const{
     auto& t = *type_;
     t.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
+
+
+    DEBUG_MSG("Adding wrapper for void G4Polyhedron::G4Polyhedron(G4int, G4int) (" __HERE__ ")");
+    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:138:3
+    t.constructor<G4int, G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("Nvert"), jlcxx::arg("Nface")    );
+
+
+    DEBUG_MSG("Adding wrapper for void G4Polyhedron::G4Polyhedron(const HepPolyhedron &) (" __HERE__ ")");
+    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:139:3
+    t.constructor<const HepPolyhedron &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("from")    );
+
+
+    DEBUG_MSG("Adding wrapper for void G4Polyhedron::G4Polyhedron(const G4Polyhedron &) (" __HERE__ ")");
+    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:142:3
+    t.constructor<const G4Polyhedron &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("from")    );
+
+
+    DEBUG_MSG("Adding wrapper for G4Polyhedron & G4Polyhedron::operator=(const G4Polyhedron &) (" __HERE__ ")");
+    // signature to use in the veto list: G4Polyhedron & G4Polyhedron::operator=(const G4Polyhedron &)
+    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:146:18
+    t.method("assign", [](G4Polyhedron& a, const G4Polyhedron & arg0)->G4Polyhedron & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("from"));
+    t.method("assign", [](G4Polyhedron* a, const G4Polyhedron & arg0)->G4Polyhedron & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("from"));
+
+
+    DEBUG_MSG("Adding wrapper for G4int G4Polyhedron::GetNumberOfRotationStepsAtTimeOfCreation() (" __HERE__ ")");
+    // signature to use in the veto list: G4int G4Polyhedron::GetNumberOfRotationStepsAtTimeOfCreation()
+    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:152:9
+    t.method("GetNumberOfRotationStepsAtTimeOfCreation", [](G4Polyhedron const& a)->G4int { return a.GetNumberOfRotationStepsAtTimeOfCreation(); }, jlcxx::arg("this"));
+    t.method("GetNumberOfRotationStepsAtTimeOfCreation", [](G4Polyhedron const* a)->G4int { return a->GetNumberOfRotationStepsAtTimeOfCreation(); }, jlcxx::arg("this"));
   }
 
 private:

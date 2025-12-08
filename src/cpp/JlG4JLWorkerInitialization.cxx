@@ -18,7 +18,7 @@ struct JlG4JLWorkerInitialization: public Wrapper {
 
   JlG4JLWorkerInitialization(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLWorkerInitialization (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:135:7
+    // defined in cpp/Geant4Wrap.h:138:7
     jlcxx::TypeWrapper<G4JLWorkerInitialization>  t = jlModule.add_type<G4JLWorkerInitialization>("G4JLWorkerInitialization",
       jlcxx::julia_base_type<G4UserWorkerInitialization>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLWorkerInitialization>>(new jlcxx::TypeWrapper<G4JLWorkerInitialization>(jlModule, t));
@@ -30,31 +30,31 @@ struct JlG4JLWorkerInitialization: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4JLWorkerInitialization::WorkerInitialize() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLWorkerInitialization::WorkerInitialize()
-    // defined in cpp/Geant4Wrap.h:139:18
+    // defined in cpp/Geant4Wrap.h:142:18
     t.method("WorkerInitialize", [](G4JLWorkerInitialization const& a)->void { a.WorkerInitialize(); }, jlcxx::arg("this"));
     t.method("WorkerInitialize", [](G4JLWorkerInitialization const* a)->void { a->WorkerInitialize(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLWorkerInitialization::WorkerStart() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLWorkerInitialization::WorkerStart()
-    // defined in cpp/Geant4Wrap.h:140:18
+    // defined in cpp/Geant4Wrap.h:143:18
     t.method("WorkerStart", [](G4JLWorkerInitialization const& a)->void { a.WorkerStart(); }, jlcxx::arg("this"));
     t.method("WorkerStart", [](G4JLWorkerInitialization const* a)->void { a->WorkerStart(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLWorkerInitialization::WorkerRunStart() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLWorkerInitialization::WorkerRunStart()
-    // defined in cpp/Geant4Wrap.h:141:18
+    // defined in cpp/Geant4Wrap.h:144:18
     t.method("WorkerRunStart", [](G4JLWorkerInitialization const& a)->void { a.WorkerRunStart(); }, jlcxx::arg("this"));
     t.method("WorkerRunStart", [](G4JLWorkerInitialization const* a)->void { a->WorkerRunStart(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLWorkerInitialization::WorkerRunEnd() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLWorkerInitialization::WorkerRunEnd()
-    // defined in cpp/Geant4Wrap.h:142:18
+    // defined in cpp/Geant4Wrap.h:145:18
     t.method("WorkerRunEnd", [](G4JLWorkerInitialization const& a)->void { a.WorkerRunEnd(); }, jlcxx::arg("this"));
     t.method("WorkerRunEnd", [](G4JLWorkerInitialization const* a)->void { a->WorkerRunEnd(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLWorkerInitialization::WorkerStop() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLWorkerInitialization::WorkerStop()
-    // defined in cpp/Geant4Wrap.h:143:18
+    // defined in cpp/Geant4Wrap.h:146:18
     t.method("WorkerStop", [](G4JLWorkerInitialization const& a)->void { a.WorkerStop(); }, jlcxx::arg("this"));
     t.method("WorkerStop", [](G4JLWorkerInitialization const* a)->void { a->WorkerStop(); }, jlcxx::arg("this"));
   }

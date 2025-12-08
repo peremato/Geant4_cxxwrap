@@ -27,10 +27,10 @@ struct JlG4ParticleTableIterator: public Wrapper {
     // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4ParticleTableIterator.hh:39:7
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>, jlcxx::TypeVar<2>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>, jlcxx::TypeVar<2>>>("G4ParticleTableIterator");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>, jlcxx::TypeVar<2>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>, jlcxx::TypeVar<2>>>(jlModule, t));
-    auto t231_decl_methods = [this]<typename K, typename V> (jlcxx::TypeWrapper<G4ParticleTableIterator<K, V>> wrapped){
+    auto t279_decl_methods = [this]<typename K, typename V> (jlcxx::TypeWrapper<G4ParticleTableIterator<K, V>> wrapped){
       auto module_ = this->module_;
     };
-    t.apply<G4ParticleTableIterator<G4String, G4ParticleDefinition *>>(t231_decl_methods);
+    t.apply<G4ParticleTableIterator<G4String, G4ParticleDefinition *>>(t279_decl_methods);
   }
 
   void add_methods() const{

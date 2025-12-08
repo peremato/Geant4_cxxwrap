@@ -9,6 +9,7 @@
 namespace jlcxx {
   template<> struct IsMirroredType<G4TwistedBox> : std::false_type { };
   template<> struct DefaultConstructible<G4TwistedBox> : std::false_type { };
+template<> struct SuperType<G4TwistedBox> { typedef G4VTwistedFaceted type; };
 }
 
 // Class generating the wrapper for type G4TwistedBox
@@ -18,7 +19,8 @@ struct JlG4TwistedBox: public Wrapper {
   JlG4TwistedBox(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4TwistedBox (" __HERE__ ")");
     // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4TwistedBox.hh:48:7
-    jlcxx::TypeWrapper<G4TwistedBox>  t = jlModule.add_type<G4TwistedBox>("G4TwistedBox");
+    jlcxx::TypeWrapper<G4TwistedBox>  t = jlModule.add_type<G4TwistedBox>("G4TwistedBox",
+      jlcxx::julia_base_type<G4VTwistedFaceted>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4TwistedBox>>(new jlcxx::TypeWrapper<G4TwistedBox>(jlModule, t));
   }
 

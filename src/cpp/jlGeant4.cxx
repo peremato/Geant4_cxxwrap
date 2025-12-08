@@ -137,6 +137,7 @@ class JlG4TrajectoryContainer;
 class JlG4DCofThisEvent;
 class JlG4VUserEventInformation;
 class JlG4SubEvent;
+class JlHepPolyhedron;
 class JlG4Polyhedron;
 class JlG4DisplacedSolid;
 class JlG4Navigator;
@@ -182,11 +183,58 @@ class JlG4PVReplica;
 class JlG4TransportationManager;
 class JlG4SafetyHelper;
 class JlG4GDMLAuxStructType;
+class JlG4Facet;
+class JlHepPolyhedronTrd2;
+class JlHepPolyhedronTrd1;
+class JlHepPolyhedronBox;
+class JlHepPolyhedronTrap;
+class JlHepPolyhedronPara;
+class JlHepPolyhedronParaboloid;
+class JlHepPolyhedronHype;
+class JlHepPolyhedronCons;
+class JlHepPolyhedronCone;
+class JlHepPolyhedronTubs;
+class JlHepPolyhedronTube;
+class JlHepPolyhedronPgon;
+class JlHepPolyhedronPcon;
+class JlHepPolyhedronSphere;
+class JlHepPolyhedronTorus;
+class JlHepPolyhedronTet;
+class JlHepPolyhedronEllipsoid;
+class JlHepPolyhedronEllipticalCone;
+class JlHepPolyhedronHyperbolicMirror;
+class JlHepPolyhedronTetMesh;
+class JlHepPolyhedronBoxMesh;
+class JlG4PolyhedronBox;
+class JlG4PolyhedronCone;
+class JlG4PolyhedronCons;
+class JlG4PolyhedronPara;
+class JlG4PolyhedronPcon;
+class JlG4PolyhedronPgon;
+class JlG4PolyhedronSphere;
+class JlG4PolyhedronTet;
+class JlG4PolyhedronTorus;
+class JlG4PolyhedronTrap;
+class JlG4PolyhedronTrd1;
+class JlG4PolyhedronTrd2;
+class JlG4PolyhedronTube;
+class JlG4PolyhedronTubs;
+class JlG4PolyhedronParaboloid;
+class JlG4PolyhedronHype;
+class JlG4PolyhedronEllipsoid;
+class JlG4PolyhedronEllipticalCone;
+class JlG4PolyhedronHyperbolicMirror;
+class JlG4PolyhedronTetMesh;
+class JlG4PolyhedronBoxMesh;
 class JlG4Box;
+class JlG4VertexInfo;
+class JlG4VertexComparator;
+class JlG4TessellatedSolid;
+class JlG4VFacet;
+class JlG4Voxelizer;
 class JlG4ExtrudedSolid;
 class JlG4ExtrudedSolid_ZSection;
 class JlG4MultiUnion;
-class JlG4Voxelizer;
 class JlG4Trd;
 class JlTrapSidePlane;
 class JlG4Trap;
@@ -232,6 +280,7 @@ class JlG4EllipticalTube;
 class JlG4EllipticalCone;
 class JlG4Paraboloid;
 class JlG4Tet;
+class JlG4VTwistedFaceted;
 class JlG4TwistedBox;
 class JlG4TwistedTrap;
 class JlG4TwistedTrd;
@@ -247,6 +296,7 @@ class JlG4VBooleanProcessor;
 class JlG4UnionSolid;
 class JlG4SubtractionSolid;
 class JlG4IntersectionSolid;
+class JlG4TriangularFacet;
 class JlG4UniformMagField;
 class JlG4Colour;
 class JlG4VScoringMesh;
@@ -381,6 +431,7 @@ std::shared_ptr<Wrapper> newJlG4TrajectoryContainer(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4DCofThisEvent(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VUserEventInformation(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SubEvent(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedron(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Polyhedron(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4DisplacedSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Navigator(jlcxx::Module&);
@@ -426,11 +477,58 @@ std::shared_ptr<Wrapper> newJlG4PVReplica(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TransportationManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SafetyHelper(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GDMLAuxStructType(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Facet(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTrd2(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTrd1(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronBox(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTrap(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronPara(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronParaboloid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronHype(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronCons(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronCone(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTubs(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTube(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronPgon(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronPcon(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronSphere(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTorus(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTet(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronEllipsoid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronEllipticalCone(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronHyperbolicMirror(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronTetMesh(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlHepPolyhedronBoxMesh(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronBox(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronCone(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronCons(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronPara(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronPcon(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronPgon(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronSphere(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTet(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTorus(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTrap(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTrd1(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTrd2(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTube(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTubs(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronParaboloid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronHype(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronEllipsoid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronEllipticalCone(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronHyperbolicMirror(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronTetMesh(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PolyhedronBoxMesh(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Box(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VertexInfo(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VertexComparator(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4TessellatedSolid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VFacet(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Voxelizer(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ExtrudedSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ExtrudedSolid_ZSection(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4MultiUnion(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Voxelizer(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Trd(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlTrapSidePlane(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Trap(jlcxx::Module&);
@@ -476,6 +574,7 @@ std::shared_ptr<Wrapper> newJlG4EllipticalTube(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4EllipticalCone(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Paraboloid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Tet(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VTwistedFaceted(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TwistedBox(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TwistedTrap(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TwistedTrd(jlcxx::Module&);
@@ -491,6 +590,7 @@ std::shared_ptr<Wrapper> newJlG4VBooleanProcessor(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4UnionSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SubtractionSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4IntersectionSolid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4TriangularFacet(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4UniformMagField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Colour(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VScoringMesh(jlcxx::Module&);
@@ -876,6 +976,12 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
   jlModule.set_const("CoatedDielectricRefraction", CoatedDielectricRefraction);
   jlModule.set_const("CoatedDielectricFrustratedTransmission", CoatedDielectricFrustratedTransmission);
 
+  DEBUG_MSG("Adding wrapper for enum G4FacetVertexType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4VFacet.hh:48:6
+  jlModule.add_bits<G4FacetVertexType>("G4FacetVertexType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("ABSOLUTE", ABSOLUTE);
+  jlModule.set_const("RELATIVE", RELATIVE);
+
   DEBUG_MSG("Adding wrapper for enum G4VisAttributes::LineStyle (" __HERE__ ")");
   // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4VisAttributes.hh:75:8
   jlModule.add_bits<G4VisAttributes::LineStyle>("G4VisAttributes!LineStyle", jlcxx::julia_type("CppEnum"));
@@ -1017,6 +1123,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4DCofThisEvent(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VUserEventInformation(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SubEvent(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedron(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Polyhedron(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4DisplacedSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Navigator(jlModule)),
@@ -1062,11 +1169,58 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4TransportationManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SafetyHelper(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GDMLAuxStructType(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Facet(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTrd2(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTrd1(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronBox(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTrap(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronPara(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronParaboloid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronHype(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronCons(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronCone(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTubs(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTube(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronPgon(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronPcon(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronSphere(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTorus(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTet(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronEllipsoid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronEllipticalCone(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronHyperbolicMirror(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronTetMesh(jlModule)),
+    std::shared_ptr<Wrapper>(newJlHepPolyhedronBoxMesh(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronBox(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronCone(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronCons(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronPara(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronPcon(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronPgon(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronSphere(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTet(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTorus(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTrap(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTrd1(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTrd2(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTube(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTubs(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronParaboloid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronHype(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronEllipsoid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronEllipticalCone(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronHyperbolicMirror(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronTetMesh(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PolyhedronBoxMesh(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Box(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VertexInfo(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VertexComparator(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4TessellatedSolid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VFacet(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Voxelizer(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ExtrudedSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ExtrudedSolid_ZSection(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4MultiUnion(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Voxelizer(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Trd(jlModule)),
     std::shared_ptr<Wrapper>(newJlTrapSidePlane(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Trap(jlModule)),
@@ -1112,6 +1266,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4EllipticalCone(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Paraboloid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Tet(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VTwistedFaceted(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TwistedBox(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TwistedTrap(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TwistedTrd(jlModule)),
@@ -1127,6 +1282,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4UnionSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SubtractionSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4IntersectionSolid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4TriangularFacet(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4UniformMagField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Colour(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VScoringMesh(jlModule)),

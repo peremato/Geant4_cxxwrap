@@ -9,6 +9,7 @@
 namespace jlcxx {
   template<> struct IsMirroredType<G4ExtrudedSolid> : std::false_type { };
   template<> struct DefaultConstructible<G4ExtrudedSolid> : std::false_type { };
+template<> struct SuperType<G4ExtrudedSolid> { typedef G4TessellatedSolid type; };
 }
 
 // Class generating the wrapper for type G4ExtrudedSolid
@@ -18,7 +19,8 @@ struct JlG4ExtrudedSolid: public Wrapper {
   JlG4ExtrudedSolid(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ExtrudedSolid (" __HERE__ ")");
     // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4ExtrudedSolid.hh:71:7
-    jlcxx::TypeWrapper<G4ExtrudedSolid>  t = jlModule.add_type<G4ExtrudedSolid>("G4ExtrudedSolid");
+    jlcxx::TypeWrapper<G4ExtrudedSolid>  t = jlModule.add_type<G4ExtrudedSolid>("G4ExtrudedSolid",
+      jlcxx::julia_base_type<G4TessellatedSolid>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4ExtrudedSolid>>(new jlcxx::TypeWrapper<G4ExtrudedSolid>(jlModule, t));
   }
 
