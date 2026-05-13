@@ -18,7 +18,7 @@ struct JlG4String: public Wrapper {
 
   JlG4String(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4String (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4String.hh:61:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4String.hh:61:7
     jlcxx::TypeWrapper<G4String>  t = jlModule.add_type<G4String>("G4String",
       jlcxx::julia_base_type<std::string>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4String>>(new jlcxx::TypeWrapper<G4String>(jlModule, t));

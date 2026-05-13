@@ -18,7 +18,7 @@ struct JlHepPolyhedronPcon: public Wrapper {
 
   JlHepPolyhedronPcon(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronPcon (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/HepPolyhedron.h:555:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:555:7
     jlcxx::TypeWrapper<HepPolyhedronPcon>  t = jlModule.add_type<HepPolyhedronPcon>("HepPolyhedronPcon",
       jlcxx::julia_base_type<HepPolyhedronPgon>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronPcon>>(new jlcxx::TypeWrapper<HepPolyhedronPcon>(jlModule, t));
@@ -29,12 +29,12 @@ struct JlHepPolyhedronPcon: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronPcon::HepPolyhedronPcon(G4double, G4double, G4int, const G4double *, const G4double *, const G4double *) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/HepPolyhedron.h:558:3
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:558:3
     t.constructor<G4double, G4double, G4int, const G4double *, const G4double *, const G4double *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("phi"), jlcxx::arg("dphi"), jlcxx::arg("nz"), jlcxx::arg("z"), jlcxx::arg("rmin"), jlcxx::arg("rmax")    );
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronPcon::HepPolyhedronPcon(G4double, G4double, const std::vector<G4TwoVector> &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/HepPolyhedron.h:562:3
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:562:3
     t.constructor<G4double, G4double, const std::vector<G4TwoVector> &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("phi"), jlcxx::arg("dphi"), jlcxx::arg("rz")    );
   }
 

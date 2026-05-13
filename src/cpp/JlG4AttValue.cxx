@@ -17,7 +17,7 @@ struct JlG4AttValue: public Wrapper {
 
   JlG4AttValue(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4AttValue (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4AttValue.hh:52:9
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4AttValue.hh:51:9
     jlcxx::TypeWrapper<G4AttValue>  t = jlModule.add_type<G4AttValue>("G4AttValue");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4AttValue>>(new jlcxx::TypeWrapper<G4AttValue>(jlModule, t));
   }

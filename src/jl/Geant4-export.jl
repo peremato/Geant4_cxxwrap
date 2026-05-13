@@ -31,9 +31,9 @@ export CLHEP!RandGamma, CLHEP!RandGamma!distributionName, CLHEP!RandGamma!shoot,
 export CLHEP!RandGaussQ!distributionName, CLHEP!RandGaussQ!shoot, CLHEP!RandGaussQ!shootArray, CLHEP!RandGeneral, CLHEP!RandGeneral!distributionName
 export CLHEP!RandPoissonQ, CLHEP!RandPoissonQ!MAXIMUM_POISSON_DEVIATE, CLHEP!RandPoissonQ!distributionName, CLHEP!RandPoissonQ!shoot
 export CLHEP!RandPoissonQ!shootArray, CLHEP!RandPoissonQ!tableBoundary, CLHEP!X_HAT2, CLHEP!Y_HAT2, CLHEP!inverseOf, CLHEP!rotationOf
-export CLHEP!rotationXOf, CLHEP!rotationYOf, CLHEP!rotationZOf, Calculate, CalculateAnomaly, CalculateSurfaceArea, CalculateVelocity
-export CalculateVelocityForOpticalPhoton, CandidateForSelection, ChangeDaughtersType, ChangeDetectorField, CharacteriseDaughters, CheckDegeneracy
-export CheckInside, CheckMode, CheckNextStep, CheckOverlaps, CheckParticleList, CheckStructure, ClassifyNewTrack
+export CLHEP!rotationXOf, CLHEP!rotationYOf, CLHEP!rotationZOf, Calculate, CalculateAnomaly, CalculateVelocity
+export CalculateVelocityForOpticalPhoton, CandidateForSelection, CerenkovGeneral, ChangeDaughtersType, ChangeDetectorField, CharacteriseDaughters
+export CheckDegeneracy, CheckInside, CheckMode, CheckNextStep, CheckOverlaps, CheckParticleList, CheckStructure, ClassifyNewTrack
 export CleanTransformations, Clear, ClearAll, ClearDaughters, ClearFirstStepFlag, ClearLastStepFlag, ClearNext, ClearParallelWorlds, Clone
 export CloneF, CloneForMaster, CloneSD, CloseCurrentMesh, CoatedDielectricFrustratedTransmission, CoatedDielectricReflection
 export CoatedDielectricRefraction, ComputeDensityEffectOnFly, ComputeDimensions, ComputeSafety, ComputeStep, Conditionally, ConfigureForTrack
@@ -46,47 +46,48 @@ export DefineWorldVolume, DeleteSecondaryVector, DeleteaSource, DeregisterDepend
 export DisableCheckParticleList, DisplayAllocatedMemory, Distance, DistanceToIn, DistanceToInNoVoxels, DistanceToOut, DistanceToOutNoVoxels
 export DistanceToOutVoxels, DoEventLoop, DoesFieldChangeEnergy, DoesFieldExist, Draw, DrawAll, DrawMesh, DrawTrajectory, Dump
 export DumpAllQuantitiesToFile, DumpCutValuesTable, DumpCutValuesTableIfRequested, DumpInfo, DumpList, DumpQuantityToFile, DumpRegion
-export DumpTable, EAxis, EInside, EVolume, EnableBestSafety, EndOfEvent, EndOfEventAction, EndOfRunAction, EndTracking
-export EnteredDaughterVolume, EpnEnergyHisto, EstimateCubicVolume, EstimateSurfaceArea, EtchedAirReflection, EtchedLumirrorAirReflection
-export EtchedLumirrorGlueReflection, EtchedTeflonAirReflection, EtchedTiOAirReflection, EtchedTyvekAirReflection, EtchedVM2000AirReflection
-export EtchedVM2000GlueReflection, EventCompleted, EventMustBeAborted, ExclusivelyForced, ExecuteMacroFile, ExitedMotherVolume, Extent, FTFP_BERT
-export FatalErrorInArgument, FatalException, FindCommand, FindElement, FindMacroPath, FindMaterial, FindMesh, FindOrBuildElement
-export FindOrBuildMaterial, FindOrBuildSimpleMaterial, FindParticle, FindSimpleMaterial, FlagAsSubEvent, FlushModels, Forced, Foreach
-export ForeachS, FresnelReflection, FresnelRefraction, G4AffineTransform, G4ApplicationState, G4AttValue, G4BooleanSolid
-export G4BooleanSolid!GetExternalBooleanProcessor, G4BooleanSolid!SetExternalBooleanProcessor, G4Box, G4CSGSolid, G4ClassificationOfNewTrack, G4Colour
-export G4Colour!AddToMap, G4Colour!Black, G4Colour!Blue, G4Colour!Brown, G4Colour!Cyan, G4Colour!GetColor, G4Colour!GetColour
-export G4Colour!Gray, G4Colour!Green, G4Colour!Grey, G4Colour!InitialiseColourMap, G4Colour!Magenta, G4Colour!Red, G4Colour!White
-export G4Colour!Yellow, G4Cons, G4CutTubs, G4DCofThisEvent, G4DecayPhysics, G4DisplacedSolid, G4DynamicParticle, G4Element
-export G4Element!GetElement, G4Element!GetElementTable, G4Element!GetNumberOfElements, G4Ellipsoid, G4EllipticalCone, G4EllipticalTube
-export G4EmStandardPhysics, G4EmStandardPhysics_option4, G4Event, G4EventManager, G4EventManager!GetEventManager, G4ExceptionSeverity
-export G4ExtrudedSolid, G4ExtrudedSolid!ZSection, G4Facet, G4FacetVertexType, G4FastSimulationManager, G4Field, G4FieldManager
-export G4FieldManager!GetGlobalFieldManager, G4FieldManager!GetMaxAcceptedEpsilon, G4FieldManager!SetGlobalFieldManager
-export G4FieldManager!SetMaxAcceptedEpsilon, G4ForceCondition, G4GDMLAuxStructType, G4GDMLMatrix, G4GDMLParser, G4GDMLReadStructure, G4GDMLWriteStructure
-export G4GPILSelection, G4GeneralParticleSource, G4GenericPolycone, G4GenericTrap, G4HCofThisEvent, G4HCtable, G4Hype
-export G4ICRU90StoppingData, G4IntersectionSolid, G4IonisParamElm, G4IonisParamMat, G4Isotope, G4Isotope!GetIsotope
-export G4Isotope!GetIsotopeTable, G4Isotope!GetNumberOfIsotopes, G4JLActionInitialization, G4JLDetectorConstruction, G4JLEventAction
-export G4JLExceptionHandler, G4JLGeneratorAction, G4JLMagField, G4JLParticleGun, G4JLRunAction, G4JLSensDet, G4JLStackingAction
-export G4JLStateDependent, G4JLSteppingAction, G4JLTrackingAction, G4JLWorkerInitialization, G4JL_getenv, G4JL_init, G4JL_println
-export G4JL_setenv, G4LVData, G4LogicalBorderSurface, G4LogicalBorderSurface!CleanSurfaceTable, G4LogicalBorderSurface!DumpInfo
-export G4LogicalBorderSurface!GetNumberOfBorderSurfaces, G4LogicalBorderSurface!GetSurface, G4LogicalSkinSurface, G4LogicalSkinSurface!CleanSurfaceTable
-export G4LogicalSkinSurface!DumpInfo, G4LogicalSkinSurface!GetNumberOfSkinSurfaces, G4LogicalSkinSurface!GetSurface, G4LogicalVolume
-export G4LogicalVolume!Clean, G4LogicalVolume!GetSolid, G4LogicalVolume!SetSolid, G4LogicalVolumeStore, G4LogicalVolumeStore!Clean
-export G4LogicalVolumeStore!DeRegister, G4LogicalVolumeStore!GetInstance, G4LogicalVolumeStore!Register, G4LogicalVolumeStore!SetNotifier
-export G4MTRunManager, G4MTRunManager!GetMTMasterRunManagerKernel, G4MTRunManager!GetMasterRunManager
-export G4MTRunManager!GetMasterRunManagerKernel, G4MTRunManager!GetMasterScoringManager, G4MTRunManager!SeedOncePerCommunication
-export G4MTRunManager!SetSeedOncePerCommunication, G4MTRunManager!WorkerActionRequest, G4MTRunManager!WorkerActionRequest!ENDWORKER
-export G4MTRunManager!WorkerActionRequest!NEXTITERATION, G4MTRunManager!WorkerActionRequest!PROCESSUI, G4MTRunManager!WorkerActionRequest!UNDEFINED
-export G4MTRunManager!addWorld, G4MTRunManagerKernel, G4MagneticField, G4Material, G4Material!GetMaterial, G4Material!GetMaterialTable
-export G4Material!GetNumberOfMaterials, G4MaterialCutsCouple, G4MaterialPropertiesTable, G4MultiUnion, G4NavigationHistory, G4Navigator, G4NistManager
-export G4NistManager!Instance, G4OpBoundaryProcess, G4OpBoundaryProcessStatus, G4OpticalParameters, G4OpticalParameters!Instance
-export G4OpticalPhysics, G4OpticalProcessIndex, G4OpticalSurface, G4OpticalSurfaceFinish, G4OpticalSurfaceModel, G4Orb, G4PDefManager
-export G4PVData, G4PVPlacement, G4PVReplica, G4Para, G4Paraboloid, G4ParticleDefinition, G4ParticleDefinition!Clean
-export G4ParticleDefinition!GetSubInstanceManager, G4ParticleGun, G4ParticleTable, G4ParticleTableIterator, G4Physics2DVector, G4PhysicsFreeVector
-export G4PhysicsListHelper, G4Poisson, G4Polycone, G4PolyconeHistorical, G4PolyconeSideRZ, G4Polyhedra, G4PolyhedraHistorical
-export G4PolyhedraSideRZ, G4Polyhedron, G4PolyhedronBox, G4PolyhedronBoxMesh, G4PolyhedronCone, G4PolyhedronCons, G4PolyhedronEllipsoid
-export G4PolyhedronEllipticalCone, G4PolyhedronHype, G4PolyhedronHyperbolicMirror, G4PolyhedronPara, G4PolyhedronParaboloid, G4PolyhedronPcon
-export G4PolyhedronPgon, G4PolyhedronSphere, G4PolyhedronTet, G4PolyhedronTetMesh, G4PolyhedronTorus, G4PolyhedronTrap, G4PolyhedronTrd1
-export G4PolyhedronTrd2, G4PolyhedronTube, G4PolyhedronTubs, G4PrimaryParticle, G4PrimaryTransformer, G4PrimaryVertex, G4ProcessManager
+export DumpTable, EAxis, EInside, EVolume, EnableBestSafety, EnableCerenkovGeneral, EndOfEvent, EndOfEventAction, EndOfRunAction
+export EndRecording, EndTracking, EnteredDaughterVolume, EpnEnergyHisto, EstimateCubicVolume, EstimateSurfaceArea
+export EtchedAirReflection, EtchedLumirrorAirReflection, EtchedLumirrorGlueReflection, EtchedTeflonAirReflection, EtchedTiOAirReflection
+export EtchedTyvekAirReflection, EtchedVM2000AirReflection, EtchedVM2000GlueReflection, EventCompleted, EventMustBeAborted, ExclusivelyForced
+export ExecuteMacroFile, ExitedMotherVolume, Extent, FTFP_BERT, FatalErrorInArgument, FatalException, FindCommand, FindElement
+export FindMacroPath, FindMaterial, FindMesh, FindOrBuildElement, FindOrBuildMaterial, FindOrBuildSimpleMaterial, FindParticle
+export FindSimpleMaterial, FlagAsSubEvent, FlushModels, Forced, Foreach, ForeachS, FresnelReflection, FresnelRefraction, G4AffineTransform
+export G4ApplicationState, G4AttValue, G4BooleanSolid, G4BooleanSolid!GetExternalBooleanProcessor
+export G4BooleanSolid!SetExternalBooleanProcessor, G4Box, G4CSGSolid, G4ClassificationOfNewTrack, G4Colour, G4Colour!AddToMap, G4Colour!Black, G4Colour!Blue
+export G4Colour!Brown, G4Colour!Cyan, G4Colour!GetColor, G4Colour!GetColour, G4Colour!Gray, G4Colour!Green, G4Colour!Grey
+export G4Colour!InitialiseColourMap, G4Colour!Magenta, G4Colour!Red, G4Colour!White, G4Colour!Yellow, G4Cons, G4CutTubs, G4DCofThisEvent
+export G4DecayPhysics, G4DisplacedSolid, G4DynamicParticle, G4Element, G4Element!GetElement, G4Element!GetElementTable
+export G4Element!GetNumberOfElements, G4Ellipsoid, G4EllipticalCone, G4EllipticalTube, G4EmStandardPhysics, G4EmStandardPhysics_option4, G4Event
+export G4EventManager, G4EventManager!GetEventManager, G4ExceptionSeverity, G4ExtrudedSolid, G4ExtrudedSolid!ZSection, G4Facet
+export G4FacetVertexType, G4FastSimulationManager, G4Field, G4FieldManager, G4FieldManager!GetGlobalFieldManager
+export G4FieldManager!GetMaxAcceptedEpsilon, G4FieldManager!SetGlobalFieldManager, G4FieldManager!SetMaxAcceptedEpsilon, G4FieldType, G4ForceCondition
+export G4GDMLAuxStructType, G4GDMLMatrix, G4GDMLParser, G4GDMLReadStructure, G4GDMLWriteStructure, G4GPILSelection, G4GeneralParticleSource
+export G4GenericPolycone, G4GenericTrap, G4HCofThisEvent, G4HCtable, G4Hype, G4ICRU90StoppingData, G4IntersectionSolid, G4IonisParamElm
+export G4IonisParamMat, G4Isotope, G4Isotope!GetIsotope, G4Isotope!GetIsotopeTable, G4Isotope!GetNumberOfIsotopes
+export G4JLActionInitialization, G4JLDetectorConstruction, G4JLEventAction, G4JLExceptionHandler, G4JLGeneratorAction, G4JLMagField
+export G4JLParticleGun, G4JLRunAction, G4JLSensDet, G4JLStackingAction, G4JLStateDependent, G4JLSteppingAction, G4JLTrackingAction
+export G4JLWorkerInitialization, G4JL_getenv, G4JL_init, G4JL_println, G4JL_setenv, G4LVData, G4LogicalBorderSurface
+export G4LogicalBorderSurface!CleanSurfaceTable, G4LogicalBorderSurface!DumpInfo, G4LogicalBorderSurface!GetNumberOfBorderSurfaces
+export G4LogicalBorderSurface!GetSurface, G4LogicalSkinSurface, G4LogicalSkinSurface!CleanSurfaceTable, G4LogicalSkinSurface!DumpInfo
+export G4LogicalSkinSurface!GetNumberOfSkinSurfaces, G4LogicalSkinSurface!GetSurface, G4LogicalVolume, G4LogicalVolume!Clean, G4LogicalVolume!GetSolid
+export G4LogicalVolume!SetSolid, G4LogicalVolumeStore, G4LogicalVolumeStore!Clean, G4LogicalVolumeStore!DeRegister
+export G4LogicalVolumeStore!GetInstance, G4LogicalVolumeStore!Register, G4LogicalVolumeStore!SetNotifier, G4MTRunManager
+export G4MTRunManager!GetMTMasterRunManagerKernel, G4MTRunManager!GetMasterRunManager, G4MTRunManager!GetMasterRunManagerKernel
+export G4MTRunManager!GetMasterScoringManager, G4MTRunManager!SeedOncePerCommunication, G4MTRunManager!SetSeedOncePerCommunication
+export G4MTRunManager!WorkerActionRequest, G4MTRunManager!WorkerActionRequest!ENDWORKER, G4MTRunManager!WorkerActionRequest!NEXTITERATION
+export G4MTRunManager!WorkerActionRequest!PROCESSUI, G4MTRunManager!WorkerActionRequest!UNDEFINED, G4MTRunManager!addWorld, G4MTRunManagerKernel, G4MagneticField
+export G4Material, G4Material!GetMaterial, G4Material!GetMaterialTable, G4Material!GetNumberOfMaterials, G4MaterialCutsCouple
+export G4MaterialPropertiesTable, G4MultiUnion, G4NavigationHistory, G4Navigator, G4NistManager, G4NistManager!Instance, G4OpBoundaryProcess
+export G4OpBoundaryProcessStatus, G4OpticalParameters, G4OpticalParameters!Instance, G4OpticalPhysics, G4OpticalProcessIndex, G4OpticalSurface
+export G4OpticalSurfaceFinish, G4OpticalSurfaceModel, G4Orb, G4PDefManager, G4PVData, G4PVPlacement, G4PVReplica, G4Para, G4Paraboloid
+export G4ParticleDefinition, G4ParticleDefinition!Clean, G4ParticleDefinition!GetSubInstanceManager, G4ParticleGun, G4ParticleTable
+export G4ParticleTableIterator, G4Physics2DVector, G4PhysicsFreeVector, G4PhysicsListHelper, G4Poisson, G4Polycone, G4PolyconeHistorical
+export G4PolyconeSideRZ, G4Polyhedra, G4PolyhedraHistorical, G4PolyhedraSideRZ, G4Polyhedron, G4PolyhedronBox, G4PolyhedronBoxMesh
+export G4PolyhedronCone, G4PolyhedronCons, G4PolyhedronEllipsoid, G4PolyhedronEllipticalCone, G4PolyhedronHype
+export G4PolyhedronHyperbolicMirror, G4PolyhedronPara, G4PolyhedronParaboloid, G4PolyhedronPcon, G4PolyhedronPgon, G4PolyhedronSphere
+export G4PolyhedronTet, G4PolyhedronTetMesh, G4PolyhedronTorus, G4PolyhedronTrap, G4PolyhedronTrd1, G4PolyhedronTrd2, G4PolyhedronTube
+export G4PolyhedronTubs, G4PrimaryParticle, G4PrimaryTransformer, G4PrimaryVertex, G4ProcessManager
 export G4ProcessManager!SizeOfProcVectorArray, G4ProcessType, G4ProcessVector, G4ProcessVectorDoItIndex, G4ProcessVectorOrdering, G4ProcessVectorTypeIndex
 export G4RadioactiveDecayPhysics, G4ReferenceCountedHandle, G4Region, G4ReplicaData, G4Run, G4RunManager, G4RunManager!GetRunManager
 export G4RunManager!IfGeometryHasBeenDestroyed, G4RunManager!RMType, G4RunManager!masterRM, G4RunManager!sequentialRM, G4RunManager!subEventMasterRM
@@ -116,49 +117,50 @@ export G4VUserDetectorConstruction, G4VUserEventInformation, G4VUserPhysicsList,
 export G4VertexComparator, G4VertexInfo, G4VisAttributes, G4VisAttributes!ForcedDrawingStyle, G4VisAttributes!GetInvisible
 export G4VisAttributes!GetMinLineSegmentsPerCircle, G4VisAttributes!LineStyle, G4VisAttributes!cloud, G4VisAttributes!dashed, G4VisAttributes!dotted
 export G4VisAttributes!fMinLineSegmentsPerCircle, G4VisAttributes!fVeryLongTime, G4VisAttributes!solid, G4VisAttributes!unbroken, G4VisAttributes!wireframe
-export G4VoxelNavigation, G4Voxelizer, GenerateEvent, GenerateOne, GeneratePrimaries, GeneratePrimaryVertex, GeometryDirectlyUpdated
-export GeometryHasBeenModified, GetA, GetA27, GetAbsorptionVerboseLevel, GetAlongStepIndex, GetAlongStepProcessVector, GetAlpha, GetAlpha1
-export GetAlpha2, GetAngDist, GetAngularDistributionValue, GetAngularDistributionValueLUT, GetAntiPDGEncoding
-export GetAntiQuarkContent, GetApplyCuts, GetApplyCutsFlag, GetApplyToAll, GetArbEmax, GetArbEmin, GetArbEneWeight, GetArbEnergyHisto
-export GetArea, GetAreaAccuracy, GetAreaStatistics, GetAtRestIndex, GetAtRestProcessVector, GetAtomicMass, GetAtomicMassAmu
-export GetAtomicNumDensityVector, GetAtomicNumber, GetAtomicShell, GetAtomsVector, GetAuxList, GetAuxiliaryPoints, GetAzimuthalAnglePhi
-export GetBaryonNumber, GetBaseMaterial, GetBeta, GetBiasRndm, GetBiasWeight, GetBlue, GetBoundaryInvokeSD, GetBoundaryVerboseLevel
-export GetCapacity, GetCentreCoords, GetCerenkovMaxBetaChange, GetCerenkovMaxPhotonsPerStep, GetCerenkovStackPhotons
-export GetCerenkovTrackSecondariesFirst, GetCerenkovVerboseLevel, GetCharge, GetChemicalFormula, GetCircumcentre, GetClone, GetCollectionName, GetColor
-export GetColour, GetCommandStack, GetConfineVolume, GetConfined, GetConstCurrentEvent, GetConstProperties, GetConstProperty
-export GetConstPropertyIndex, GetConstant, GetConstantFieldValue, GetConstituentMovedSolid, GetConstituentSolid, GetControlFlag, GetCopyNo
-export GetCopyNumber, GetCorner, GetCosEndPhi, GetCosEndTheta, GetCosStartPhi, GetCosStartTheta, GetCreatorModelID
-export GetCreatorModelIndex, GetCreatorModelName, GetCreatorProcess, GetCubVolEpsilon, GetCubVolStatistics, GetCubicVolume
-export GetCurrentDoubleValue, GetCurrentEvent, GetCurrentIntValue, GetCurrentInteractionLength, GetCurrentLocalCoordinate, GetCurrentMesh
-export GetCurrentRun, GetCurrentSource, GetCurrentSourceIndex, GetCurrentSourceIntensity, GetCurrentState, GetCurrentStepNumber
-export GetCurrentStringValue, GetCurrentValues, GetCutValue, GetDCofThisEvent, GetDPhi, GetDaughter, GetDefaultCutValue, GetDefinition
-export GetDeltaEnergy, GetDeltaIntersection, GetDeltaMomentum, GetDeltaOneStep, GetDeltaPhiAngle, GetDeltaPosition, GetDeltaThetaAngle
-export GetDeltaTime, GetDensity, GetDepth, GetDetectorField, GetDichroicVector, GetDirectTransform, GetDirection
-export GetDisplacedSolidPtr, GetDistType, GetDx, GetDx1, GetDx2, GetDx3, GetDx4, GetDy, GetDy1, GetDy2, GetDynamicParticle, GetDz
-export GetElectronDensity, GetElement, GetElementVector, GetEmax, GetEmin, GetEndInnerRadius, GetEndOuterRadius, GetEndPhi, GetEndTime
-export GetEndZ, GetEneDist, GetEnergyDisType, GetEntityType, GetEnvelope, GetEventID, GetEventModulo, GetEventVector
-export GetEventVectorSize, GetExceptionHandler, GetExternalNavigation, GetEzero, GetFacet, GetFacetIndex, GetFactor
-export GetFastSimulationManager, GetFastSimulationModel, GetFastSimulationModelList, GetFieldManager, GetFieldValue, GetFilter, GetFinish
-export GetFlagRandomNumberStatusToG4Event, GetFlippedFacet, GetForcedDrawingStyle, GetForcedLineSegmentsPerCircle, GetForcedNumberOfCloudPoints
-export GetFractionVector, GetFrameRotation, GetFrameTranslation, GetFreeElectronDensity, GetFullPathName, GetG4code, GetGamma
-export GetGeometryToBeOptimized, GetGlobalExitNormal, GetGlobalTime, GetGlobalToLocalTransform, GetGreen, GetGun, GetHC, GetHCofThisEvent
-export GetHCtable, GetHalfX, GetHalfY, GetHalfZ, GetHighNorm, GetHistory, GetHistoryDepth, GetICRU90StoppingData, GetIndex
-export GetInitialMomentum, GetInmax, GetInnerRadius, GetInnerRadiusMinusZ, GetInnerRadiusPlusZ, GetInnerStereo, GetInstanceID, GetIntType
-export GetIon, GetIonLifeTime, GetIonisation, GetIsotope, GetIsotopeAbundance, GetIsotopeMass, GetIsotopeVector, GetKappa
-export GetKineticEnergy, GetLOGAMU, GetLOGZ, GetLUTbins, GetLastReturnCode, GetLastStepEndPoint, GetLeptonNumber, GetLineStyle
-export GetLineWidth, GetLocalExitNormal, GetLocalExitNormalAndCheck, GetLocalTime, GetLocalToGlobalTransform, GetLogicalVolume
-export GetLogicalVolumeAtVertex, GetLowNorm, GetMacroSearchPath, GetMagneticMoment, GetMass, GetMassOfMolecule, GetMasterFieldManager
-export GetMasterProcess, GetMasterProcessManager, GetMasterSensitiveDetector, GetMasterSolid, GetMaterial, GetMaterialConstPropertyNames
-export GetMaterialCutsCouple, GetMaterialPropertiesTable, GetMaterialPropertyNames, GetMatrix, GetMaxAllowedStep, GetMaxDepth
-export GetMaxExportLevel, GetMaxHistSize, GetMaxNTrack, GetMaxPhi, GetMaxTheta, GetMaxXExtent, GetMaxYExtent, GetMaxZExtent
-export GetMaximumEpsilonStep, GetMeanFreePath, GetMeanIonisationEnergy, GetMesh, GetMessage, GetMieVerboseLevel, GetMinPhi, GetMinTheta
-export GetMinXExtent, GetMinYExtent, GetMinZExtent, GetMinimumEpsilonStep, GetModel, GetMomentum, GetMomentumDirection, GetMonoEnergy
-export GetMotherEvent, GetMotherLogical, GetMotherToDaughterTransform, GetMultiplicity, GetN, GetName, GetNaturalAbundanceFlag
-export GetNavigator, GetNavigatorForTracking, GetNbOfAtomicShells, GetNbOfShellElectrons, GetNext, GetNextEdge, GetNextEdgeIndeces
-export GetNextEdgeIndices, GetNextFacet, GetNextMaterial, GetNextMaterialCutsCouple, GetNextNormal, GetNextTouchable
-export GetNextTouchableHandle, GetNextUnitNormal, GetNextVertex, GetNextVertexIndex, GetNextVolume, GetNistElementNames, GetNistFirstIsotopeN
-export GetNistMaterialNames, GetNoActiveNavigators, GetNoDaughters, GetNoFacets, GetNoVerteces, GetNoVertices, GetNoWorlds, GetNofVertices
-export GetNofZSections, GetNominalDensity, GetNonConstCurrentRun, GetNonConstUserActionInitialization, GetNonIonizingEnergyDeposit
+export G4VoxelNavigation, G4Voxelizer, G4XRayModelType, GenerateEvent, GenerateOne, GeneratePrimaries, GeneratePrimaryVertex
+export GeometryDirectlyUpdated, GeometryHasBeenModified, GeometryOptimisation, GetA, GetA27, GetAbsorptionVerboseLevel, GetAlongStepIndex
+export GetAlongStepProcessVector, GetAlpha, GetAlpha1, GetAlpha2, GetAngDist, GetAngularDistributionValue, GetAngularDistributionValueLUT
+export GetAntiPDGEncoding, GetAntiQuarkContent, GetApplyCuts, GetApplyCutsFlag, GetApplyToAll, GetArbEmax, GetArbEmin, GetArbEneWeight
+export GetArbEnergyHisto, GetArea, GetAreaAccuracy, GetAreaStatistics, GetAtRestIndex, GetAtRestProcessVector, GetAtomicMass
+export GetAtomicMassAmu, GetAtomicNumDensityVector, GetAtomicNumber, GetAtomicShell, GetAtomsVector, GetAttValues, GetAuxList
+export GetAuxiliaryPoints, GetAzimuthalAnglePhi, GetBaryonNumber, GetBaseMaterial, GetBeta, GetBiasRndm, GetBiasWeight, GetBlue
+export GetBoundaryInvokeSD, GetBoundaryVerboseLevel, GetCapacity, GetCentreCoords, GetCerenkovMaxBetaChange, GetCerenkovMaxPhotonsPerStep
+export GetCerenkovOffloadPhotons, GetCerenkovStackPhotons, GetCerenkovTrackSecondariesFirst, GetCerenkovVerboseLevel, GetCharge
+export GetChemicalFormula, GetCircumcentre, GetClone, GetCollectionName, GetColor, GetColour, GetCommandStack, GetConfineVolume
+export GetConfined, GetConstCurrentEvent, GetConstProperties, GetConstProperty, GetConstPropertyIndex, GetConstant
+export GetConstantFieldValue, GetConstituentMovedSolid, GetConstituentSolid, GetControlFlag, GetCopyNo, GetCopyNumber, GetCorner
+export GetCosEndPhi, GetCosEndTheta, GetCosStartPhi, GetCosStartTheta, GetCreatorModelID, GetCreatorModelIndex, GetCreatorModelName
+export GetCreatorProcess, GetCubVolEpsilon, GetCubVolStatistics, GetCubicVolume, GetCurrentDoubleValue, GetCurrentEvent
+export GetCurrentIntValue, GetCurrentInteractionLength, GetCurrentLocalCoordinate, GetCurrentMesh, GetCurrentRun, GetCurrentSource
+export GetCurrentSourceIndex, GetCurrentSourceIntensity, GetCurrentState, GetCurrentStepNumber, GetCurrentStringValue, GetCurrentValues
+export GetCutValue, GetDCofThisEvent, GetDPhi, GetDaughter, GetDefaultCutValue, GetDefinition, GetDeltaEnergy, GetDeltaIntersection
+export GetDeltaMomentum, GetDeltaOneStep, GetDeltaPhiAngle, GetDeltaPosition, GetDeltaThetaAngle, GetDeltaTime, GetDensity, GetDepth
+export GetDetectorField, GetDichroicVector, GetDirectTransform, GetDirection, GetDisplacedSolidPtr, GetDistType, GetDx, GetDx1, GetDx2
+export GetDx3, GetDx4, GetDy, GetDy1, GetDy2, GetDynamicParticle, GetDz, GetElectronDensity, GetElement, GetElementVector
+export GetEmax, GetEmin, GetEndInnerRadius, GetEndOuterRadius, GetEndPhi, GetEndTime, GetEndZ, GetEneDist, GetEnergyDisType
+export GetEntityType, GetEnvelope, GetEventID, GetEventModulo, GetEventVector, GetEventVectorSize, GetExceptionHandler
+export GetExternalNavigation, GetEzero, GetFacet, GetFacetIndex, GetFactor, GetFastSimulationManager, GetFastSimulationModel
+export GetFastSimulationModelList, GetFieldManager, GetFieldType, GetFieldValue, GetFilter, GetFinish, GetFlagRandomNumberStatusToG4Event
+export GetFlippedFacet, GetForcedDrawingStyle, GetForcedLineSegmentsPerCircle, GetForcedNumberOfCloudPoints, GetFractionVector
+export GetFrameRotation, GetFrameTranslation, GetFreeElectronDensity, GetFullPathName, GetG4code, GetGamma, GetGeometryToBeOptimized
+export GetGlobalExitNormal, GetGlobalTime, GetGlobalToLocalTransform, GetGreen, GetGun, GetHC, GetHCofThisEvent, GetHCtable, GetHalfX
+export GetHalfY, GetHalfZ, GetHighNorm, GetHistory, GetHistoryDepth, GetICRU90StoppingData, GetIndex, GetInitialMomentum
+export GetInmax, GetInnerRadius, GetInnerRadiusMinusZ, GetInnerRadiusPlusZ, GetInnerStereo, GetInstanceID, GetIntType, GetIon
+export GetIonLifeTime, GetIonisation, GetIsotope, GetIsotopeAbundance, GetIsotopeMass, GetIsotopeVector, GetKappa, GetKineticEnergy
+export GetLOGAMU, GetLOGZ, GetLUTbins, GetLastReturnCode, GetLastStepEndPoint, GetLeptonNumber, GetLineStyle, GetLineWidth
+export GetLocalExitNormal, GetLocalExitNormalAndCheck, GetLocalTime, GetLocalToGlobalTransform, GetLogicalVolume, GetLogicalVolumeAtVertex
+export GetLowNorm, GetMacroSearchPath, GetMagneticMoment, GetMass, GetMassOfMolecule, GetMasterFieldManager, GetMasterProcess
+export GetMasterProcessManager, GetMasterSensitiveDetector, GetMasterSolid, GetMaterial, GetMaterialConstPropertyNames, GetMaterialCutsCouple
+export GetMaterialPropertiesTable, GetMaterialPropertyNames, GetMatrix, GetMaxAllowedStep, GetMaxDepth, GetMaxExportLevel, GetMaxHistSize
+export GetMaxNTrack, GetMaxPhi, GetMaxTheta, GetMaxXExtent, GetMaxYExtent, GetMaxZExtent, GetMaximumEpsilonStep, GetMeanFreePath
+export GetMeanIonisationEnergy, GetMesh, GetMessage, GetMieVerboseLevel, GetMinPhi, GetMinTheta, GetMinXExtent, GetMinYExtent, GetMinZExtent
+export GetMinimumEpsilonStep, GetModel, GetMomentum, GetMomentumDirection, GetMonoEnergy, GetMotherEvent, GetMotherLogical
+export GetMotherToDaughterTransform, GetMultiplicity, GetN, GetName, GetNaturalAbundanceFlag, GetNavigator, GetNavigatorForTracking
+export GetNbOfAtomicShells, GetNbOfShellElectrons, GetNext, GetNextEdge, GetNextEdgeIndeces, GetNextEdgeIndices, GetNextFacet
+export GetNextMaterial, GetNextMaterialCutsCouple, GetNextNormal, GetNextTouchable, GetNextTouchableHandle, GetNextUnitNormal
+export GetNextVertex, GetNextVertexIndex, GetNextVolume, GetNistElementNames, GetNistFirstIsotopeN, GetNistMaterialNames
+export GetNoActiveNavigators, GetNoDaughters, GetNoFacets, GetNoVerteces, GetNoVertices, GetNoWorlds, GetNofVertices, GetNofZSections
+export GetNominalDensity, GetNonConstCurrentRun, GetNonConstUserActionInitialization, GetNonIonizingEnergyDeposit
 export GetNonconstCurrentEvent, GetNormal, GetNuclearInterLength, GetNumOfConstituents, GetNumRZCorner, GetNumSide, GetNumberActiveThreads
 export GetNumberOfAntiLambdasInAntiHypernucleus, GetNumberOfCollections, GetNumberOfCompletedSubEvent, GetNumberOfElements, GetNumberOfEvent
 export GetNumberOfEventToBeProcessed, GetNumberOfEventsToBeProcessed, GetNumberOfFacets, GetNumberOfGrips, GetNumberOfHistory
@@ -175,30 +177,30 @@ export GetParentResonanceName, GetParentResonancePDGEncoding, GetParticleCharge,
 export GetParticleEnergy, GetParticleMomentum, GetParticleMomentumDirection, GetParticleName, GetParticlePolarization, GetParticlePos
 export GetParticlePosition, GetParticleSubType, GetParticleTable, GetParticleTime, GetParticleType, GetParticleWeight, GetPathName
 export GetPauseAtBeginOfEvent, GetPauseAtEndOfEvent, GetPhi, GetPhiIndexMax, GetPhiTwist, GetPhysVolume, GetPhysicalVolume, GetPhysics
-export GetPhysicsTableDirectory, GetPhysicsTableFileName, GetPhysicsWithType, GetPinAffinity, GetPoint, GetPointEntries, GetPointInSolid
-export GetPointOnFace, GetPointOnSurface, GetPointerToVectorOfAuxiliaryPoints, GetPolX, GetPolY, GetPolZ, GetPolarAngleTheta
-export GetPolarization, GetPolish, GetPolyCorner, GetPolygon, GetPolyhedron, GetPosDisShape, GetPosDisType, GetPosDist, GetPosition
-export GetPostStepIndex, GetPostStepPoint, GetPostStepProcessVector, GetPreStepPoint, GetPressure, GetPreviousCommand, GetPreviousEvent
-export GetPreviousState, GetPrimary, GetPrimaryTransformer, GetPrimaryVertex, GetPrintProgress, GetProbability, GetProcess
-export GetProcessActivation, GetProcessDefinedStep, GetProcessIndex, GetProcessList, GetProcessListLength, GetProcessManager, GetProcessName
-export GetProcessOrdering, GetProcessSubType, GetProcessType, GetProcessVector, GetProcessVectorIndex, GetProperTime, GetProperties
-export GetProperty, GetPropertyIndex, GetPtrTopTransform, GetPx, GetPy, GetPz, GetQuantity, GetQuarkContent, GetROgeometry
-export GetRadialTolerance, GetRadius, GetRadius0, GetRadiusMinusZ, GetRadiusPlusZ, GetRadlen, GetRandomNumberStatus
+export GetPhysicsTableDirectory, GetPhysicsTableFileName, GetPhysicsWithType, GetPinAffinity, GetPoint, GetPointEntries, GetPointOnFace
+export GetPointOnSurface, GetPointerToVectorOfAuxiliaryPoints, GetPolX, GetPolY, GetPolZ, GetPolarAngleTheta, GetPolarization, GetPolish
+export GetPolyCorner, GetPolygon, GetPolyhedron, GetPosDisShape, GetPosDisType, GetPosDist, GetPosition, GetPostStepIndex
+export GetPostStepPoint, GetPostStepProcessVector, GetPreStepPoint, GetPressure, GetPreviousCommand, GetPreviousEvent, GetPreviousState
+export GetPrimary, GetPrimaryTransformer, GetPrimaryVertex, GetPrintProgress, GetProbability, GetProcess, GetProcessActivation
+export GetProcessDefinedStep, GetProcessIndex, GetProcessList, GetProcessListLength, GetProcessManager, GetProcessName, GetProcessOrdering
+export GetProcessSubType, GetProcessType, GetProcessVector, GetProcessVectorIndex, GetProperTime, GetProperties, GetProperty
+export GetPropertyIndex, GetPtrTopTransform, GetPx, GetPy, GetPz, GetQuantity, GetQuarkContent, GetROgeometry, GetRadialTolerance
+export GetRadius, GetRadius0, GetRadiusMinusZ, GetRadiusPlusZ, GetRadlen, GetRandomNumberStatus
 export GetRandomNumberStatusForProcessing, GetRandomNumberStatusForThisEvent, GetRandomNumberStatusForThisRun, GetRandomNumberStore
 export GetRandomNumberStoreDir, GetRandomNumberStorePerEvent, GetRayleighVerboseLevel, GetRed, GetRefMax, GetReflectivityLUTValue, GetRegion
 export GetRegularStructureId, GetRelativeAbundanceVector, GetReplicaNo, GetReplicaNumber, GetReplicationData, GetRmax, GetRmin, GetRotation
 export GetRotx, GetRoty, GetRotz, GetRtor, GetRunID, GetRunManagerType, GetSE, GetSPhi, GetSafety, GetSafetyHelper
-export GetSandiaTable, GetScale, GetScintByParticleType, GetScintFiniteRiseTime, GetScintStackPhotons, GetScintTrackInfo
-export GetScintTrackSecondariesFirst, GetScintVerboseLevel, GetSecondary, GetSecondaryInCurrentStep, GetSelectMacro, GetSemiAxisMax, GetSemiAxisMin
-export GetSemiAxisX, GetSemiAxisY, GetSensitiveDetector, GetSidePlane, GetSideRefVec1, GetSideRefVec2, GetSideRefVec3, GetSigmaAlpha
-export GetSinEndPhi, GetSinEndTheta, GetSinStartPhi, GetSinStartTheta, GetSmartless, GetSolid, GetSolidClosed, GetSourcePosType
-export GetStackManager, GetStartPhi, GetStartPhiAngle, GetStartThetaAngle, GetStartTime, GetState, GetStateString, GetStatus, GetStep
-export GetStepLength, GetStepStatus, GetSubEvent, GetSubEventType, GetSuppressAbortion, GetSurfaceArea, GetSurfaceNormal, GetSymAxis
-export GetSymbol, GetT0, GetTanAlpha, GetTanAlpha1, GetTanAlpha2, GetTanInnerStereo, GetTanInnerStereo2, GetTanOuterStereo
-export GetTanOuterStereo2, GetTemp, GetTemperature, GetTheta, GetThetaIndexMax, GetThreadID, GetTiltAngleAlpha, GetTolerance
-export GetTopReplicaNo, GetTopTransform, GetTopVolume, GetTopVolumeType, GetTotNbOfAtomsPerVolume, GetTotNbOfElectPerVolume
-export GetTotalElectronBindingEnergy, GetTotalEnergy, GetTotalEnergyDeposit, GetTotalMomentum, GetTotalNumberOfInteractionLengthTraversed
-export GetTouchable, GetTouchableHandle, GetTrack, GetTrackID, GetTrackLength, GetTrackStatus, GetTrackingManager
+export GetSandiaTable, GetScale, GetScintByParticleType, GetScintFiniteRiseTime, GetScintOffloadPhotons, GetScintStackPhotons
+export GetScintTrackInfo, GetScintTrackSecondariesFirst, GetScintVerboseLevel, GetSecondary, GetSecondaryInCurrentStep, GetSelectMacro
+export GetSemiAxisMax, GetSemiAxisMin, GetSemiAxisX, GetSemiAxisY, GetSensitiveDetector, GetSidePlane, GetSideRefVec1, GetSideRefVec2
+export GetSideRefVec3, GetSigmaAlpha, GetSinEndPhi, GetSinEndTheta, GetSinStartPhi, GetSinStartTheta, GetSmartless, GetSolid
+export GetSolidClosed, GetSourcePosType, GetStackManager, GetStartPhi, GetStartPhiAngle, GetStartThetaAngle, GetStartTime, GetState
+export GetStateString, GetStatus, GetStep, GetStepLength, GetStepStatus, GetSubEvent, GetSubEventType, GetSuppressAbortion
+export GetSurfaceArea, GetSurfaceNormal, GetSymAxis, GetSymbol, GetT0, GetTanAlpha, GetTanAlpha1, GetTanAlpha2, GetTanInnerStereo
+export GetTanInnerStereo2, GetTanOuterStereo, GetTanOuterStereo2, GetTemp, GetTemperature, GetTheta, GetThetaIndexMax, GetThreadID
+export GetTiltAngleAlpha, GetTolerance, GetTopReplicaNo, GetTopTransform, GetTopVolume, GetTopVolumeType, GetTotNbOfAtomsPerVolume
+export GetTotNbOfElectPerVolume, GetTotalElectronBindingEnergy, GetTotalEnergy, GetTotalEnergyDeposit, GetTotalMomentum
+export GetTotalNumberOfInteractionLengthTraversed, GetTouchable, GetTouchableHandle, GetTrack, GetTrackID, GetTrackLength, GetTrackStatus, GetTrackingManager
 export GetTrajectoryContainer, GetTransform, GetTransformation, GetTranslation, GetTwistAngle, GetType, GetUnitNormal
 export GetUserActionInitialization, GetUserDefinedEnergyHisto, GetUserDetectorConstruction, GetUserEventAction, GetUserInformation, GetUserLimits
 export GetUserMaxTime, GetUserMaxTrackLength, GetUserMinEkine, GetUserMinRange, GetUserPhysicsList, GetUserPrimaryGeneratorAction
@@ -224,89 +226,89 @@ export HepPolyhedronTetMesh, HepPolyhedronTorus, HepPolyhedronTrap, HepPolyhedro
 export HepPolyhedronTubs, Hit, IfApplyEnergyWeight, IfCheckInside, IgnoreTheIssue, InActivateFastSimulationModel, InActivated
 export InactivateAll, IncrementCurrentStepNumber, InformLastStep, Initialise, InitialiseWorker, Initialize, InitializeEventLoop
 export InitializeGeometry, InitializePhysics, InitializeStep, InitializeSteppingVerbose, InitializeThreadPool, InitializeWorker
-export InputDifferentialSpectra, InputEnergySpectra, Inside, InsideNoVoxels, Intersect, Inverse, InverseNetRotation, InverseNetTranslation
-export InverseProduct, InverseTransformAxis, InverseTransformPoint, Invert, InvertFacets, InvokeAtRestDoIt, InvokePostStepDoIt
-export IsAborted, IsActive, IsAncestor, IsAntiHypernucleus, IsApplicable, IsBelowThreshold, IsCheckModeActive, IsDaughter
-export IsDaughtersInvisible, IsDefined, IsEventCompleted, IsExtended, IsFaceted, IsFirstStepInVolume, IsForceAuxEdgeVisible
-export IsForceDrawingStyle, IsForceLineSegmentsPerCircle, IsForcedAuxEdgeVisible, IsGeneralIon, IsGeneric, IsGoodForTracking
-export IsHypernucleus, IsLastCommandOutputTreated, IsLastStepInVolume, IsMany, IsMapValid, IsMuonicAtom, IsOpen, IsParameterised
-export IsPhysicsTableRetrieved, IsRegion, IsRegularStructure, IsReplicated, IsRootRegion, IsRotated, IsShortLived, IsStoredInAscii
-export IsToOptimise, IsTranslated, IsTwisted, IsValid, IsVisible, IsWorldExisting, JoinCoplanarFacets, JustWarning
-export KeepForPostProcessing, KeepTheCurrentEvent, KeepTheEvent, KeepTheEventFlag, LBE, LUT, LambertianReflection, List, ListAlias
-export ListCommands, ListMaterials, ListModels, ListScoreColorMaps, ListSource, ListTitle, LobeReflection, LocateGlobalPointAndSetup
-export LocateGlobalPointAndUpdateTouchable, LocateGlobalPointAndUpdateTouchableHandle, LocateGlobalPointWithinVolume, Lock, Loop, LoopS, Merge, MergeRun
-export MergeScores, MergeSubEvent, MergeSubEventResults, MergeTrajectories, MergeTrajectory, MoveUpHistory, NDoit, NTP_Temperature
-export NetRotation, NetTranslation, NewLevel, NewSecondaryVector, NewStage, NewStep, NoRINDEX, Normal, NormalCondition
-export NotAtBoundary, NotCandidateForSelection, NotForced, Notify, NotifyDeletion, ParseMacroSearchPath, ParseST
-export PhysicsHasBeenModified, PolishedAirReflection, PolishedESRGrease_LUT, PolishedESR_LUT, PolishedLumirrorAirReflection
-export PolishedLumirrorGlueReflection, PolishedTeflonAirReflection, PolishedTeflon_LUT, PolishedTiOAirReflection, PolishedTyvekAirReflection
-export PolishedVM2000AirReflection, PolishedVM2000GlueReflection, Polished_LUT, PopSubEvent, PostProcessingFinished, PostStepDoIt
-export PostStepDoItAllDone, PostStepDoItOneByOne, PostStepGPIL, PostStepGetFastSimulationManagerTrigger
-export PostStepGetPhysicalInteractionLength, PostUserTrackingAction, PreUserTrackingAction, PrepareNewEvent, PreparePhysicsTable, PrepareWorkerPhysicsTable
-export Print, PrintAll, PrintElement, PrintG4Element, PrintG4Material, PrintState, PrintStatistics, PrintWarnings
-export ProcessHits, ProcessOneEvent, Product, PropagateRegion, ProposeDetectorField, QBBC, QGS_BIC, RELATIVE, ReOptimize
-export ReOptimizeMotherOf, ReSetHist, Read, ReadDataFile, ReadDichroicFile, ReadLUTDAVISFile, ReadLUTFile, ReadModule
-export ReadReflectivityLUTFile, RecordEvent, RegisterDependent, RegisterPhysics, RegisterScoringMesh, RegisterSubEventType, RegisterWorld
-export ReinitializeGeometry, RemoveAlias, RemoveAuxiliaryTrackInformation, RemoveCommand, RemoveConstProperty, RemoveDaughter
-export RemoveDependent, RemoveFastSimulationModel, RemovePhysics, RemoveProcess, RemoveProcessManager, RemoveProperty
+export InputDifferentialSpectra, InputEnergySpectra, Inside, Intersect, Inverse, InverseNetRotation, InverseNetTranslation, InverseProduct
+export InverseTransformAxis, InverseTransformPoint, Invert, InvertFacets, InvokeAtRestDoIt, InvokePostStepDoIt, IsAborted, IsActive
+export IsAncestor, IsAntiHypernucleus, IsApplicable, IsBelowThreshold, IsCheckModeActive, IsDaughter, IsDaughtersInvisible
+export IsDefined, IsEventCompleted, IsExtended, IsFaceted, IsFirstStepInVolume, IsForceAuxEdgeVisible, IsForceDrawingStyle
+export IsForceLineSegmentsPerCircle, IsForcedAuxEdgeVisible, IsGeneralIon, IsGeneric, IsGoodForTracking, IsHypernucleus, IsLastCommandOutputTreated
+export IsLastStepInVolume, IsMany, IsMapValid, IsMuonicAtom, IsOpen, IsParameterised, IsPhysicsTableRetrieved, IsRegion
+export IsRegularStructure, IsReplicated, IsRootRegion, IsRotated, IsShortLived, IsStoredInAscii, IsToOptimise, IsTranslated, IsTwisted
+export IsValid, IsVisible, IsWorldExisting, JoinCoplanarFacets, JustWarning, KeepForPostProcessing, KeepTheCurrentEvent
+export KeepTheEvent, KeepTheEventFlag, LBE, LUT, LambertianReflection, List, ListAlias, ListCommands, ListMaterials, ListModels
+export ListScoreColorMaps, ListSource, ListTitle, LobeReflection, LocateGlobalPointAndSetup, LocateGlobalPointAndUpdateTouchable
+export LocateGlobalPointAndUpdateTouchableHandle, LocateGlobalPointWithinVolume, Lock, Loop, LoopS, Merge, MergeRun, MergeScores, MergeSubEvent
+export MergeSubEventResults, MergeTrajectories, MergeTrajectory, MoveUpHistory, NDoit, NTP_Temperature, NetRotation, NetTranslation
+export NewLevel, NewSecondaryVector, NewStage, NewStep, NoRINDEX, Normal, NormalCondition, NotAtBoundary
+export NotCandidateForSelection, NotForced, Notify, NotifyDeletion, ParseMacroSearchPath, ParseST, PhysicsHasBeenModified, PolishedAirReflection
+export PolishedESRGrease_LUT, PolishedESR_LUT, PolishedLumirrorAirReflection, PolishedLumirrorGlueReflection, PolishedTeflonAirReflection
+export PolishedTeflon_LUT, PolishedTiOAirReflection, PolishedTyvekAirReflection, PolishedVM2000AirReflection, PolishedVM2000GlueReflection
+export Polished_LUT, PopSubEvent, PostProcessingFinished, PostStepDoIt, PostStepDoItAllDone, PostStepDoItOneByOne, PostStepGPIL
+export PostStepGetFastSimulationManagerTrigger, PostStepGetPhysicalInteractionLength, PostUserTrackingAction, PreUserTrackingAction, PrepareNewEvent
+export PreparePhysicsTable, PrepareWorkerPhysicsTable, Print, PrintAll, PrintElement, PrintG4Element, PrintG4Material, PrintState
+export PrintStatistics, ProcessHits, ProcessOneEvent, Product, PropagateRegion, ProposeDetectorField, QBBC, QGS_BIC, RELATIVE
+export ReOptimize, ReOptimizeMotherOf, ReSetHist, Read, ReadDataFile, ReadDichroicFile, ReadLUTDAVISFile, ReadLUTFile, ReadModule
+export ReadReflectivityLUTFile, RecordCommand, RecordEvent, RegisterDependent, RegisterPhysics, RegisterScoringMesh, RegisterSubEventType
+export RegisterWorld, ReinitializeGeometry, RemoveAlias, RemoveAuxiliaryTrackInformation, RemoveCommand, RemoveConstProperty
+export RemoveDaughter, RemoveDependent, RemoveFastSimulationModel, RemovePhysics, RemoveProcess, RemoveProcessManager, RemoveProperty
 export RemoveTrackingManager, ReplacePhysics, ReportEventDeletion, RequestWorkersProcessCommandsStack, Reset, ResetHierarchyAndLocate
 export ResetMass, ResetNavigatorAtInitialization, ResetNonIonizingEnergyDeposit, ResetNumberOfInteractionLengthLeft
 export ResetPhysicsTableRetrieved, ResetPostStepPoint, ResetPreStepPoint, ResetStackAndState, ResetStoredInAscii, ResetTotalEnergyDeposit
-export RestoreRandomNumberStatus, RestoreRndmEachEvent, RetrievePhysicsTable, RoughESRGrease_LUT, RoughESR_LUT, RoughTeflon_LUT, Rough_LUT
-export RunInitialization, RunMustBeAborted, RunTermination, SafetyFromInside, SafetyFromOutside, SameMaterial, ScoresAlreadyRecorded
-export ScoresRecorded, Set4Momentum, SetAbsorptionVerboseLevel, SetAccuraciesWithDeltaOneStep, SetAccurateSafety, SetAddPointerToName
-export SetAlias, SetAllParameters, SetAlpha, SetAngDistType, SetAntiPDGEncoding, SetApplyCuts, SetApplyCutsFlag, SetApplyToAll
-export SetAreaAccuracy, SetAreaStatistics, SetAttValues, SetBeamSigmaInAngR, SetBeamSigmaInAngX, SetBeamSigmaInAngY, SetBeamSigmaInE
-export SetBeamSigmaInR, SetBeamSigmaInX, SetBeamSigmaInY, SetBelowThresholdFlag, SetBiasAlpha, SetBiasRndm, SetBiasWeight, SetBlue
-export SetBoundaryInvokeSD, SetBoundaryVerboseLevel, SetBoundingLimits, SetCentreCoords, SetCerenkovMaxBetaChange
-export SetCerenkovMaxPhotonsPerStep, SetCerenkovStackPhotons, SetCerenkovTrackSecondariesFirst, SetCerenkovVerboseLevel, SetCerrFileName, SetCharge
-export SetChemicalFormula, SetColor, SetColour, SetControlFlag, SetCopyNo, SetCoutFileName, SetCreatorModelID, SetCreatorProcess
-export SetCubVolEpsilon, SetCubVolStatistics, SetCurrentMesh, SetCurrentSourceIntensity, SetCurrentSourceto, SetCutValue, SetCuts
-export SetCutsForRegion, SetCutsWithDefault, SetDCofThisEvent, SetDaughter, SetDaughtersInvisible, SetDefaultClassification
-export SetDefaultCutValue, SetDefaults, SetDeltaIntersection, SetDeltaOneStep, SetDeltaPhiAngle, SetDeltaThetaAngle
-export SetDensityEffectCalculatorFlag, SetDetectorField, SetDirectTransform, SetDx, SetDy, SetDz, SetEmax, SetEmin, SetEndOfEvent, SetEndTime
-export SetEnergyCutsExport, SetEnergyDisType, SetEventAborted, SetEventID, SetEventModulo, SetExceptionHandler, SetExternalNavigation
-export SetEzero, SetFacet, SetFactor, SetFieldChangesEnergy, SetFieldManager, SetFieldValue, SetFilter, SetFinish, SetFirstEntry
-export SetFirstStepFlag, SetFlatSampling, SetFocusPoint, SetForceAuxEdgeVisible, SetForceCloud, SetForceLineSegmentsPerCircle
-export SetForceNumberOfCloudPoints, SetForceSolid, SetForceWireframe, SetFrameRotation, SetFrameTranslation, SetFreeElectronDensity, SetG4code
-export SetGeometricallyLimitedStep, SetGeometryToBeOptimized, SetGlobalTime, SetGoodForTrackingFlag, SetGradient, SetGreen, SetHCofThisEvent
-export SetHCtable, SetHalfX, SetHalfY, SetHalfZ, SetIgnoreCmdNotFound, SetImportSchema, SetInitialize, SetInnerRadius
-export SetInnerRadiusMinusZ, SetInnerRadiusPlusZ, SetInnerStereo, SetInterCept, SetInvokeSD, SetKineticEnergy, SetLastCommandOutputTreated
-export SetLastStepFlag, SetLineStyle, SetLineWidth, SetLocalTime, SetLogicalVolume, SetLogicalVolumeAtVertex, SetMacroSearchPath
-export SetMagneticMoment, SetMapValid, SetMass, SetMasterProcess, SetMasterProcessManager, SetMasterUIManager, SetMaterial
-export SetMaterialCutsCouple, SetMaterialPropertiesTable, SetMaxAllowedStep, SetMaxExportLevel, SetMaxHistSize, SetMaxPhi, SetMaxTheta
-export SetMaxVoxels, SetMaximumEpsilonStep, SetMieVerboseLevel, SetMinPhi, SetMinTheta, SetMinimumEpsilonStep, SetModel, SetMomentum
-export SetMomentumDirection, SetMonoEnergy, SetMotherLogical, SetMultipleVertex, SetName, SetNaturalAbundanceFlag, SetNavigatorForTracking
-export SetNetRotation, SetNetTranslation, SetNewState, SetNext, SetNextTouchableHandle, SetNonIonizingEnergyDeposit
-export SetNumberOfAdditionalWaitingStacks, SetNumberOfEventToBeProcessed, SetNumberOfEventsToBeProcessed, SetNumberOfEventsToBeStored
-export SetNumberOfParticles, SetNumberOfThreads, SetObjectRotation, SetObjectTranslation, SetOptimisation, SetOriginTouchableHandle
-export SetOriginalParameters, SetOuterRadius, SetOuterRadiusMinusZ, SetOuterRadiusPlusZ, SetOuterStereo, SetOutputFileOverwrite
-export SetOverlapCheck, SetPDGLifeTime, SetPDGMagneticMoment, SetPDGStable, SetPDGcode, SetPILfactor, SetParAlpha, SetParPhi
-export SetParTheta, SetParentID, SetParentResonanceDef, SetParentResonanceID, SetParticleByName, SetParticleCharge, SetParticleCuts
-export SetParticleDefinition, SetParticleDefinitionID, SetParticleEnergy, SetParticleMomentum, SetParticleMomentumDirection
-export SetParticlePolarization, SetParticlePosition, SetParticleTime, SetParticleType, SetParticleWeight, SetPauseAtBeginOfEvent
-export SetPauseAtEndOfEvent, SetPhysicalVolumes, SetPhysicsTableRetrieved, SetPinAffinity, SetPointerToVectorOfAuxiliaryPoints
-export SetPolarization, SetPolish, SetPosDisShape, SetPosDisType, SetPosDistribution, SetPosRot1, SetPosRot2, SetPosition
-export SetPostStepPoint, SetPreStepPoint, SetPrimary, SetPrimaryTransformer, SetPrintProgress, SetProcessActivation
-export SetProcessDefinedStep, SetProcessManager, SetProcessOrdering, SetProcessOrderingToFirst, SetProcessOrderingToLast
-export SetProcessOrderingToSecond, SetProcessSubType, SetProcessType, SetProperTime, SetPushVerbosity, SetROgeometry, SetRadius, SetRadius0
-export SetRadiusMinusZ, SetRadiusPlusZ, SetRandomNumberStatus, SetRandomNumberStatusForProcessing, SetRandomNumberStore
-export SetRandomNumberStoreDir, SetRandomNumberStorePerEvent, SetRayleighVerboseLevel, SetRed, SetReferences, SetRegion, SetRegionExport
-export SetRegionRootFlag, SetRegularStructureId, SetReverseSearch, SetRotation, SetRunID, SetRunIDCounter, SetSDExport, SetSafety
-export SetScintByParticleType, SetScintFiniteRiseTime, SetScintStackPhotons, SetScintTrackInfo, SetScintTrackSecondariesFirst
-export SetScintVerboseLevel, SetScoreWriter, SetSecondary, SetSemiAxis, SetSensitiveDetector, SetSigmaAlpha, SetSmartless, SetSolid
-export SetSolidClosed, SetStartPhiAngle, SetStartThetaAngle, SetStartTime, SetStep, SetStepLength, SetStepStatus
-export SetSteppingManagerPointer, SetStoredInAscii, SetStripFlag, SetSubEventType, SetSuppressAbortion, SetSurfaceNormal, SetT0, SetTanAlpha
-export SetTemp, SetThetaAndPhi, SetThreadIgnore, SetThreadIgnoreInit, SetThreadPrefixString, SetThreadUseBuffer, SetTotalEnergy
-export SetTotalEnergyDeposit, SetTouchableHandle, SetTrack, SetTrackID, SetTrackStatus, SetTrajectoryContainer, SetTransform, SetTranslation
-export SetType, SetUpAnEvent, SetUpDecayChannels, SetUpForAThread, SetUpForSpecialThread, SetUseUserAngAxis, SetUserAction
-export SetUserInformation, SetUserInitialization, SetUserLimits, SetUserMaxTime, SetUserMaxTrackLength, SetUserMinEkine, SetUserMinRange
-export SetUserWRTSurface, SetVelocity, SetVerbose, SetVerboseLevel, SetVerbosity, SetVertex, SetVertexIndex, SetVertexKineticEnergy
-export SetVertexMomentumDirection, SetVertexPosition, SetVertices, SetVisAttributes, SetVisSubdivisions, SetVisibility, SetVolume1, SetVolume2
-export SetVoxelHeader, SetVoxelNavigation, SetWLS2TimeProfile, SetWLS2VerboseLevel, SetWLSTimeProfile, SetWLSVerboseLevel, SetWeight
-export SetWorldForTracking, SetWorldVolume, SetXHalfLength, SetXHalfLength1, SetXHalfLength2, SetYHalfLength, SetYHalfLength1
-export SetYHalfLength2, SetZCut, SetZCuts, SetZHalfLength, SeverityOfZeroStepping, ShowStep, SolveAlias, SpawnSubEvent, SpikeReflection
-export StackTracks, StartTracking, StepInfo, StepTooSmall, StoreEvent, StoreHistory, StorePhysicsTable
+export RestoreRandomNumberStatus, RestoreRndmEachEvent, RetrieveCompletedSubEvent, RetrievePhysicsTable, RoughESRGrease_LUT, RoughESR_LUT
+export RoughTeflon_LUT, Rough_LUT, RunInitialization, RunMustBeAborted, RunTermination, SafetyFromInside, SafetyFromOutside
+export SameMaterial, ScoresAlreadyRecorded, ScoresRecorded, Set4Momentum, SetAbsorptionVerboseLevel, SetAccuraciesWithDeltaOneStep
+export SetAccurateSafety, SetAddPointerToName, SetAlias, SetAllParameters, SetAlpha, SetAngDistType, SetAntiPDGEncoding, SetApplyCuts
+export SetApplyCutsFlag, SetApplyToAll, SetAreaAccuracy, SetAreaStatistics, SetAttValues, SetBeamSigmaInAngR, SetBeamSigmaInAngX
+export SetBeamSigmaInAngY, SetBeamSigmaInE, SetBeamSigmaInR, SetBeamSigmaInX, SetBeamSigmaInY, SetBelowThresholdFlag, SetBiasAlpha
+export SetBiasRndm, SetBiasWeight, SetBlue, SetBoundaryInvokeSD, SetBoundaryVerboseLevel, SetBoundingLimits, SetCentreCoords
+export SetCerenkovMaxBetaChange, SetCerenkovMaxPhotonsPerStep, SetCerenkovOffloadPhotons, SetCerenkovStackPhotons
+export SetCerenkovTrackSecondariesFirst, SetCerenkovVerboseLevel, SetCerrFileName, SetCharge, SetChemicalFormula, SetColor, SetColour, SetControlFlag
+export SetCopyNo, SetCoutFileName, SetCreatorModelID, SetCreatorProcess, SetCubVolEpsilon, SetCubVolStatistics, SetCurrentMesh
+export SetCurrentSourceIntensity, SetCurrentSourceto, SetCutValue, SetCuts, SetCutsForRegion, SetCutsWithDefault, SetDCofThisEvent, SetDaughter
+export SetDaughtersInvisible, SetDefaultClassification, SetDefaultCutValue, SetDefaults, SetDeltaIntersection, SetDeltaOneStep
+export SetDeltaPhiAngle, SetDeltaThetaAngle, SetDensityEffectCalculatorFlag, SetDetectorField, SetDirectTransform, SetDx, SetDy, SetDz
+export SetEmax, SetEmin, SetEndOfEvent, SetEndTime, SetEnergyCutsExport, SetEnergyDisType, SetEventAborted, SetEventID
+export SetEventModulo, SetExceptionHandler, SetExternalNavigation, SetEzero, SetFacet, SetFactor, SetFieldChangesEnergy
+export SetFieldManager, SetFieldValue, SetFilter, SetFinish, SetFirstEntry, SetFirstStepFlag, SetFlatSampling, SetFocusPoint
+export SetForceAuxEdgeVisible, SetForceCloud, SetForceLineSegmentsPerCircle, SetForceNumberOfCloudPoints, SetForceSolid, SetForceWireframe
+export SetFrameRotation, SetFrameTranslation, SetFreeElectronDensity, SetG4code, SetGeometricallyLimitedStep, SetGeometryToBeOptimized
+export SetGlobalTime, SetGoodForTrackingFlag, SetGradient, SetGreen, SetHCofThisEvent, SetHCtable, SetHalfX, SetHalfY, SetHalfZ
+export SetIgnoreCmdNotFound, SetImportSchema, SetInitialize, SetInnerRadius, SetInnerRadiusMinusZ, SetInnerRadiusPlusZ, SetInnerStereo
+export SetInterCept, SetInvokeSD, SetKineticEnergy, SetLastCommandOutputTreated, SetLastStepFlag, SetLineStyle, SetLineWidth
+export SetLocalTime, SetLogicalVolume, SetLogicalVolumeAtVertex, SetMacroSearchPath, SetMagneticMoment, SetMapValid, SetMass
+export SetMasterProcess, SetMasterProcessManager, SetMasterUIManager, SetMaterial, SetMaterialCutsCouple, SetMaterialPropertiesTable
+export SetMaxAllowedStep, SetMaxExportLevel, SetMaxHistSize, SetMaxPhi, SetMaxTheta, SetMaxVoxels, SetMaximumEpsilonStep
+export SetMieVerboseLevel, SetMinPhi, SetMinTheta, SetMinimumEpsilonStep, SetModel, SetMomentum, SetMomentumDirection, SetMonoEnergy
+export SetMotherLogical, SetMultipleVertex, SetName, SetNaturalAbundanceFlag, SetNavigatorForTracking, SetNetRotation, SetNetTranslation
+export SetNewState, SetNext, SetNextTouchableHandle, SetNonIonizingEnergyDeposit, SetNumberOfAdditionalWaitingStacks
+export SetNumberOfEventToBeProcessed, SetNumberOfEventsToBeProcessed, SetNumberOfEventsToBeStored, SetNumberOfParticles, SetNumberOfThreads
+export SetObjectRotation, SetObjectTranslation, SetOptimisation, SetOriginTouchableHandle, SetOriginalParameters, SetOuterRadius
+export SetOuterRadiusMinusZ, SetOuterRadiusPlusZ, SetOuterStereo, SetOutputFileOverwrite, SetOverlapCheck, SetPDGLifeTime
+export SetPDGMagneticMoment, SetPDGStable, SetPDGcode, SetPILfactor, SetParAlpha, SetParPhi, SetParTheta, SetParentID, SetParentResonanceDef
+export SetParentResonanceID, SetParticleByName, SetParticleCharge, SetParticleCuts, SetParticleDefinition, SetParticleDefinitionID
+export SetParticleEnergy, SetParticleMomentum, SetParticleMomentumDirection, SetParticlePolarization, SetParticlePosition
+export SetParticleTime, SetParticleType, SetParticleWeight, SetPauseAtBeginOfEvent, SetPauseAtEndOfEvent, SetPhysicalVolumes
+export SetPhysicsTableRetrieved, SetPinAffinity, SetPointerToVectorOfAuxiliaryPoints, SetPolarization, SetPolish, SetPosDisShape, SetPosDisType
+export SetPosDistribution, SetPosRot1, SetPosRot2, SetPosition, SetPostStepPoint, SetPreStepPoint, SetPrimary, SetPrimaryTransformer
+export SetPrintProgress, SetProcessActivation, SetProcessDefinedStep, SetProcessManager, SetProcessOrdering, SetProcessOrderingToFirst
+export SetProcessOrderingToLast, SetProcessOrderingToSecond, SetProcessSubType, SetProcessType, SetProperTime, SetPushVerbosity, SetROgeometry
+export SetRadius, SetRadius0, SetRadiusMinusZ, SetRadiusPlusZ, SetRandomNumberStatus, SetRandomNumberStatusForProcessing
+export SetRandomNumberStore, SetRandomNumberStoreDir, SetRandomNumberStorePerEvent, SetRayleighVerboseLevel, SetRed, SetReferences
+export SetRegion, SetRegionExport, SetRegionRootFlag, SetRegularStructureId, SetReverseSearch, SetRotation, SetRunID
+export SetRunIDCounter, SetSDExport, SetSafety, SetScintByParticleType, SetScintFiniteRiseTime, SetScintOffloadPhotons
+export SetScintStackPhotons, SetScintTrackInfo, SetScintTrackSecondariesFirst, SetScintVerboseLevel, SetScoreWriter, SetSecondary
+export SetSemiAxis, SetSensitiveDetector, SetSigmaAlpha, SetSmartless, SetSolid, SetSolidClosed, SetStartPhiAngle
+export SetStartThetaAngle, SetStartTime, SetStep, SetStepLength, SetStepStatus, SetSteppingManagerPointer, SetStoredInAscii, SetStripFlag
+export SetSubEventType, SetSuppressAbortion, SetSurfaceNormal, SetT0, SetTanAlpha, SetTemp, SetThetaAndPhi, SetThreadIgnore
+export SetThreadIgnoreInit, SetThreadPrefixString, SetThreadUseBuffer, SetTotalEnergy, SetTotalEnergyDeposit, SetTouchableHandle, SetTrack
+export SetTrackID, SetTrackStatus, SetTrajectoryContainer, SetTransform, SetTranslation, SetType, SetUpAnEvent, SetUpDecayChannels
+export SetUpForAThread, SetUpForSpecialThread, SetUseUserAngAxis, SetUserAction, SetUserInformation, SetUserInitialization
+export SetUserLimits, SetUserMaxTime, SetUserMaxTrackLength, SetUserMinEkine, SetUserMinRange, SetUserWRTSurface, SetVelocity
+export SetVerbose, SetVerboseLevel, SetVerbosity, SetVertex, SetVertexIndex, SetVertexKineticEnergy, SetVertexMomentumDirection
+export SetVertexPosition, SetVertices, SetVisAttributes, SetVisSubdivisions, SetVisibility, SetVolume1, SetVolume2, SetVoxelHeader
+export SetVoxelNavigation, SetWLS2TimeProfile, SetWLS2VerboseLevel, SetWLSTimeProfile, SetWLSVerboseLevel, SetWeight, SetWorldForTracking
+export SetWorldVolume, SetXHalfLength, SetXHalfLength1, SetXHalfLength2, SetYHalfLength, SetYHalfLength1, SetYHalfLength2, SetZCut
+export SetZCuts, SetZHalfLength, SeverityOfZeroStepping, ShowStep, SolveAlias, SpawnSubEvent, SpikeReflection, StackTracks
+export StartRecording, StartTracking, StepInfo, StepTooSmall, StoreEvent, StoreHistory, StorePhysicsTable
 export StoreRandomNumberStatusToG4Event, StoreSubEvent, StripNamePointers, StronglyForced, SubEventFinished, SurfaceNormal, TerminateEventLoop
 export TerminateOneEvent, TerminateSubEvent, TerminateWorker, ThisWorkerEndEventLoop, ThisWorkerProcessCommandsStackDone, ThisWorkerReady
 export ThisWorkerWaitForNextAction, ToBeKept, TotalInternalReflection, TotalVolumeEntities, TrackingStarted, TrajectoriesToBeMerged, Transform
@@ -334,16 +336,17 @@ export groundair, groundbackpainted, groundfrontpainted, groundlumirrorair, grou
 export groundtyvekair, groundvm2000air, groundvm2000glue, howNear, howOrthogonal, howParallel, id, id!, idxAll, idxAlongStep
 export idxAtRest, idxPostStep, index, initialize, insert, insertAt, inverse, invert, isActive, isAlongStepDoItIsEnabled
 export isAtRestDoItIsEnabled, isIdentity, isNear, isOrthogonal, isParallel, isPostStepDoItIsEnabled, kAbsorption, kBoundary, kCerenkov
-export kExternal, kInside, kMieHG, kNoProcess, kNormal, kOutside, kParameterised, kPhi, kRadial3D, kRayleigh, kReplica, kRho
-export kScintillation, kStateGas, kStateLiquid, kStateSolid, kStateUndefined, kSurface, kUndefined, kWLS, kWLS2, kXAxis, kYAxis
-export kZAxis, mag, mag2, mag2!, make_G4String, matrixMultiplication, mult!, name, norm2, ordDefault, ordInActive, ordLast
-export orthogonal, paren, perp, perp2, perpPart, phi, phiX, phiY, phiZ, physicsVector, physicsVector!, polarAngle, polished
-export polishedair, polishedbackpainted, polishedfrontpainted, polishedlumirrorair, polishedlumirrorglue, polishedteflonair
-export polishedtioair, polishedtyvekair, polishedvm2000air, polishedvm2000glue, project, pseudoRapidity, psi, push_back, put, r
-export rapidity, rectify, removeAt, removeLast, rep3x3, rep4x4, rep4x4Symmetric, restoreStatus, rho, rndmSaveThisEvent
-export rndmSaveThisRun, rotate, rotateAxes, rotateUz, rotateX, rotateY, rotateZ, row1, row2, row3, row4, rowX, rowY, rowZ, saveStatus
-export set, setAxis, setCylEta, setCylTheta, setDelta, setEta, setIdentity, setMag, setPerp, setPhi, setPolar, setPsi, setR
-export setREtaPhi, setRThetaPhi, setRho, setRhoPhiEta, setRhoPhiTheta, setRhoPhiZ, setRows, setSeed, setSeeds, setTheta, setX
-export setY, setZ, shoot, shootArray, showStatus, std!pair, sub!, subtract, theta, thetaX, thetaY, thetaZ, toG4ThreeVector
-export transform, tt, tx, tx!, ty, ty!, type, type!, typeDoIt, typeGPIL, tz, tz!, unified, unit, unit!, value, value!
-export vectorMultiplication, vertexUnweightedMean, x, x_ray, xt, xx, xy, xz, y, yt, yx, yy, yz, z, zt, zx, zy, zz
+export kCerenkovDefault, kElectroMagnetic, kExternal, kGravity, kInside, kMagnetic, kMieHG, kNoProcess, kNormal, kOutside
+export kParameterised, kPhi, kRadial3D, kRayleigh, kReplica, kRho, kScintillation, kScintillationDefault, kStateGas, kStateLiquid
+export kStateSolid, kStateUndefined, kSurface, kUndefined, kUserFieldType, kWLS, kWLS2, kXAxis, kYAxis, kZAxis, mag, mag2, mag2!
+export make_G4String, matrixMultiplication, mult!, name, norm2, ordDefault, ordInActive, ordLast, orthogonal, paren, perp, perp2
+export perpPart, phi, phiX, phiY, phiZ, physicsVector, physicsVector!, polarAngle, polished, polishedair, polishedbackpainted
+export polishedfrontpainted, polishedlumirrorair, polishedlumirrorglue, polishedteflonair, polishedtioair, polishedtyvekair
+export polishedvm2000air, polishedvm2000glue, project, pseudoRapidity, psi, push_back, put, r, rapidity, rectify, removeAt, removeLast
+export rep3x3, rep4x4, rep4x4Symmetric, restoreStatus, rho, rndmSaveThisEvent, rndmSaveThisRun, rotate, rotateAxes, rotateUz
+export rotateX, rotateY, rotateZ, row1, row2, row3, row4, rowX, rowY, rowZ, saveStatus, set, setAxis, setCylEta, setCylTheta
+export setDelta, setEta, setIdentity, setMag, setPerp, setPhi, setPolar, setPsi, setR, setREtaPhi, setRThetaPhi, setRho
+export setRhoPhiEta, setRhoPhiTheta, setRhoPhiZ, setRows, setSeed, setSeeds, setTheta, setX, setY, setZ, shoot, shootArray
+export showStatus, std!pair, sub!, subtract, theta, thetaX, thetaY, thetaZ, toG4ThreeVector, transform, tt, tx, tx!, ty, ty!, type
+export type!, typeDoIt, typeGPIL, tz, tz!, unified, unit, unit!, value, value!, vectorMultiplication, vertexUnweightedMean, x
+export x_ray, xt, xx, xy, xz, y, yt, yx, yy, yz, z, zt, zx, zy, zz

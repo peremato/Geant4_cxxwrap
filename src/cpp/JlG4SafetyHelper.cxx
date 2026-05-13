@@ -17,7 +17,7 @@ struct JlG4SafetyHelper: public Wrapper {
 
   JlG4SafetyHelper(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4SafetyHelper (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4SafetyHelper.hh:46:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4SafetyHelper.hh:51:7
     jlcxx::TypeWrapper<G4SafetyHelper>  t = jlModule.add_type<G4SafetyHelper>("G4SafetyHelper");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4SafetyHelper>>(new jlcxx::TypeWrapper<G4SafetyHelper>(jlModule, t));
   }

@@ -18,7 +18,7 @@ struct JlG4PolyhedronParaboloid: public Wrapper {
 
   JlG4PolyhedronParaboloid(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4PolyhedronParaboloid (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:271:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:271:7
     jlcxx::TypeWrapper<G4PolyhedronParaboloid>  t = jlModule.add_type<G4PolyhedronParaboloid>("G4PolyhedronParaboloid",
       jlcxx::julia_base_type<G4Polyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4PolyhedronParaboloid>>(new jlcxx::TypeWrapper<G4PolyhedronParaboloid>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlG4PolyhedronParaboloid: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4PolyhedronParaboloid::G4PolyhedronParaboloid(G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:273:3
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:273:3
     t.constructor<G4double, G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("r1"), jlcxx::arg("r2"), jlcxx::arg("dz"), jlcxx::arg("sPhi"), jlcxx::arg("dPhi")    );
   }
 

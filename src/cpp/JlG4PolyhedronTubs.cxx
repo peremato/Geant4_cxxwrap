@@ -18,7 +18,7 @@ struct JlG4PolyhedronTubs: public Wrapper {
 
   JlG4PolyhedronTubs(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4PolyhedronTubs (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:264:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:264:7
     jlcxx::TypeWrapper<G4PolyhedronTubs>  t = jlModule.add_type<G4PolyhedronTubs>("G4PolyhedronTubs",
       jlcxx::julia_base_type<G4Polyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4PolyhedronTubs>>(new jlcxx::TypeWrapper<G4PolyhedronTubs>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlG4PolyhedronTubs: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4PolyhedronTubs::G4PolyhedronTubs(G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4Polyhedron.hh:266:3
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:266:3
     t.constructor<G4double, G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("Rmin"), jlcxx::arg("Rmax"), jlcxx::arg("Dz"), jlcxx::arg("Phi1"), jlcxx::arg("Dphi")    );
   }
 

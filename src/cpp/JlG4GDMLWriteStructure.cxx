@@ -17,7 +17,7 @@ struct JlG4GDMLWriteStructure: public Wrapper {
 
   JlG4GDMLWriteStructure(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4GDMLWriteStructure (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/40f6fc0de669f0d3e0a749c73a29fe79804135d5/include/Geant4/G4GDMLWriteStructure.hh:51:7
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4GDMLWriteStructure.hh:51:7
     jlcxx::TypeWrapper<G4GDMLWriteStructure>  t = jlModule.add_type<G4GDMLWriteStructure>("G4GDMLWriteStructure");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4GDMLWriteStructure>>(new jlcxx::TypeWrapper<G4GDMLWriteStructure>(jlModule, t));
   }
