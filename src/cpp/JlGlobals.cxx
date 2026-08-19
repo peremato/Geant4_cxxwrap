@@ -198,93 +198,98 @@ struct JlGlobal: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for size_t size(const G4LogicalVolumeStore *) (" __HERE__ ")");
     // signature to use in the veto list: size_t size(const G4LogicalVolumeStore *)
-    // defined in cpp/Geant4Wrap.h:279:15
+    // defined in cpp/Geant4Wrap.h:292:15
     t.method("size", [](const G4LogicalVolumeStore * arg0)->size_t { return size(arg0); }, jlcxx::arg("this"), jlcxx::arg("st"));
 
     DEBUG_MSG("Adding wrapper for G4LogicalVolume * GetVolume(const G4LogicalVolumeStore *, size_t) (" __HERE__ ")");
     // signature to use in the veto list: G4LogicalVolume * GetVolume(const G4LogicalVolumeStore *, size_t)
-    // defined in cpp/Geant4Wrap.h:280:25
+    // defined in cpp/Geant4Wrap.h:293:25
     t.method("GetVolume", [](const G4LogicalVolumeStore * arg0, size_t arg1)->G4LogicalVolume * { return GetVolume(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("st"), jlcxx::arg("indx"));
 
     DEBUG_MSG("Adding wrapper for G4PolyconeSideRZ & GetPolyCorner(const G4Polycone &, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4PolyconeSideRZ & GetPolyCorner(const G4Polycone &, G4int)
-    // defined in cpp/Geant4Wrap.h:287:19
+    // defined in cpp/Geant4Wrap.h:300:19
     t.method("GetPolyCorner", [](const G4Polycone & arg0, G4int arg1)->G4PolyconeSideRZ & { return GetPolyCorner(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for G4PolyconeSideRZ & GetPolyCorner(const G4GenericPolycone &, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4PolyconeSideRZ & GetPolyCorner(const G4GenericPolycone &, G4int)
-    // defined in cpp/Geant4Wrap.h:288:19
+    // defined in cpp/Geant4Wrap.h:301:19
     t.method("GetPolyCorner", [](const G4GenericPolycone & arg0, G4int arg1)->G4PolyconeSideRZ & { return GetPolyCorner(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for G4PolyhedraSideRZ & GetPolyCorner(const G4Polyhedra &, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4PolyhedraSideRZ & GetPolyCorner(const G4Polyhedra &, G4int)
-    // defined in cpp/Geant4Wrap.h:289:20
+    // defined in cpp/Geant4Wrap.h:302:20
     t.method("GetPolyCorner", [](const G4Polyhedra & arg0, G4int arg1)->G4PolyhedraSideRZ & { return GetPolyCorner(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for void SetParticleByName(G4ParticleGun *, const char *) (" __HERE__ ")");
     // signature to use in the veto list: void SetParticleByName(G4ParticleGun *, const char *)
-    // defined in cpp/Geant4Wrap.h:291:6
+    // defined in cpp/Geant4Wrap.h:304:6
     t.method("SetParticleByName", [](G4ParticleGun * arg0, const char * arg1)->void { SetParticleByName(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("gun"), jlcxx::arg("pname"));
 
     DEBUG_MSG("Adding wrapper for G4ParticleDefinition * FindParticle(const char *) (" __HERE__ ")");
     // signature to use in the veto list: G4ParticleDefinition * FindParticle(const char *)
-    // defined in cpp/Geant4Wrap.h:292:23
+    // defined in cpp/Geant4Wrap.h:305:23
     t.method("FindParticle", [](const char * arg0)->G4ParticleDefinition * { return FindParticle(arg0); }, jlcxx::arg("this"), jlcxx::arg("pname"));
 
     DEBUG_MSG("Adding wrapper for G4ParticleDefinition * GetIon(G4int, G4int, G4double, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4ParticleDefinition * GetIon(G4int, G4int, G4double, G4int)
-    // defined in cpp/Geant4Wrap.h:293:23
+    // defined in cpp/Geant4Wrap.h:306:23
     t.method("GetIon", [](G4int arg0, G4int arg1, G4double arg2)->G4ParticleDefinition * { return GetIon(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("Z"), jlcxx::arg("A"), jlcxx::arg("E"));
     t.method("GetIon", [](G4int arg0, G4int arg1, G4double arg2, G4int arg3)->G4ParticleDefinition * { return GetIon(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("Z"), jlcxx::arg("A"), jlcxx::arg("E"), jlcxx::arg("J"));
 
     DEBUG_MSG("Adding wrapper for G4String make_G4String(const char *) (" __HERE__ ")");
     // signature to use in the veto list: G4String make_G4String(const char *)
-    // defined in cpp/Geant4Wrap.h:294:17
+    // defined in cpp/Geant4Wrap.h:307:17
     t.method("make_G4String", [](const char * arg0)->G4String { return make_G4String(arg0); }, jlcxx::arg("this"), jlcxx::arg("s"));
 
     DEBUG_MSG("Adding wrapper for char * G4JL_getenv(const char *) (" __HERE__ ")");
     // signature to use in the veto list: char * G4JL_getenv(const char *)
-    // defined in cpp/Geant4Wrap.h:295:7
+    // defined in cpp/Geant4Wrap.h:308:7
     t.method("G4JL_getenv", [](const char * arg0)->char * { return G4JL_getenv(arg0); }, jlcxx::arg("this"), jlcxx::arg("x"));
 
     DEBUG_MSG("Adding wrapper for int G4JL_setenv(const char *, const char *) (" __HERE__ ")");
     // signature to use in the veto list: int G4JL_setenv(const char *, const char *)
-    // defined in cpp/Geant4Wrap.h:296:7
+    // defined in cpp/Geant4Wrap.h:309:7
     t.method("G4JL_setenv", [](const char * arg0, const char * arg1)->int { return G4JL_setenv(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("x"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for void G4JL_init() (" __HERE__ ")");
     // signature to use in the veto list: void G4JL_init()
-    // defined in cpp/Geant4Wrap.h:297:7
+    // defined in cpp/Geant4Wrap.h:310:7
     t.method("G4JL_init", []()->void { G4JL_init(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JL_println(const char *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JL_println(const char *)
-    // defined in cpp/Geant4Wrap.h:298:7
+    // defined in cpp/Geant4Wrap.h:311:7
     t.method("G4JL_println", [](const char * arg0)->void { G4JL_println(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
+
+    DEBUG_MSG("Adding wrapper for void G4JL_setupElectroMagneticField(G4FieldManager *, G4Field *, G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4JL_setupElectroMagneticField(G4FieldManager *, G4Field *, G4double)
+    // defined in cpp/Geant4Wrap.h:312:7
+    t.method("G4JL_setupElectroMagneticField", [](G4FieldManager * arg0, G4Field * arg1, G4double arg2)->void { G4JL_setupElectroMagneticField(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("fieldMgr"), jlcxx::arg("field"), jlcxx::arg("minStep"));
 
     DEBUG_MSG("Adding wrapper for void gc_safe_enter() (" __HERE__ ")");
     // signature to use in the veto list: void gc_safe_enter()
-    // defined in cpp/Geant4Wrap.h:301:13
+    // defined in cpp/Geant4Wrap.h:315:13
     t.method("gc_safe_enter", []()->void { gc_safe_enter(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void gc_safe_leave() (" __HERE__ ")");
     // signature to use in the veto list: void gc_safe_leave()
-    // defined in cpp/Geant4Wrap.h:309:13
+    // defined in cpp/Geant4Wrap.h:323:13
     t.method("gc_safe_leave", []()->void { gc_safe_leave(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector toG4ThreeVector(const G4Point3D &) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector toG4ThreeVector(const G4Point3D &)
-    // defined in cpp/Geant4Wrap.h:320:22
+    // defined in cpp/Geant4Wrap.h:334:22
     t.method("toG4ThreeVector", [](const G4Point3D & arg0)->G4ThreeVector { return toG4ThreeVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for double _getindex(const G4Point3D &, size_t) (" __HERE__ ")");
     // signature to use in the veto list: double _getindex(const G4Point3D &, size_t)
-    // defined in cpp/Geant4Wrap.h:321:15
+    // defined in cpp/Geant4Wrap.h:335:15
     t.method("_getindex", [](const G4Point3D & arg0, size_t arg1)->double { return _getindex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for double _getindex(const G4Normal3D &, size_t) (" __HERE__ ")");
     // signature to use in the veto list: double _getindex(const G4Normal3D &, size_t)
-    // defined in cpp/Geant4Wrap.h:322:15
+    // defined in cpp/Geant4Wrap.h:336:15
     t.method("_getindex", [](const G4Normal3D & arg0, size_t arg1)->double { return _getindex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for CLHEP::HepBoost CLHEP::inverseOf(const CLHEP::HepBoost &) (" __HERE__ ")");

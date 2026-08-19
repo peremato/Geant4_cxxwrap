@@ -18,7 +18,7 @@ struct JlG4JLGeneratorAction: public Wrapper {
 
   JlG4JLGeneratorAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLGeneratorAction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:151:7
+    // defined in cpp/Geant4Wrap.h:153:7
     jlcxx::TypeWrapper<G4JLGeneratorAction>  t = jlModule.add_type<G4JLGeneratorAction>("G4JLGeneratorAction",
       jlcxx::julia_base_type<G4VUserPrimaryGeneratorAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLGeneratorAction>>(new jlcxx::TypeWrapper<G4JLGeneratorAction>(jlModule, t));
@@ -29,12 +29,12 @@ struct JlG4JLGeneratorAction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLGeneratorAction::G4JLGeneratorAction(generate_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:153:3
+    // defined in cpp/Geant4Wrap.h:155:3
     t.constructor<generate_f, void *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("f"), jlcxx::arg("d")    );
 
     DEBUG_MSG("Adding wrapper for void G4JLGeneratorAction::GeneratePrimaries(G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLGeneratorAction::GeneratePrimaries(G4Event *)
-    // defined in cpp/Geant4Wrap.h:155:8
+    // defined in cpp/Geant4Wrap.h:157:8
     t.method("GeneratePrimaries", [](G4JLGeneratorAction& a, G4Event * arg0)->void { a.GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("event"));
     t.method("GeneratePrimaries", [](G4JLGeneratorAction* a, G4Event * arg0)->void { a->GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("event"));
   }

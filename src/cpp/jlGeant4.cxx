@@ -99,6 +99,8 @@ class JlG4PrimaryParticle;
 class JlG4PrimaryVertex;
 class JlG4ParticleGun;
 class JlG4UserWorkerInitialization;
+class JlG4ElectroMagneticField;
+class JlG4ElectricField;
 class JlG4LogicalVolumeStore;
 class JlG4VNotifier;
 class JlG4VStateDependent;
@@ -117,6 +119,7 @@ class JlG4JLParticleGun;
 class JlG4JLWorkerInitialization;
 class JlG4JLGeneratorAction;
 class JlG4JLMagField;
+class JlG4JLElecField;
 class JlG4JLSteppingAction;
 class JlG4JLTrackingAction;
 class JlG4JLRunAction;
@@ -298,6 +301,7 @@ class JlG4SubtractionSolid;
 class JlG4IntersectionSolid;
 class JlG4TriangularFacet;
 class JlG4UniformMagField;
+class JlG4UniformElectricField;
 class JlG4Colour;
 class JlG4VScoringMesh;
 class JlG4VScoreWriter;
@@ -393,6 +397,8 @@ std::shared_ptr<Wrapper> newJlG4PrimaryParticle(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PrimaryVertex(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ParticleGun(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4UserWorkerInitialization(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4ElectroMagneticField(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4ElectricField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4LogicalVolumeStore(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VNotifier(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VStateDependent(jlcxx::Module&);
@@ -411,6 +417,7 @@ std::shared_ptr<Wrapper> newJlG4JLParticleGun(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLWorkerInitialization(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLGeneratorAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLMagField(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4JLElecField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLSteppingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLTrackingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLRunAction(jlcxx::Module&);
@@ -592,6 +599,7 @@ std::shared_ptr<Wrapper> newJlG4SubtractionSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4IntersectionSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TriangularFacet(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4UniformMagField(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4UniformElectricField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Colour(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VScoringMesh(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VScoreWriter(jlcxx::Module&);
@@ -1099,6 +1107,8 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4PrimaryVertex(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ParticleGun(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4UserWorkerInitialization(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4ElectroMagneticField(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4ElectricField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4LogicalVolumeStore(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VNotifier(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VStateDependent(jlModule)),
@@ -1117,6 +1127,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4JLWorkerInitialization(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLGeneratorAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLMagField(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4JLElecField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLSteppingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLTrackingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLRunAction(jlModule)),
@@ -1298,6 +1309,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4IntersectionSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TriangularFacet(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4UniformMagField(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4UniformElectricField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Colour(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VScoringMesh(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VScoreWriter(jlModule)),

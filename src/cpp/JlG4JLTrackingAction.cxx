@@ -18,7 +18,7 @@ struct JlG4JLTrackingAction: public Wrapper {
 
   JlG4JLTrackingAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLTrackingAction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:187:7
+    // defined in cpp/Geant4Wrap.h:200:7
     jlcxx::TypeWrapper<G4JLTrackingAction>  t = jlModule.add_type<G4JLTrackingAction>("G4JLTrackingAction",
       jlcxx::julia_base_type<G4UserTrackingAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLTrackingAction>>(new jlcxx::TypeWrapper<G4JLTrackingAction>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlG4JLTrackingAction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLTrackingAction::G4JLTrackingAction(trackaction_f, void *, trackaction_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:189:5
+    // defined in cpp/Geant4Wrap.h:202:5
     t.constructor<trackaction_f>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("pre")    );
     t.constructor<trackaction_f, void *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("pre"), jlcxx::arg("pre_d")    );
     t.constructor<trackaction_f, void *, trackaction_f>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("pre"), jlcxx::arg("pre_d"), jlcxx::arg("post")    );
@@ -38,13 +38,13 @@ struct JlG4JLTrackingAction: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4JLTrackingAction::PreUserTrackingAction(const G4Track *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLTrackingAction::PreUserTrackingAction(const G4Track *)
-    // defined in cpp/Geant4Wrap.h:193:10
+    // defined in cpp/Geant4Wrap.h:206:10
     t.method("PreUserTrackingAction", [](G4JLTrackingAction& a, const G4Track * arg0)->void { a.PreUserTrackingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("track"));
     t.method("PreUserTrackingAction", [](G4JLTrackingAction* a, const G4Track * arg0)->void { a->PreUserTrackingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("track"));
 
     DEBUG_MSG("Adding wrapper for void G4JLTrackingAction::PostUserTrackingAction(const G4Track *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLTrackingAction::PostUserTrackingAction(const G4Track *)
-    // defined in cpp/Geant4Wrap.h:194:10
+    // defined in cpp/Geant4Wrap.h:207:10
     t.method("PostUserTrackingAction", [](G4JLTrackingAction& a, const G4Track * arg0)->void { a.PostUserTrackingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("track"));
     t.method("PostUserTrackingAction", [](G4JLTrackingAction* a, const G4Track * arg0)->void { a->PostUserTrackingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("track"));
   }
