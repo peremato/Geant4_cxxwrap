@@ -15,6 +15,7 @@ class JlG4String;
 class JlG4ProcessManager;
 class JlG4ParticleTable;
 class JlG4PDefManager;
+class JlG4ProductionCuts;
 class JlG4FieldManager;
 class JlG4Field;
 class JlG4MagneticField;
@@ -61,23 +62,26 @@ class JlHepGeom_ScaleY3D;
 class JlHepGeom_ScaleZ3D;
 class JlG4AffineTransform;
 class JlG4NavigationHistory;
+class JlG4RegionData;
+class JlG4FastSimulationManager;
+class JlG4UserSteppingAction;
+class JlG4Region;
+class JlG4UserLimits;
+class JlG4Material;
+class JlG4MaterialCutsCouple;
 class JlG4LVData;
 class JlG4VSolid;
 class JlG4VSensitiveDetector;
-class JlG4Material;
-class JlG4MaterialCutsCouple;
-class JlG4UserLimits;
 class JlG4SmartVoxelHeader;
-class JlG4Region;
 class JlG4VisAttributes;
-class JlG4FastSimulationManager;
 class JlG4TouchableHistory;
 class JlG4Isotope;
 class JlG4Element;
 class JlG4IonisParamElm;
+class JlG4IonisParamMat;
+class JlG4DensityEffectCalculator;
 class JlG4MaterialPropertiesTable;
 class JlG4PhysicsFreeVector;
-class JlG4IonisParamMat;
 class JlG4SandiaTable;
 class JlG4StepPoint;
 class JlG4ReferenceCountedHandle;
@@ -92,12 +96,27 @@ class JlG4VUserActionInitialization;
 class JlG4VSteppingVerbose;
 class JlG4VUserPrimaryGeneratorAction;
 class JlG4Event;
-class JlG4UserSteppingAction;
 class JlG4SteppingManager;
 class JlG4VPrimaryGenerator;
 class JlG4PrimaryParticle;
 class JlG4PrimaryVertex;
 class JlG4ParticleGun;
+class JlG4VVolumeMaterialScanner;
+class JlG4CSGSolid;
+class JlG4Box;
+class JlG4Tubs;
+class JlG4Trd;
+class JlG4Trap;
+class JlG4Cons;
+class JlG4Sphere;
+class JlG4Orb;
+class JlG4Ellipsoid;
+class JlG4Torus;
+class JlG4Para;
+class JlG4VCSGfaceted;
+class JlG4Polycone;
+class JlG4Polyhedra;
+class JlG4Hype;
 class JlG4UserWorkerInitialization;
 class JlG4ElectroMagneticField;
 class JlG4ElectricField;
@@ -120,6 +139,7 @@ class JlG4JLWorkerInitialization;
 class JlG4JLGeneratorAction;
 class JlG4JLMagField;
 class JlG4JLElecField;
+class JlG4JLParameterisation;
 class JlG4JLSteppingAction;
 class JlG4JLTrackingAction;
 class JlG4JLRunAction;
@@ -127,11 +147,8 @@ class JlG4JLEventAction;
 class JlG4JLStackingAction;
 class JlG4JLStateDependent;
 class JlG4PolyconeSideRZ;
-class JlG4VCSGfaceted;
-class JlG4Polycone;
 class JlG4GenericPolycone;
 class JlG4PolyhedraSideRZ;
-class JlG4Polyhedra;
 class Jlstd_pair;
 class JlG4VTrajectory;
 class JlG4VTrajectoryPoint;
@@ -178,11 +195,14 @@ class JlG4GeneralParticleSource;
 class JlG4VFastSimulationModel;
 class JlG4NistManager;
 class JlG4ICRU90StoppingData;
-class JlG4CSGSolid;
 class JlG4SteppingVerbose;
 class JlG4PVPlacement;
 class JlG4ReplicaData;
 class JlG4PVReplica;
+class JlG4PVParameterised;
+class JlG4RegionStore;
+class JlG4ProductionCutsTable;
+class JlG4MCCIndexConversionTable;
 class JlG4TransportationManager;
 class JlG4SafetyHelper;
 class JlG4GDMLAuxStructType;
@@ -229,7 +249,6 @@ class JlG4PolyhedronEllipticalCone;
 class JlG4PolyhedronHyperbolicMirror;
 class JlG4PolyhedronTetMesh;
 class JlG4PolyhedronBoxMesh;
-class JlG4Box;
 class JlG4VertexInfo;
 class JlG4VertexComparator;
 class JlG4TessellatedSolid;
@@ -238,19 +257,9 @@ class JlG4Voxelizer;
 class JlG4ExtrudedSolid;
 class JlG4ExtrudedSolid_ZSection;
 class JlG4MultiUnion;
-class JlG4Trd;
 class JlTrapSidePlane;
-class JlG4Trap;
-class JlG4Cons;
-class JlG4Sphere;
-class JlG4Orb;
-class JlG4Ellipsoid;
 class JlG4PolyconeHistorical;
 class JlG4PolyhedraHistorical;
-class JlG4Torus;
-class JlG4Para;
-class JlG4Hype;
-class JlG4Tubs;
 class JlG4GDMLParser;
 class JlG4GDMLReadStructure;
 class JlG4GDMLWriteStructure;
@@ -277,6 +286,8 @@ class JlG4EmStandardPhysics;
 class JlG4RadioactiveDecayPhysics;
 class JlG4OpBoundaryProcess;
 class JlG4StepLimiterPhysics;
+class JlG4EmParameters;
+class JlG4EmSaturation;
 class JlG4HCtable;
 class JlG4CutTubs;
 class JlG4EllipticalTube;
@@ -313,6 +324,7 @@ std::shared_ptr<Wrapper> newJlG4String(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ProcessManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ParticleTable(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PDefManager(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4ProductionCuts(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4FieldManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Field(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4MagneticField(jlcxx::Module&);
@@ -359,23 +371,26 @@ std::shared_ptr<Wrapper> newJlHepGeom_ScaleY3D(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlHepGeom_ScaleZ3D(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4AffineTransform(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4NavigationHistory(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4RegionData(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4FastSimulationManager(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4UserSteppingAction(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Region(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4UserLimits(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Material(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4MaterialCutsCouple(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4LVData(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VSensitiveDetector(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Material(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4MaterialCutsCouple(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4UserLimits(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SmartVoxelHeader(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Region(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VisAttributes(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4FastSimulationManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TouchableHistory(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Isotope(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Element(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4IonisParamElm(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4IonisParamMat(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4DensityEffectCalculator(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4MaterialPropertiesTable(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PhysicsFreeVector(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4IonisParamMat(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SandiaTable(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4StepPoint(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ReferenceCountedHandle(jlcxx::Module&);
@@ -390,12 +405,27 @@ std::shared_ptr<Wrapper> newJlG4VUserActionInitialization(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VSteppingVerbose(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VUserPrimaryGeneratorAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4Event(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4UserSteppingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SteppingManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VPrimaryGenerator(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PrimaryParticle(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PrimaryVertex(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ParticleGun(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VVolumeMaterialScanner(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4CSGSolid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Box(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Tubs(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Trd(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Trap(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Cons(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Sphere(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Orb(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Ellipsoid(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Torus(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Para(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4VCSGfaceted(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Polycone(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Polyhedra(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4Hype(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4UserWorkerInitialization(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ElectroMagneticField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ElectricField(jlcxx::Module&);
@@ -418,6 +448,7 @@ std::shared_ptr<Wrapper> newJlG4JLWorkerInitialization(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLGeneratorAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLMagField(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLElecField(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4JLParameterisation(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLSteppingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLTrackingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLRunAction(jlcxx::Module&);
@@ -425,11 +456,8 @@ std::shared_ptr<Wrapper> newJlG4JLEventAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLStackingAction(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4JLStateDependent(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyconeSideRZ(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4VCSGfaceted(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Polycone(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GenericPolycone(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyhedraSideRZ(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Polyhedra(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlstd_pair(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VTrajectory(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VTrajectoryPoint(jlcxx::Module&);
@@ -476,11 +504,14 @@ std::shared_ptr<Wrapper> newJlG4GeneralParticleSource(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VFastSimulationModel(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4NistManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ICRU90StoppingData(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4CSGSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SteppingVerbose(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PVPlacement(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ReplicaData(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PVReplica(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4PVParameterised(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4RegionStore(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4ProductionCutsTable(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4MCCIndexConversionTable(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TransportationManager(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4SafetyHelper(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GDMLAuxStructType(jlcxx::Module&);
@@ -527,7 +558,6 @@ std::shared_ptr<Wrapper> newJlG4PolyhedronEllipticalCone(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyhedronHyperbolicMirror(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyhedronTetMesh(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyhedronBoxMesh(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Box(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VertexInfo(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4VertexComparator(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4TessellatedSolid(jlcxx::Module&);
@@ -536,19 +566,9 @@ std::shared_ptr<Wrapper> newJlG4Voxelizer(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ExtrudedSolid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4ExtrudedSolid_ZSection(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4MultiUnion(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Trd(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlTrapSidePlane(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Trap(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Cons(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Sphere(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Orb(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Ellipsoid(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyconeHistorical(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4PolyhedraHistorical(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Torus(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Para(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Hype(jlcxx::Module&);
-std::shared_ptr<Wrapper> newJlG4Tubs(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GDMLParser(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GDMLReadStructure(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4GDMLWriteStructure(jlcxx::Module&);
@@ -575,6 +595,8 @@ std::shared_ptr<Wrapper> newJlG4EmStandardPhysics(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4RadioactiveDecayPhysics(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4OpBoundaryProcess(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4StepLimiterPhysics(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4EmParameters(jlcxx::Module&);
+std::shared_ptr<Wrapper> newJlG4EmSaturation(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4HCtable(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4CutTubs(jlcxx::Module&);
 std::shared_ptr<Wrapper> newJlG4EllipticalTube(jlcxx::Module&);
@@ -649,6 +671,15 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
   jlModule.set_const("G4Threading!MASTER_ID", static_cast<int>(G4Threading::MASTER_ID));
   jlModule.set_const("G4Threading!WORKER_ID", static_cast<int>(G4Threading::WORKER_ID));
   jlModule.set_const("G4Threading!GENERICTHREAD_ID", static_cast<int>(G4Threading::GENERICTHREAD_ID));
+
+  DEBUG_MSG("Adding wrapper for enum G4ProductionCutsIndex (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCuts.hh:45:6
+  jlModule.add_bits<G4ProductionCutsIndex>("G4ProductionCutsIndex", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("idxG4GammaCut", idxG4GammaCut);
+  jlModule.set_const("idxG4ElectronCut", idxG4ElectronCut);
+  jlModule.set_const("idxG4PositronCut", idxG4PositronCut);
+  jlModule.set_const("idxG4ProtonCut", idxG4ProtonCut);
+  jlModule.set_const("NumberOfG4CutIndex", NumberOfG4CutIndex);
 
   DEBUG_MSG("Adding anonymous enum defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/ThreeVector.h:42:3 (" __HERE__ ")");
   // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/ThreeVector.h:42:3
@@ -998,6 +1029,77 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
   jlModule.set_const("CoatedDielectricRefraction", CoatedDielectricRefraction);
   jlModule.set_const("CoatedDielectricFrustratedTransmission", CoatedDielectricFrustratedTransmission);
 
+  DEBUG_MSG("Adding wrapper for enum G4eSingleScatteringType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:66:6
+  jlModule.add_bits<G4eSingleScatteringType>("G4eSingleScatteringType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fWVI", fWVI);
+  jlModule.set_const("fMott", fMott);
+  jlModule.set_const("fDPWA", fDPWA);
+
+  DEBUG_MSG("Adding wrapper for enum G4TransportationWithMscType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:73:12
+  jlModule.add_bits<G4TransportationWithMscType>("G4TransportationWithMscType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("G4TransportationWithMscType!fDisabled", G4TransportationWithMscType::fDisabled);
+  jlModule.set_const("G4TransportationWithMscType!fEnabled", G4TransportationWithMscType::fEnabled);
+  jlModule.set_const("G4TransportationWithMscType!fMultipleSteps", G4TransportationWithMscType::fMultipleSteps);
+
+  DEBUG_MSG("Adding wrapper for enum G4EmFluctuationType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:80:6
+  jlModule.add_bits<G4EmFluctuationType>("G4EmFluctuationType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fDummyFluctuation", fDummyFluctuation);
+  jlModule.set_const("fUniversalFluctuation", fUniversalFluctuation);
+  jlModule.set_const("fUrbanFluctuation", fUrbanFluctuation);
+
+  DEBUG_MSG("Adding wrapper for enum G4PositronAtRestModelType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:87:6
+  jlModule.add_bits<G4PositronAtRestModelType>("G4PositronAtRestModelType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fSimplePositronium", fSimplePositronium);
+  jlModule.set_const("fAllisonPositronium", fAllisonPositronium);
+  jlModule.set_const("fOrePowell", fOrePowell);
+  jlModule.set_const("fOrePowellPolar", fOrePowellPolar);
+
+  DEBUG_MSG("Adding wrapper for enum G4EmFluoDirectory (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmFluoDirectory.hh:42:6
+  jlModule.add_bits<G4EmFluoDirectory>("G4EmFluoDirectory", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fluoDefault", fluoDefault);
+  jlModule.set_const("fluoBearden", fluoBearden);
+  jlModule.set_const("fluoANSTO", fluoANSTO);
+  jlModule.set_const("fluoXDB_EADL", fluoXDB_EADL);
+
+  DEBUG_MSG("Adding wrapper for enum G4MscStepLimitType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4MscStepLimitType.hh:46:6
+  jlModule.add_bits<G4MscStepLimitType>("G4MscStepLimitType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fMinimal", fMinimal);
+  jlModule.set_const("fUseSafety", fUseSafety);
+  jlModule.set_const("fUseSafetyPlus", fUseSafetyPlus);
+  jlModule.set_const("fUseDistanceToBoundary", fUseDistanceToBoundary);
+
+  DEBUG_MSG("Adding wrapper for enum G4NuclearFormfactorType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4NuclearFormfactorType.hh:46:6
+  jlModule.add_bits<G4NuclearFormfactorType>("G4NuclearFormfactorType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fNoneNF", fNoneNF);
+  jlModule.set_const("fExponentialNF", fExponentialNF);
+  jlModule.set_const("fGaussianNF", fGaussianNF);
+  jlModule.set_const("fFlatNF", fFlatNF);
+
+  DEBUG_MSG("Adding wrapper for enum G4DNAModelSubType (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DNAModelSubType.hh:42:6
+  jlModule.add_bits<G4DNAModelSubType>("G4DNAModelSubType", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("fDNAUnknownModel", fDNAUnknownModel);
+  jlModule.set_const("fRitchie1994eSolvation", fRitchie1994eSolvation);
+  jlModule.set_const("fTerrisol1990eSolvation", fTerrisol1990eSolvation);
+  jlModule.set_const("fMeesungnoen2002eSolvation", fMeesungnoen2002eSolvation);
+  jlModule.set_const("fKreipl2009eSolvation", fKreipl2009eSolvation);
+  jlModule.set_const("fMeesungnoensolid2002eSolvation", fMeesungnoensolid2002eSolvation);
+
+  DEBUG_MSG("Adding wrapper for enum G4ChemTimeStepModel (" __HERE__ ")");
+  // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ChemTimeStepModel.hh:32:12
+  jlModule.add_bits<G4ChemTimeStepModel>("G4ChemTimeStepModel", jlcxx::julia_type("CppEnum"));
+  jlModule.set_const("G4ChemTimeStepModel!Unknown", G4ChemTimeStepModel::Unknown);
+  jlModule.set_const("G4ChemTimeStepModel!SBS", G4ChemTimeStepModel::SBS);
+  jlModule.set_const("G4ChemTimeStepModel!IRT", G4ChemTimeStepModel::IRT);
+  jlModule.set_const("G4ChemTimeStepModel!IRT_syn", G4ChemTimeStepModel::IRT_syn);
+
   DEBUG_MSG("Adding wrapper for enum G4FacetVertexType (" __HERE__ ")");
   // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VFacet.hh:48:6
   jlModule.add_bits<G4FacetVertexType>("G4FacetVertexType", jlcxx::julia_type("CppEnum"));
@@ -1023,6 +1125,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4ProcessManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ParticleTable(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PDefManager(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4ProductionCuts(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4FieldManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Field(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4MagneticField(jlModule)),
@@ -1069,23 +1172,26 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlHepGeom_ScaleZ3D(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4AffineTransform(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4NavigationHistory(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4RegionData(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4FastSimulationManager(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4UserSteppingAction(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Region(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4UserLimits(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Material(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4MaterialCutsCouple(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4LVData(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VSensitiveDetector(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Material(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4MaterialCutsCouple(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4UserLimits(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SmartVoxelHeader(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Region(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VisAttributes(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4FastSimulationManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TouchableHistory(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Isotope(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Element(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4IonisParamElm(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4IonisParamMat(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4DensityEffectCalculator(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4MaterialPropertiesTable(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PhysicsFreeVector(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4IonisParamMat(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SandiaTable(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4StepPoint(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ReferenceCountedHandle(jlModule)),
@@ -1100,12 +1206,27 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4VSteppingVerbose(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VUserPrimaryGeneratorAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4Event(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4UserSteppingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SteppingManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VPrimaryGenerator(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PrimaryParticle(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PrimaryVertex(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ParticleGun(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VVolumeMaterialScanner(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4CSGSolid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Box(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Tubs(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Trd(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Trap(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Cons(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Sphere(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Orb(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Ellipsoid(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Torus(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Para(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4VCSGfaceted(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Polycone(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Polyhedra(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4Hype(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4UserWorkerInitialization(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ElectroMagneticField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ElectricField(jlModule)),
@@ -1128,6 +1249,7 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4JLGeneratorAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLMagField(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLElecField(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4JLParameterisation(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLSteppingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLTrackingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLRunAction(jlModule)),
@@ -1135,11 +1257,8 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4JLStackingAction(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4JLStateDependent(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyconeSideRZ(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4VCSGfaceted(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Polycone(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GenericPolycone(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyhedraSideRZ(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Polyhedra(jlModule)),
     std::shared_ptr<Wrapper>(newJlstd_pair(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VTrajectory(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VTrajectoryPoint(jlModule)),
@@ -1186,11 +1305,14 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4VFastSimulationModel(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4NistManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ICRU90StoppingData(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4CSGSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SteppingVerbose(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PVPlacement(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ReplicaData(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PVReplica(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4PVParameterised(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4RegionStore(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4ProductionCutsTable(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4MCCIndexConversionTable(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TransportationManager(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4SafetyHelper(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GDMLAuxStructType(jlModule)),
@@ -1237,7 +1359,6 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4PolyhedronHyperbolicMirror(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyhedronTetMesh(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyhedronBoxMesh(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Box(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VertexInfo(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4VertexComparator(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4TessellatedSolid(jlModule)),
@@ -1246,19 +1367,9 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4ExtrudedSolid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4ExtrudedSolid_ZSection(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4MultiUnion(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Trd(jlModule)),
     std::shared_ptr<Wrapper>(newJlTrapSidePlane(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Trap(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Cons(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Sphere(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Orb(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Ellipsoid(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyconeHistorical(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4PolyhedraHistorical(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Torus(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Para(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Hype(jlModule)),
-    std::shared_ptr<Wrapper>(newJlG4Tubs(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GDMLParser(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GDMLReadStructure(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4GDMLWriteStructure(jlModule)),
@@ -1285,6 +1396,8 @@ JLCXX_MODULE define_julia_module(jlcxx::Module& jlModule){
     std::shared_ptr<Wrapper>(newJlG4RadioactiveDecayPhysics(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4OpBoundaryProcess(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4StepLimiterPhysics(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4EmParameters(jlModule)),
+    std::shared_ptr<Wrapper>(newJlG4EmSaturation(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4HCtable(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4CutTubs(jlModule)),
     std::shared_ptr<Wrapper>(newJlG4EllipticalTube(jlModule)),

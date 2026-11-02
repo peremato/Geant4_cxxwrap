@@ -18,7 +18,7 @@ struct JlG4JLParticleGun: public Wrapper {
 
   JlG4JLParticleGun(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLParticleGun (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:129:7
+    // defined in cpp/Geant4Wrap.h:130:7
     jlcxx::TypeWrapper<G4JLParticleGun>  t = jlModule.add_type<G4JLParticleGun>("G4JLParticleGun",
       jlcxx::julia_base_type<G4VUserPrimaryGeneratorAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLParticleGun>>(new jlcxx::TypeWrapper<G4JLParticleGun>(jlModule, t));
@@ -30,13 +30,13 @@ struct JlG4JLParticleGun: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4ParticleGun * G4JLParticleGun::GetGun() (" __HERE__ ")");
     // signature to use in the veto list: G4ParticleGun * G4JLParticleGun::GetGun()
-    // defined in cpp/Geant4Wrap.h:133:18
+    // defined in cpp/Geant4Wrap.h:134:18
     t.method("GetGun", [](G4JLParticleGun const& a)->G4ParticleGun * { return a.GetGun(); }, jlcxx::arg("this"));
     t.method("GetGun", [](G4JLParticleGun const* a)->G4ParticleGun * { return a->GetGun(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLParticleGun::GeneratePrimaries(G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLParticleGun::GeneratePrimaries(G4Event *)
-    // defined in cpp/Geant4Wrap.h:134:8
+    // defined in cpp/Geant4Wrap.h:135:8
     t.method("GeneratePrimaries", [](G4JLParticleGun& a, G4Event * arg0)->void { a.GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("event"));
     t.method("GeneratePrimaries", [](G4JLParticleGun* a, G4Event * arg0)->void { a->GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("event"));
   }

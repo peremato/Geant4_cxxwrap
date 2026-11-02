@@ -18,7 +18,7 @@ struct JlG4JLExceptionHandler: public Wrapper {
 
   JlG4JLExceptionHandler(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLExceptionHandler (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:45:7
+    // defined in cpp/Geant4Wrap.h:46:7
     jlcxx::TypeWrapper<G4JLExceptionHandler>  t = jlModule.add_type<G4JLExceptionHandler>("G4JLExceptionHandler",
       jlcxx::julia_base_type<G4VExceptionHandler>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLExceptionHandler>>(new jlcxx::TypeWrapper<G4JLExceptionHandler>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlG4JLExceptionHandler: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4JLExceptionHandler::Notify(const char *, const char *, G4ExceptionSeverity, const char *) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4JLExceptionHandler::Notify(const char *, const char *, G4ExceptionSeverity, const char *)
-    // defined in cpp/Geant4Wrap.h:49:10
+    // defined in cpp/Geant4Wrap.h:50:10
     t.method("Notify", [](G4JLExceptionHandler& a, const char * arg0, const char * arg1, G4ExceptionSeverity arg2, const char * arg3)->G4bool { return a.Notify(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("originOfException"), jlcxx::arg("exceptionCode"), jlcxx::arg("severity"), jlcxx::arg("description"));
     t.method("Notify", [](G4JLExceptionHandler* a, const char * arg0, const char * arg1, G4ExceptionSeverity arg2, const char * arg3)->G4bool { return a->Notify(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("originOfException"), jlcxx::arg("exceptionCode"), jlcxx::arg("severity"), jlcxx::arg("description"));
   }

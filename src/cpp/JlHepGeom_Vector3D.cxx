@@ -28,11 +28,11 @@ struct JlHepGeom_Vector3D: public Wrapper {
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>>>("HepGeom!Vector3D");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>(jlModule, t));
     t.constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
-    auto t41_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Vector3D<T>> wrapped){
+    auto t43_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Vector3D<T>> wrapped){
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<HepGeom::Vector3D<double>>(t41_decl_methods);
+    t.apply<HepGeom::Vector3D<double>>(t43_decl_methods);
   }
 
   void add_methods() const{

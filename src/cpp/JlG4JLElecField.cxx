@@ -18,7 +18,7 @@ struct JlG4JLElecField: public Wrapper {
 
   JlG4JLElecField(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLElecField (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:176:7
+    // defined in cpp/Geant4Wrap.h:177:7
     jlcxx::TypeWrapper<G4JLElecField>  t = jlModule.add_type<G4JLElecField>("G4JLElecField",
       jlcxx::julia_base_type<G4ElectricField>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLElecField>>(new jlcxx::TypeWrapper<G4JLElecField>(jlModule, t));
@@ -29,12 +29,12 @@ struct JlG4JLElecField: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLElecField::G4JLElecField(getfield_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:178:3
+    // defined in cpp/Geant4Wrap.h:179:3
     t.constructor<getfield_f, void *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("f"), jlcxx::arg("d")    );
 
     DEBUG_MSG("Adding wrapper for void G4JLElecField::GetFieldValue(const G4double[3], G4double *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLElecField::GetFieldValue(const G4double[3], G4double *)
-    // defined in cpp/Geant4Wrap.h:180:8
+    // defined in cpp/Geant4Wrap.h:181:8
     t.method("GetFieldValue", [](G4JLElecField const& a, const G4double arg0[3], G4double * arg1)->void { a.GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("point"), jlcxx::arg("field"));
     t.method("GetFieldValue", [](G4JLElecField const* a, const G4double arg0[3], G4double * arg1)->void { a->GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("point"), jlcxx::arg("field"));
   }

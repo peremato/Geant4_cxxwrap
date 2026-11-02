@@ -18,7 +18,7 @@ struct JlG4JLSteppingAction: public Wrapper {
 
   JlG4JLSteppingAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLSteppingAction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:188:7
+    // defined in cpp/Geant4Wrap.h:201:7
     jlcxx::TypeWrapper<G4JLSteppingAction>  t = jlModule.add_type<G4JLSteppingAction>("G4JLSteppingAction",
       jlcxx::julia_base_type<G4UserSteppingAction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLSteppingAction>>(new jlcxx::TypeWrapper<G4JLSteppingAction>(jlModule, t));
@@ -29,12 +29,12 @@ struct JlG4JLSteppingAction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLSteppingAction::G4JLSteppingAction(stepaction_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:190:3
+    // defined in cpp/Geant4Wrap.h:203:3
     t.constructor<stepaction_f, void *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("f"), jlcxx::arg("d")    );
 
     DEBUG_MSG("Adding wrapper for void G4JLSteppingAction::UserSteppingAction(const G4Step *) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLSteppingAction::UserSteppingAction(const G4Step *)
-    // defined in cpp/Geant4Wrap.h:192:16
+    // defined in cpp/Geant4Wrap.h:205:16
     t.method("UserSteppingAction", [](G4JLSteppingAction& a, const G4Step * arg0)->void { a.UserSteppingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("step"));
     t.method("UserSteppingAction", [](G4JLSteppingAction* a, const G4Step * arg0)->void { a->UserSteppingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("step"));
   }

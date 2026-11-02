@@ -24,6 +24,239 @@ struct JlG4IonisParamMat: public Wrapper {
 
   void add_methods() const{
     auto& t = *type_;
+
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::G4IonisParamMat(const G4Material *) (" __HERE__ ")");
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:51:3
+    t.constructor<const G4Material *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("arg0")    );
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetMeanExcitationEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetMeanExcitationEnergy()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:57:19
+    t.method("GetMeanExcitationEnergy", [](G4IonisParamMat const& a)->G4double { return a.GetMeanExcitationEnergy(); }, jlcxx::arg("this"));
+    t.method("GetMeanExcitationEnergy", [](G4IonisParamMat const* a)->G4double { return a->GetMeanExcitationEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetMeanExcitationEnergy(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetMeanExcitationEnergy(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:59:8
+    t.method("SetMeanExcitationEnergy", [](G4IonisParamMat& a, G4double arg0)->void { a.SetMeanExcitationEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+    t.method("SetMeanExcitationEnergy", [](G4IonisParamMat* a, G4double arg0)->void { a->SetMeanExcitationEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::FindMeanExcitationEnergy(const G4Material *) (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::FindMeanExcitationEnergy(const G4Material *)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:60:12
+    t.method("FindMeanExcitationEnergy", [](G4IonisParamMat const& a, const G4Material * arg0)->G4double { return a.FindMeanExcitationEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
+    t.method("FindMeanExcitationEnergy", [](G4IonisParamMat const* a, const G4Material * arg0)->G4double { return a->FindMeanExcitationEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetLogMeanExcEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetLogMeanExcEnergy()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:62:19
+    t.method("GetLogMeanExcEnergy", [](G4IonisParamMat const& a)->G4double { return a.GetLogMeanExcEnergy(); }, jlcxx::arg("this"));
+    t.method("GetLogMeanExcEnergy", [](G4IonisParamMat const* a)->G4double { return a->GetLogMeanExcEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double * G4IonisParamMat::GetShellCorrectionVector() (" __HERE__ ")");
+    // signature to use in the veto list: G4double * G4IonisParamMat::GetShellCorrectionVector()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:63:20
+    t.method("GetShellCorrectionVector", [](G4IonisParamMat const& a)->G4double * { return a.GetShellCorrectionVector(); }, jlcxx::arg("this"));
+    t.method("GetShellCorrectionVector", [](G4IonisParamMat const* a)->G4double * { return a->GetShellCorrectionVector(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetTaul() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetTaul()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:64:19
+    t.method("GetTaul", [](G4IonisParamMat const& a)->G4double { return a.GetTaul(); }, jlcxx::arg("this"));
+    t.method("GetTaul", [](G4IonisParamMat const* a)->G4double { return a->GetTaul(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetPlasmaEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetPlasmaEnergy()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:67:19
+    t.method("GetPlasmaEnergy", [](G4IonisParamMat const& a)->G4double { return a.GetPlasmaEnergy(); }, jlcxx::arg("this"));
+    t.method("GetPlasmaEnergy", [](G4IonisParamMat const* a)->G4double { return a->GetPlasmaEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetAdjustmentFactor() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetAdjustmentFactor()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:68:19
+    t.method("GetAdjustmentFactor", [](G4IonisParamMat const& a)->G4double { return a.GetAdjustmentFactor(); }, jlcxx::arg("this"));
+    t.method("GetAdjustmentFactor", [](G4IonisParamMat const* a)->G4double { return a->GetAdjustmentFactor(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetCdensity() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetCdensity()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:69:19
+    t.method("GetCdensity", [](G4IonisParamMat const& a)->G4double { return a.GetCdensity(); }, jlcxx::arg("this"));
+    t.method("GetCdensity", [](G4IonisParamMat const* a)->G4double { return a->GetCdensity(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetMdensity() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetMdensity()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:70:19
+    t.method("GetMdensity", [](G4IonisParamMat const& a)->G4double { return a.GetMdensity(); }, jlcxx::arg("this"));
+    t.method("GetMdensity", [](G4IonisParamMat const* a)->G4double { return a->GetMdensity(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetAdensity() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetAdensity()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:71:19
+    t.method("GetAdensity", [](G4IonisParamMat const& a)->G4double { return a.GetAdensity(); }, jlcxx::arg("this"));
+    t.method("GetAdensity", [](G4IonisParamMat const* a)->G4double { return a->GetAdensity(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetX0density() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetX0density()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:72:19
+    t.method("GetX0density", [](G4IonisParamMat const& a)->G4double { return a.GetX0density(); }, jlcxx::arg("this"));
+    t.method("GetX0density", [](G4IonisParamMat const* a)->G4double { return a->GetX0density(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetX1density() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetX1density()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:73:19
+    t.method("GetX1density", [](G4IonisParamMat const& a)->G4double { return a.GetX1density(); }, jlcxx::arg("this"));
+    t.method("GetX1density", [](G4IonisParamMat const* a)->G4double { return a->GetX1density(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetD0density() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetD0density()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:74:19
+    t.method("GetD0density", [](G4IonisParamMat const& a)->G4double { return a.GetD0density(); }, jlcxx::arg("this"));
+    t.method("GetD0density", [](G4IonisParamMat const* a)->G4double { return a->GetD0density(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetDensityEffectParameters(G4double, G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetDensityEffectParameters(G4double, G4double, G4double, G4double, G4double, G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:77:8
+    t.method("SetDensityEffectParameters", [](G4IonisParamMat& a, G4double arg0, G4double arg1, G4double arg2, G4double arg3, G4double arg4, G4double arg5)->void { a.SetDensityEffectParameters(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("cd"), jlcxx::arg("md"), jlcxx::arg("ad"), jlcxx::arg("x0"), jlcxx::arg("x1"), jlcxx::arg("d0"));
+    t.method("SetDensityEffectParameters", [](G4IonisParamMat* a, G4double arg0, G4double arg1, G4double arg2, G4double arg3, G4double arg4, G4double arg5)->void { a->SetDensityEffectParameters(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("cd"), jlcxx::arg("md"), jlcxx::arg("ad"), jlcxx::arg("x0"), jlcxx::arg("x1"), jlcxx::arg("d0"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetDensityEffectParameters(const G4Material *) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetDensityEffectParameters(const G4Material *)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:81:8
+    t.method("SetDensityEffectParameters", [](G4IonisParamMat& a, const G4Material * arg0)->void { a.SetDensityEffectParameters(arg0); }, jlcxx::arg("this"), jlcxx::arg("bmat"));
+    t.method("SetDensityEffectParameters", [](G4IonisParamMat* a, const G4Material * arg0)->void { a->SetDensityEffectParameters(arg0); }, jlcxx::arg("this"), jlcxx::arg("bmat"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::ComputeDensityEffectOnFly(G4bool) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::ComputeDensityEffectOnFly(G4bool)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:83:8
+    t.method("ComputeDensityEffectOnFly", [](G4IonisParamMat& a, G4bool arg0)->void { a.ComputeDensityEffectOnFly(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
+    t.method("ComputeDensityEffectOnFly", [](G4IonisParamMat* a, G4bool arg0)->void { a->ComputeDensityEffectOnFly(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
+
+    DEBUG_MSG("Adding wrapper for G4DensityEffectCalculator * G4IonisParamMat::GetDensityEffectCalculator() (" __HERE__ ")");
+    // signature to use in the veto list: G4DensityEffectCalculator * G4IonisParamMat::GetDensityEffectCalculator()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:85:37
+    t.method("GetDensityEffectCalculator", [](G4IonisParamMat const& a)->G4DensityEffectCalculator * { return a.GetDensityEffectCalculator(); }, jlcxx::arg("this"));
+    t.method("GetDensityEffectCalculator", [](G4IonisParamMat const* a)->G4DensityEffectCalculator * { return a->GetDensityEffectCalculator(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::DensityCorrection(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::DensityCorrection(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:92:19
+    t.method("DensityCorrection", [](G4IonisParamMat const& a, G4double arg0)->G4double { return a.DensityCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("x"));
+    t.method("DensityCorrection", [](G4IonisParamMat const* a, G4double arg0)->G4double { return a->DensityCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("x"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetDensityCorrection(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetDensityCorrection(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:99:12
+    t.method("GetDensityCorrection", [](G4IonisParamMat const& a, G4double arg0)->G4double { return a.GetDensityCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("x"));
+    t.method("GetDensityCorrection", [](G4IonisParamMat const* a, G4double arg0)->G4double { return a->GetDensityCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("x"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetF1fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetF1fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:104:19
+    t.method("GetF1fluct", [](G4IonisParamMat const& a)->G4double { return a.GetF1fluct(); }, jlcxx::arg("this"));
+    t.method("GetF1fluct", [](G4IonisParamMat const* a)->G4double { return a->GetF1fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetF2fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetF2fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:105:19
+    t.method("GetF2fluct", [](G4IonisParamMat const& a)->G4double { return a.GetF2fluct(); }, jlcxx::arg("this"));
+    t.method("GetF2fluct", [](G4IonisParamMat const* a)->G4double { return a->GetF2fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetEnergy1fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetEnergy1fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:106:19
+    t.method("GetEnergy1fluct", [](G4IonisParamMat const& a)->G4double { return a.GetEnergy1fluct(); }, jlcxx::arg("this"));
+    t.method("GetEnergy1fluct", [](G4IonisParamMat const* a)->G4double { return a->GetEnergy1fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetLogEnergy1fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetLogEnergy1fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:107:19
+    t.method("GetLogEnergy1fluct", [](G4IonisParamMat const& a)->G4double { return a.GetLogEnergy1fluct(); }, jlcxx::arg("this"));
+    t.method("GetLogEnergy1fluct", [](G4IonisParamMat const* a)->G4double { return a->GetLogEnergy1fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetEnergy2fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetEnergy2fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:108:19
+    t.method("GetEnergy2fluct", [](G4IonisParamMat const& a)->G4double { return a.GetEnergy2fluct(); }, jlcxx::arg("this"));
+    t.method("GetEnergy2fluct", [](G4IonisParamMat const* a)->G4double { return a->GetEnergy2fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetLogEnergy2fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetLogEnergy2fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:109:19
+    t.method("GetLogEnergy2fluct", [](G4IonisParamMat const& a)->G4double { return a.GetLogEnergy2fluct(); }, jlcxx::arg("this"));
+    t.method("GetLogEnergy2fluct", [](G4IonisParamMat const* a)->G4double { return a->GetLogEnergy2fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetEnergy0fluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetEnergy0fluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:110:19
+    t.method("GetEnergy0fluct", [](G4IonisParamMat const& a)->G4double { return a.GetEnergy0fluct(); }, jlcxx::arg("this"));
+    t.method("GetEnergy0fluct", [](G4IonisParamMat const* a)->G4double { return a->GetEnergy0fluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetRateionexcfluct() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetRateionexcfluct()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:111:19
+    t.method("GetRateionexcfluct", [](G4IonisParamMat const& a)->G4double { return a.GetRateionexcfluct(); }, jlcxx::arg("this"));
+    t.method("GetRateionexcfluct", [](G4IonisParamMat const* a)->G4double { return a->GetRateionexcfluct(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetZeffective() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetZeffective()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:114:19
+    t.method("GetZeffective", [](G4IonisParamMat const& a)->G4double { return a.GetZeffective(); }, jlcxx::arg("this"));
+    t.method("GetZeffective", [](G4IonisParamMat const* a)->G4double { return a->GetZeffective(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetFermiEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetFermiEnergy()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:115:19
+    t.method("GetFermiEnergy", [](G4IonisParamMat const& a)->G4double { return a.GetFermiEnergy(); }, jlcxx::arg("this"));
+    t.method("GetFermiEnergy", [](G4IonisParamMat const* a)->G4double { return a->GetFermiEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetLFactor() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetLFactor()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:116:19
+    t.method("GetLFactor", [](G4IonisParamMat const& a)->G4double { return a.GetLFactor(); }, jlcxx::arg("this"));
+    t.method("GetLFactor", [](G4IonisParamMat const* a)->G4double { return a->GetLFactor(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetInvA23() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetInvA23()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:117:19
+    t.method("GetInvA23", [](G4IonisParamMat const& a)->G4double { return a.GetInvA23(); }, jlcxx::arg("this"));
+    t.method("GetInvA23", [](G4IonisParamMat const* a)->G4double { return a->GetInvA23(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetBirksConstant(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetBirksConstant(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:120:15
+    t.method("SetBirksConstant", [](G4IonisParamMat& a, G4double arg0)->void { a.SetBirksConstant(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+    t.method("SetBirksConstant", [](G4IonisParamMat* a, G4double arg0)->void { a->SetBirksConstant(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetBirksConstant() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetBirksConstant()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:121:19
+    t.method("GetBirksConstant", [](G4IonisParamMat const& a)->G4double { return a.GetBirksConstant(); }, jlcxx::arg("this"));
+    t.method("GetBirksConstant", [](G4IonisParamMat const* a)->G4double { return a->GetBirksConstant(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetMeanEnergyPerIonPair(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetMeanEnergyPerIonPair(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:124:15
+    t.method("SetMeanEnergyPerIonPair", [](G4IonisParamMat& a, G4double arg0)->void { a.SetMeanEnergyPerIonPair(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+    t.method("SetMeanEnergyPerIonPair", [](G4IonisParamMat* a, G4double arg0)->void { a->SetMeanEnergyPerIonPair(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetMeanEnergyPerIonPair() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetMeanEnergyPerIonPair()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:125:19
+    t.method("GetMeanEnergyPerIonPair", [](G4IonisParamMat const& a)->G4double { return a.GetMeanEnergyPerIonPair(); }, jlcxx::arg("this"));
+    t.method("GetMeanEnergyPerIonPair", [](G4IonisParamMat const* a)->G4double { return a->GetMeanEnergyPerIonPair(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4IonisParamMat::SetOrtoPositroniumFraction(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4IonisParamMat::SetOrtoPositroniumFraction(G4double)
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:128:15
+    t.method("SetOrtoPositroniumFraction", [](G4IonisParamMat& a, G4double arg0)->void { a.SetOrtoPositroniumFraction(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+    t.method("SetOrtoPositroniumFraction", [](G4IonisParamMat* a, G4double arg0)->void { a->SetOrtoPositroniumFraction(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4IonisParamMat::GetOrtoPositroniumFraction() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4IonisParamMat::GetOrtoPositroniumFraction()
+    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4IonisParamMat.hh:129:19
+    t.method("GetOrtoPositroniumFraction", [](G4IonisParamMat const& a)->G4double { return a.GetOrtoPositroniumFraction(); }, jlcxx::arg("this"));
+    t.method("GetOrtoPositroniumFraction", [](G4IonisParamMat const* a)->G4double { return a->GetOrtoPositroniumFraction(); }, jlcxx::arg("this"));
   }
 
 private:

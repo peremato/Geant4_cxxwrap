@@ -18,7 +18,7 @@ struct JlG4JLDetectorConstruction: public Wrapper {
 
   JlG4JLDetectorConstruction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4JLDetectorConstruction (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:84:7
+    // defined in cpp/Geant4Wrap.h:85:7
     jlcxx::TypeWrapper<G4JLDetectorConstruction>  t = jlModule.add_type<G4JLDetectorConstruction>("G4JLDetectorConstruction",
       jlcxx::julia_base_type<G4VUserDetectorConstruction>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4JLDetectorConstruction>>(new jlcxx::TypeWrapper<G4JLDetectorConstruction>(jlModule, t));
@@ -29,26 +29,26 @@ struct JlG4JLDetectorConstruction: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4JLDetectorConstruction::G4JLDetectorConstruction(construct_f, void *, sdandf_f, void *) (" __HERE__ ")");
-    // defined in cpp/Geant4Wrap.h:86:5
+    // defined in cpp/Geant4Wrap.h:87:5
     t.constructor<construct_f, void *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("c"), jlcxx::arg("d")    );
     t.constructor<construct_f, void *, sdandf_f>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("c"), jlcxx::arg("d"), jlcxx::arg("s")    );
     t.constructor<construct_f, void *, sdandf_f, void *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("c"), jlcxx::arg("d"), jlcxx::arg("s"), jlcxx::arg("a")    );
 
     DEBUG_MSG("Adding wrapper for G4VPhysicalVolume * G4JLDetectorConstruction::Construct() (" __HERE__ ")");
     // signature to use in the veto list: G4VPhysicalVolume * G4JLDetectorConstruction::Construct()
-    // defined in cpp/Geant4Wrap.h:90:32
+    // defined in cpp/Geant4Wrap.h:91:32
     t.method("Construct", [](G4JLDetectorConstruction& a)->G4VPhysicalVolume * { return a.Construct(); }, jlcxx::arg("this"));
     t.method("Construct", [](G4JLDetectorConstruction* a)->G4VPhysicalVolume * { return a->Construct(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLDetectorConstruction::ConstructSDandField() (" __HERE__ ")");
     // signature to use in the veto list: void G4JLDetectorConstruction::ConstructSDandField()
-    // defined in cpp/Geant4Wrap.h:91:18
+    // defined in cpp/Geant4Wrap.h:92:18
     t.method("ConstructSDandField", [](G4JLDetectorConstruction& a)->void { a.ConstructSDandField(); }, jlcxx::arg("this"));
     t.method("ConstructSDandField", [](G4JLDetectorConstruction* a)->void { a->ConstructSDandField(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4JLDetectorConstruction::SetSensitiveDetector(const G4String &, G4JLSensDet *, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4JLDetectorConstruction::SetSensitiveDetector(const G4String &, G4JLSensDet *, G4bool)
-    // defined in cpp/Geant4Wrap.h:92:10
+    // defined in cpp/Geant4Wrap.h:93:10
     t.method("SetSensitiveDetector", [](G4JLDetectorConstruction& a, const G4String & arg0, G4JLSensDet * arg1)->void { a.SetSensitiveDetector(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("sd"));
     t.method("SetSensitiveDetector", [](G4JLDetectorConstruction& a, const G4String & arg0, G4JLSensDet * arg1, G4bool arg2)->void { a.SetSensitiveDetector(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("sd"), jlcxx::arg("m"));
     t.method("SetSensitiveDetector", [](G4JLDetectorConstruction* a, const G4String & arg0, G4JLSensDet * arg1)->void { a->SetSensitiveDetector(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("sd"));

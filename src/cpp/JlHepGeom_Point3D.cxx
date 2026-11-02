@@ -28,11 +28,11 @@ struct JlHepGeom_Point3D: public Wrapper {
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>>>("HepGeom!Point3D");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>(jlModule, t));
     t.constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
-    auto t37_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Point3D<T>> wrapped){
+    auto t39_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Point3D<T>> wrapped){
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<HepGeom::Point3D<float>, HepGeom::Point3D<double>>(t37_decl_methods);
+    t.apply<HepGeom::Point3D<float>, HepGeom::Point3D<double>>(t39_decl_methods);
   }
 
   void add_methods() const{

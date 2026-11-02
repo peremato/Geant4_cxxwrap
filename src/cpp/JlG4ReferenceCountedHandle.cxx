@@ -28,11 +28,11 @@ struct JlG4ReferenceCountedHandle: public Wrapper {
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>>>("G4ReferenceCountedHandle");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>(jlModule, t));
     t.constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
-    auto t78_decl_methods = [this]<typename X> (jlcxx::TypeWrapper<G4ReferenceCountedHandle<X>> wrapped){
+    auto t83_decl_methods = [this]<typename X> (jlcxx::TypeWrapper<G4ReferenceCountedHandle<X>> wrapped){
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<G4ReferenceCountedHandle<G4TouchableHistory>>(t78_decl_methods);
+    t.apply<G4ReferenceCountedHandle<G4TouchableHistory>>(t83_decl_methods);
   }
 
   void add_methods() const{
