@@ -18,7 +18,7 @@ struct JlG4DecayPhysics: public Wrapper {
 
   JlG4DecayPhysics(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4DecayPhysics (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DecayPhysics.hh:48:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4DecayPhysics.hh:47:7
     jlcxx::TypeWrapper<G4DecayPhysics>  t = jlModule.add_type<G4DecayPhysics>("G4DecayPhysics",
       jlcxx::julia_base_type<G4VPhysicsConstructor>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4DecayPhysics>>(new jlcxx::TypeWrapper<G4DecayPhysics>(jlModule, t));
@@ -30,24 +30,24 @@ struct JlG4DecayPhysics: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4DecayPhysics::G4DecayPhysics(G4int) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DecayPhysics.hh:51:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4DecayPhysics.hh:51:5
     t.constructor<G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("ver")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4DecayPhysics::G4DecayPhysics(const G4String &, G4int) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DecayPhysics.hh:52:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4DecayPhysics.hh:52:5
     t.constructor<const G4String &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("name")    );
     t.constructor<const G4String &, G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("name"), jlcxx::arg("ver")    );
 
     DEBUG_MSG("Adding wrapper for void G4DecayPhysics::ConstructParticle() (" __HERE__ ")");
     // signature to use in the veto list: void G4DecayPhysics::ConstructParticle()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DecayPhysics.hh:57:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4DecayPhysics.hh:57:10
     t.method("ConstructParticle", [](G4DecayPhysics& a)->void { a.ConstructParticle(); }, jlcxx::arg("this"));
     t.method("ConstructParticle", [](G4DecayPhysics* a)->void { a->ConstructParticle(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4DecayPhysics::ConstructProcess() (" __HERE__ ")");
     // signature to use in the veto list: void G4DecayPhysics::ConstructProcess()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4DecayPhysics.hh:62:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4DecayPhysics.hh:62:10
     t.method("ConstructProcess", [](G4DecayPhysics& a)->void { a.ConstructProcess(); }, jlcxx::arg("this"));
     t.method("ConstructProcess", [](G4DecayPhysics* a)->void { a->ConstructProcess(); }, jlcxx::arg("this"));
   }

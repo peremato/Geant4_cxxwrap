@@ -18,7 +18,7 @@ struct JlG4ElectroMagneticField: public Wrapper {
 
   JlG4ElectroMagneticField(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ElectroMagneticField (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectroMagneticField.hh:52:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectroMagneticField.hh:52:7
     jlcxx::TypeWrapper<G4ElectroMagneticField>  t = jlModule.add_type<G4ElectroMagneticField>("G4ElectroMagneticField",
       jlcxx::julia_base_type<G4Field>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4ElectroMagneticField>>(new jlcxx::TypeWrapper<G4ElectroMagneticField>(jlModule, t));
@@ -30,25 +30,25 @@ struct JlG4ElectroMagneticField: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4ElectroMagneticField & G4ElectroMagneticField::operator=(const G4ElectroMagneticField &) (" __HERE__ ")");
     // signature to use in the veto list: G4ElectroMagneticField & G4ElectroMagneticField::operator=(const G4ElectroMagneticField &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectroMagneticField.hh:66:29
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectroMagneticField.hh:66:29
     t.method("assign", [](G4ElectroMagneticField& a, const G4ElectroMagneticField & arg0)->G4ElectroMagneticField & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("assign", [](G4ElectroMagneticField* a, const G4ElectroMagneticField & arg0)->G4ElectroMagneticField & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for void G4ElectroMagneticField::GetFieldValue(const G4double[4], G4double *) (" __HERE__ ")");
     // signature to use in the veto list: void G4ElectroMagneticField::GetFieldValue(const G4double[4], G4double *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectroMagneticField.hh:73:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectroMagneticField.hh:73:10
     t.method("GetFieldValue", [](G4ElectroMagneticField const& a, const G4double arg0[4], G4double * arg1)->void { a.GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("Point"), jlcxx::arg("Bfield"));
     t.method("GetFieldValue", [](G4ElectroMagneticField const* a, const G4double arg0[4], G4double * arg1)->void { a->GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("Point"), jlcxx::arg("Bfield"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4ElectroMagneticField::DoesFieldChangeEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ElectroMagneticField::DoesFieldChangeEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectroMagneticField.hh:81:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectroMagneticField.hh:80:12
     t.method("DoesFieldChangeEnergy", [](G4ElectroMagneticField const& a)->G4bool { return a.DoesFieldChangeEnergy(); }, jlcxx::arg("this"));
     t.method("DoesFieldChangeEnergy", [](G4ElectroMagneticField const* a)->G4bool { return a->DoesFieldChangeEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4FieldType G4ElectroMagneticField::GetFieldType() (" __HERE__ ")");
     // signature to use in the veto list: G4FieldType G4ElectroMagneticField::GetFieldType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectroMagneticField.hh:86:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectroMagneticField.hh:85:24
     t.method("GetFieldType", [](G4ElectroMagneticField const& a)->G4FieldType { return a.GetFieldType(); }, jlcxx::arg("this"));
     t.method("GetFieldType", [](G4ElectroMagneticField const* a)->G4FieldType { return a->GetFieldType(); }, jlcxx::arg("this"));
   }

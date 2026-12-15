@@ -17,7 +17,7 @@ struct JlCLHEP_HepBoostX: public Wrapper {
 
   JlCLHEP_HepBoostX(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type CLHEP::HepBoostX (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/BoostX.h:37:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Vector/BoostX.h:37:7
     jlcxx::TypeWrapper<CLHEP::HepBoostX>  t = jlModule.add_type<CLHEP::HepBoostX>("CLHEP!HepBoostX");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<CLHEP::HepBoostX>>(new jlcxx::TypeWrapper<CLHEP::HepBoostX>(jlModule, t));
   }

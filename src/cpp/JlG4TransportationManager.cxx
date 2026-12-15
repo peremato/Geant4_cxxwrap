@@ -17,7 +17,7 @@ struct JlG4TransportationManager: public Wrapper {
 
   JlG4TransportationManager(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4TransportationManager (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:60:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:62:7
     jlcxx::TypeWrapper<G4TransportationManager>  t = jlModule.add_type<G4TransportationManager>("G4TransportationManager");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4TransportationManager>>(new jlcxx::TypeWrapper<G4TransportationManager>(jlModule, t));
   }
@@ -27,129 +27,129 @@ struct JlG4TransportationManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4TransportationManager * G4TransportationManager::GetTransportationManager() (" __HERE__ ")");
     // signature to use in the veto list: G4TransportationManager * G4TransportationManager::GetTransportationManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:67:37
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:69:37
     module_.method("G4TransportationManager!GetTransportationManager", []()->G4TransportationManager * { return G4TransportationManager::GetTransportationManager(); });
 
     DEBUG_MSG("Adding wrapper for G4TransportationManager * G4TransportationManager::GetInstanceIfExist() (" __HERE__ ")");
     // signature to use in the veto list: G4TransportationManager * G4TransportationManager::GetInstanceIfExist()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:72:37
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:74:37
     module_.method("G4TransportationManager!GetInstanceIfExist", []()->G4TransportationManager * { return G4TransportationManager::GetInstanceIfExist(); });
 
     DEBUG_MSG("Adding wrapper for G4FieldManager * G4TransportationManager::GetFieldManager() (" __HERE__ ")");
     // signature to use in the veto list: G4FieldManager * G4TransportationManager::GetFieldManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:79:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:81:28
     t.method("GetFieldManager", [](G4TransportationManager const& a)->G4FieldManager * { return a.GetFieldManager(); }, jlcxx::arg("this"));
     t.method("GetFieldManager", [](G4TransportationManager const* a)->G4FieldManager * { return a->GetFieldManager(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::SetFieldManager(G4FieldManager *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::SetFieldManager(G4FieldManager *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:80:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:82:10
     t.method("SetFieldManager", [](G4TransportationManager& a, G4FieldManager * arg0)->void { a.SetFieldManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("newFieldManager"));
     t.method("SetFieldManager", [](G4TransportationManager* a, G4FieldManager * arg0)->void { a->SetFieldManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("newFieldManager"));
 
     DEBUG_MSG("Adding wrapper for G4Navigator * G4TransportationManager::GetNavigatorForTracking() (" __HERE__ ")");
     // signature to use in the veto list: G4Navigator * G4TransportationManager::GetNavigatorForTracking()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:85:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:87:25
     t.method("GetNavigatorForTracking", [](G4TransportationManager const& a)->G4Navigator * { return a.GetNavigatorForTracking(); }, jlcxx::arg("this"));
     t.method("GetNavigatorForTracking", [](G4TransportationManager const* a)->G4Navigator * { return a->GetNavigatorForTracking(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::SetNavigatorForTracking(G4Navigator *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::SetNavigatorForTracking(G4Navigator *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:86:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:88:10
     t.method("SetNavigatorForTracking", [](G4TransportationManager& a, G4Navigator * arg0)->void { a.SetNavigatorForTracking(arg0); }, jlcxx::arg("this"), jlcxx::arg("newNavigator"));
     t.method("SetNavigatorForTracking", [](G4TransportationManager* a, G4Navigator * arg0)->void { a->SetNavigatorForTracking(arg0); }, jlcxx::arg("this"), jlcxx::arg("newNavigator"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::SetWorldForTracking(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::SetWorldForTracking(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:92:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:94:17
     t.method("SetWorldForTracking", [](G4TransportationManager& a, G4VPhysicalVolume * arg0)->void { a.SetWorldForTracking(arg0); }, jlcxx::arg("this"), jlcxx::arg("theWorld"));
     t.method("SetWorldForTracking", [](G4TransportationManager* a, G4VPhysicalVolume * arg0)->void { a->SetWorldForTracking(arg0); }, jlcxx::arg("this"), jlcxx::arg("theWorld"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4TransportationManager::GetNoActiveNavigators() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4TransportationManager::GetNoActiveNavigators()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:99:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:101:24
     t.method("GetNoActiveNavigators", [](G4TransportationManager const& a)->std::size_t { return a.GetNoActiveNavigators(); }, jlcxx::arg("this"));
     t.method("GetNoActiveNavigators", [](G4TransportationManager const* a)->std::size_t { return a->GetNoActiveNavigators(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4TransportationManager::GetNoWorlds() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4TransportationManager::GetNoWorlds()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:106:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:108:24
     t.method("GetNoWorlds", [](G4TransportationManager const& a)->std::size_t { return a.GetNoWorlds(); }, jlcxx::arg("this"));
     t.method("GetNoWorlds", [](G4TransportationManager const* a)->std::size_t { return a->GetNoWorlds(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4SafetyHelper * G4TransportationManager::GetSafetyHelper() (" __HERE__ ")");
     // signature to use in the veto list: G4SafetyHelper * G4TransportationManager::GetSafetyHelper()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:112:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:114:28
     t.method("GetSafetyHelper", [](G4TransportationManager const& a)->G4SafetyHelper * { return a.GetSafetyHelper(); }, jlcxx::arg("this"));
     t.method("GetSafetyHelper", [](G4TransportationManager const* a)->G4SafetyHelper * { return a->GetSafetyHelper(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VPhysicalVolume * G4TransportationManager::GetParallelWorld(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: G4VPhysicalVolume * G4TransportationManager::GetParallelWorld(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:119:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:121:24
     t.method("GetParallelWorld", [](G4TransportationManager& a, const G4String & arg0)->G4VPhysicalVolume * { return a.GetParallelWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
     t.method("GetParallelWorld", [](G4TransportationManager* a, const G4String & arg0)->G4VPhysicalVolume * { return a->GetParallelWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
 
     DEBUG_MSG("Adding wrapper for G4VPhysicalVolume * G4TransportationManager::IsWorldExisting(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: G4VPhysicalVolume * G4TransportationManager::IsWorldExisting(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:126:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:128:24
     t.method("IsWorldExisting", [](G4TransportationManager& a, const G4String & arg0)->G4VPhysicalVolume * { return a.IsWorldExisting(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
     t.method("IsWorldExisting", [](G4TransportationManager* a, const G4String & arg0)->G4VPhysicalVolume * { return a->IsWorldExisting(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
 
     DEBUG_MSG("Adding wrapper for G4Navigator * G4TransportationManager::GetNavigator(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: G4Navigator * G4TransportationManager::GetNavigator(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:134:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:136:18
     t.method("GetNavigator", [](G4TransportationManager& a, const G4String & arg0)->G4Navigator * { return a.GetNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
     t.method("GetNavigator", [](G4TransportationManager* a, const G4String & arg0)->G4Navigator * { return a->GetNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldName"));
 
     DEBUG_MSG("Adding wrapper for G4Navigator * G4TransportationManager::GetNavigator(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: G4Navigator * G4TransportationManager::GetNavigator(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:135:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:137:18
     t.method("GetNavigator", [](G4TransportationManager& a, G4VPhysicalVolume * arg0)->G4Navigator * { return a.GetNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aWorld"));
     t.method("GetNavigator", [](G4TransportationManager* a, G4VPhysicalVolume * arg0)->G4Navigator * { return a->GetNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aWorld"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TransportationManager::RegisterWorld(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TransportationManager::RegisterWorld(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:141:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:143:12
     t.method("RegisterWorld", [](G4TransportationManager& a, G4VPhysicalVolume * arg0)->G4bool { return a.RegisterWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("aWorld"));
     t.method("RegisterWorld", [](G4TransportationManager* a, G4VPhysicalVolume * arg0)->G4bool { return a->RegisterWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("aWorld"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::DeRegisterNavigator(G4Navigator *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::DeRegisterNavigator(G4Navigator *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:142:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:144:10
     t.method("DeRegisterNavigator", [](G4TransportationManager& a, G4Navigator * arg0)->void { a.DeRegisterNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
     t.method("DeRegisterNavigator", [](G4TransportationManager* a, G4Navigator * arg0)->void { a->DeRegisterNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TransportationManager::ActivateNavigator(G4Navigator *) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TransportationManager::ActivateNavigator(G4Navigator *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:143:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:145:11
     t.method("ActivateNavigator", [](G4TransportationManager& a, G4Navigator * arg0)->G4int { return a.ActivateNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
     t.method("ActivateNavigator", [](G4TransportationManager* a, G4Navigator * arg0)->G4int { return a->ActivateNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::DeActivateNavigator(G4Navigator *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::DeActivateNavigator(G4Navigator *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:144:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:146:10
     t.method("DeActivateNavigator", [](G4TransportationManager& a, G4Navigator * arg0)->void { a.DeActivateNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
     t.method("DeActivateNavigator", [](G4TransportationManager* a, G4Navigator * arg0)->void { a->DeActivateNavigator(arg0); }, jlcxx::arg("this"), jlcxx::arg("aNavigator"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::InactivateAll() (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::InactivateAll()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:145:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:147:10
     t.method("InactivateAll", [](G4TransportationManager& a)->void { a.InactivateAll(); }, jlcxx::arg("this"));
     t.method("InactivateAll", [](G4TransportationManager* a)->void { a->InactivateAll(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Navigator * G4TransportationManager::GetFirstTrackingNavigator() (" __HERE__ ")");
     // signature to use in the veto list: G4Navigator * G4TransportationManager::GetFirstTrackingNavigator()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:153:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:155:25
     module_.method("G4TransportationManager!GetFirstTrackingNavigator", []()->G4Navigator * { return G4TransportationManager::GetFirstTrackingNavigator(); });
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::SetFirstTrackingNavigator(G4Navigator *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::SetFirstTrackingNavigator(G4Navigator *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:154:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:156:17
     module_.method("G4TransportationManager!SetFirstTrackingNavigator", [](G4Navigator * arg0)->void { G4TransportationManager::SetFirstTrackingNavigator(arg0); }, jlcxx::arg("nav"));
 
     DEBUG_MSG("Adding wrapper for void G4TransportationManager::ClearParallelWorlds() (" __HERE__ ")");
     // signature to use in the veto list: void G4TransportationManager::ClearParallelWorlds()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TransportationManager.hh:161:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TransportationManager.hh:163:10
     t.method("ClearParallelWorlds", [](G4TransportationManager& a)->void { a.ClearParallelWorlds(); }, jlcxx::arg("this"));
     t.method("ClearParallelWorlds", [](G4TransportationManager* a)->void { a->ClearParallelWorlds(); }, jlcxx::arg("this"));
   }

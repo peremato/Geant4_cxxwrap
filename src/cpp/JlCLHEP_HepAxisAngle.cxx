@@ -17,7 +17,7 @@ struct JlCLHEP_HepAxisAngle: public Wrapper {
 
   JlCLHEP_HepAxisAngle(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type CLHEP::HepAxisAngle (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/AxisAngle.h:36:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Vector/AxisAngle.h:36:7
     jlcxx::TypeWrapper<CLHEP::HepAxisAngle>  t = jlModule.add_type<CLHEP::HepAxisAngle>("CLHEP!HepAxisAngle");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<CLHEP::HepAxisAngle>>(new jlcxx::TypeWrapper<CLHEP::HepAxisAngle>(jlModule, t));
   }

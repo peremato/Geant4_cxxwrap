@@ -17,7 +17,7 @@ struct JlG4VPhysicsConstructor: public Wrapper {
 
   JlG4VPhysicsConstructor(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VPhysicsConstructor (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPhysicsConstructor.hh:108:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPhysicsConstructor.hh:110:7
     jlcxx::TypeWrapper<G4VPhysicsConstructor>  t = jlModule.add_type<G4VPhysicsConstructor>("G4VPhysicsConstructor");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VPhysicsConstructor>>(new jlcxx::TypeWrapper<G4VPhysicsConstructor>(jlModule, t));
   }

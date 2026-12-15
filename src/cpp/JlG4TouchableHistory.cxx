@@ -17,7 +17,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
   JlG4TouchableHistory(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4TouchableHistory (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:106:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:102:7
     jlcxx::TypeWrapper<G4TouchableHistory>  t = jlModule.add_type<G4TouchableHistory>("G4TouchableHistory");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4TouchableHistory>>(new jlcxx::TypeWrapper<G4TouchableHistory>(jlModule, t));
   }
@@ -28,12 +28,12 @@ struct JlG4TouchableHistory: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4TouchableHistory::G4TouchableHistory(const G4NavigationHistory &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:126:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:122:5
     t.constructor<const G4NavigationHistory &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("history")    );
 
     DEBUG_MSG("Adding wrapper for G4VPhysicalVolume * G4TouchableHistory::GetVolume(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4VPhysicalVolume * G4TouchableHistory::GetVolume(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:131:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:127:31
     t.method("GetVolume", [](G4TouchableHistory const& a)->G4VPhysicalVolume * { return a.GetVolume(); }, jlcxx::arg("this"));
     t.method("GetVolume", [](G4TouchableHistory const& a, G4int arg0)->G4VPhysicalVolume * { return a.GetVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetVolume", [](G4TouchableHistory const* a)->G4VPhysicalVolume * { return a->GetVolume(); }, jlcxx::arg("this"));
@@ -41,7 +41,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4VSolid * G4TouchableHistory::GetSolid(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4VSolid * G4TouchableHistory::GetSolid(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:132:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:128:22
     t.method("GetSolid", [](G4TouchableHistory const& a)->G4VSolid * { return a.GetSolid(); }, jlcxx::arg("this"));
     t.method("GetSolid", [](G4TouchableHistory const& a, G4int arg0)->G4VSolid * { return a.GetSolid(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetSolid", [](G4TouchableHistory const* a)->G4VSolid * { return a->GetSolid(); }, jlcxx::arg("this"));
@@ -49,7 +49,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for const G4ThreeVector & G4TouchableHistory::GetTranslation(G4int) (" __HERE__ ")");
     // signature to use in the veto list: const G4ThreeVector & G4TouchableHistory::GetTranslation(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:133:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:129:26
     t.method("GetTranslation", [](G4TouchableHistory const& a)->const G4ThreeVector & { return a.GetTranslation(); }, jlcxx::arg("this"));
     t.method("GetTranslation", [](G4TouchableHistory const& a, G4int arg0)->const G4ThreeVector & { return a.GetTranslation(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetTranslation", [](G4TouchableHistory const* a)->const G4ThreeVector & { return a->GetTranslation(); }, jlcxx::arg("this"));
@@ -57,7 +57,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for const G4RotationMatrix * G4TouchableHistory::GetRotation(G4int) (" __HERE__ ")");
     // signature to use in the veto list: const G4RotationMatrix * G4TouchableHistory::GetRotation(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:134:29
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:130:29
     t.method("GetRotation", [](G4TouchableHistory const& a)->const G4RotationMatrix * { return a.GetRotation(); }, jlcxx::arg("this"));
     t.method("GetRotation", [](G4TouchableHistory const& a, G4int arg0)->const G4RotationMatrix * { return a.GetRotation(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetRotation", [](G4TouchableHistory const* a)->const G4RotationMatrix * { return a->GetRotation(); }, jlcxx::arg("this"));
@@ -65,7 +65,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4int G4TouchableHistory::GetReplicaNumber(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TouchableHistory::GetReplicaNumber(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:139:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:135:18
     t.method("GetReplicaNumber", [](G4TouchableHistory const& a)->G4int { return a.GetReplicaNumber(); }, jlcxx::arg("this"));
     t.method("GetReplicaNumber", [](G4TouchableHistory const& a, G4int arg0)->G4int { return a.GetReplicaNumber(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetReplicaNumber", [](G4TouchableHistory const* a)->G4int { return a->GetReplicaNumber(); }, jlcxx::arg("this"));
@@ -73,7 +73,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4int G4TouchableHistory::GetCopyNumber(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TouchableHistory::GetCopyNumber(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:140:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:136:18
     t.method("GetCopyNumber", [](G4TouchableHistory const& a)->G4int { return a.GetCopyNumber(); }, jlcxx::arg("this"));
     t.method("GetCopyNumber", [](G4TouchableHistory const& a, G4int arg0)->G4int { return a.GetCopyNumber(arg0); }, jlcxx::arg("this"), jlcxx::arg("depth"));
     t.method("GetCopyNumber", [](G4TouchableHistory const* a)->G4int { return a->GetCopyNumber(); }, jlcxx::arg("this"));
@@ -81,13 +81,13 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4int G4TouchableHistory::GetHistoryDepth() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TouchableHistory::GetHistoryDepth()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:141:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:137:18
     t.method("GetHistoryDepth", [](G4TouchableHistory const& a)->G4int { return a.GetHistoryDepth(); }, jlcxx::arg("this"));
     t.method("GetHistoryDepth", [](G4TouchableHistory const* a)->G4int { return a->GetHistoryDepth(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TouchableHistory::MoveUpHistory(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TouchableHistory::MoveUpHistory(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:142:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:138:11
     t.method("MoveUpHistory", [](G4TouchableHistory& a)->G4int { return a.MoveUpHistory(); }, jlcxx::arg("this"));
     t.method("MoveUpHistory", [](G4TouchableHistory& a, G4int arg0)->G4int { return a.MoveUpHistory(arg0); }, jlcxx::arg("this"), jlcxx::arg("num_levels"));
     t.method("MoveUpHistory", [](G4TouchableHistory* a)->G4int { return a->MoveUpHistory(); }, jlcxx::arg("this"));
@@ -95,7 +95,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4TouchableHistory::UpdateYourself(G4VPhysicalVolume *, const G4NavigationHistory *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TouchableHistory::UpdateYourself(G4VPhysicalVolume *, const G4NavigationHistory *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:147:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:143:10
     t.method("UpdateYourself", [](G4TouchableHistory& a, G4VPhysicalVolume * arg0)->void { a.UpdateYourself(arg0); }, jlcxx::arg("this"), jlcxx::arg("pPhysVol"));
     t.method("UpdateYourself", [](G4TouchableHistory& a, G4VPhysicalVolume * arg0, const G4NavigationHistory * arg1)->void { a.UpdateYourself(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pPhysVol"), jlcxx::arg("history"));
     t.method("UpdateYourself", [](G4TouchableHistory* a, G4VPhysicalVolume * arg0)->void { a->UpdateYourself(arg0); }, jlcxx::arg("this"), jlcxx::arg("pPhysVol"));
@@ -103,7 +103,7 @@ struct JlG4TouchableHistory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for const G4NavigationHistory * G4TouchableHistory::GetHistory() (" __HERE__ ")");
     // signature to use in the veto list: const G4NavigationHistory * G4TouchableHistory::GetHistory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TouchableHistory.hh:154:39
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TouchableHistory.hh:149:39
     t.method("GetHistory", [](G4TouchableHistory const& a)->const G4NavigationHistory * { return a.GetHistory(); }, jlcxx::arg("this"));
     t.method("GetHistory", [](G4TouchableHistory const* a)->const G4NavigationHistory * { return a->GetHistory(); }, jlcxx::arg("this"));
   }

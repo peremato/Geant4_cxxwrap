@@ -18,7 +18,7 @@ struct JlLBE: public Wrapper {
 
   JlLBE(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type LBE (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/LBE.hh:58:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/LBE.hh:65:7
     jlcxx::TypeWrapper<LBE>  t = jlModule.add_type<LBE>("LBE",
       jlcxx::julia_base_type<G4VModularPhysicsList>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<LBE>>(new jlcxx::TypeWrapper<LBE>(jlModule, t));
@@ -30,12 +30,12 @@ struct JlLBE: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void LBE::LBE(G4int) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/LBE.hh:61:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/LBE.hh:69:5
     t.constructor<G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("ver")    );
 
     DEBUG_MSG("Adding wrapper for void LBE::SetCuts() (" __HERE__ ")");
     // signature to use in the veto list: void LBE::SetCuts()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/LBE.hh:69:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/LBE.hh:78:18
     t.method("SetCuts", [](LBE& a)->void { a.SetCuts(); }, jlcxx::arg("this"));
     t.method("SetCuts", [](LBE* a)->void { a->SetCuts(); }, jlcxx::arg("this"));
   }

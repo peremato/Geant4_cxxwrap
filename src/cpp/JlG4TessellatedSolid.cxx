@@ -18,7 +18,7 @@ struct JlG4TessellatedSolid: public Wrapper {
 
   JlG4TessellatedSolid(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4TessellatedSolid (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:135:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:138:7
     jlcxx::TypeWrapper<G4TessellatedSolid>  t = jlModule.add_type<G4TessellatedSolid>("G4TessellatedSolid",
       jlcxx::julia_base_type<G4VSolid>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4TessellatedSolid>>(new jlcxx::TypeWrapper<G4TessellatedSolid>(jlModule, t));
@@ -30,131 +30,131 @@ struct JlG4TessellatedSolid: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::G4TessellatedSolid(const G4String &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:148:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:151:5
     t.constructor<const G4String &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("name")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::G4TessellatedSolid(const G4TessellatedSolid &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:165:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:168:5
     t.constructor<const G4TessellatedSolid &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("ts")    );
 
     DEBUG_MSG("Adding wrapper for G4TessellatedSolid & G4TessellatedSolid::operator=(const G4TessellatedSolid &) (" __HERE__ ")");
     // signature to use in the veto list: G4TessellatedSolid & G4TessellatedSolid::operator=(const G4TessellatedSolid &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:166:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:169:25
     t.method("assign", [](G4TessellatedSolid& a, const G4TessellatedSolid & arg0)->G4TessellatedSolid & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("assign", [](G4TessellatedSolid* a, const G4TessellatedSolid & arg0)->G4TessellatedSolid & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
     DEBUG_MSG("Adding wrapper for G4TessellatedSolid & G4TessellatedSolid::operator+=(const G4TessellatedSolid &) (" __HERE__ ")");
     // signature to use in the veto list: G4TessellatedSolid & G4TessellatedSolid::operator+=(const G4TessellatedSolid &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:174:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:177:25
     t.method("add!", [](G4TessellatedSolid& a, const G4TessellatedSolid & arg0)->G4TessellatedSolid & { return a.operator+=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("add!", [](G4TessellatedSolid* a, const G4TessellatedSolid & arg0)->G4TessellatedSolid & { return a->operator+=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TessellatedSolid::AddFacet(G4VFacet *) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TessellatedSolid::AddFacet(G4VFacet *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:179:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:182:12
     t.method("AddFacet", [](G4TessellatedSolid& a, G4VFacet * arg0)->G4bool { return a.AddFacet(arg0); }, jlcxx::arg("this"), jlcxx::arg("aFacet"));
     t.method("AddFacet", [](G4TessellatedSolid* a, G4VFacet * arg0)->G4bool { return a->AddFacet(arg0); }, jlcxx::arg("this"), jlcxx::arg("aFacet"));
 
     DEBUG_MSG("Adding wrapper for G4VFacet * G4TessellatedSolid::GetFacet(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4VFacet * G4TessellatedSolid::GetFacet(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:180:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:183:22
     t.method("GetFacet", [](G4TessellatedSolid const& a, G4int arg0)->G4VFacet * { return a.GetFacet(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetFacet", [](G4TessellatedSolid const* a, G4int arg0)->G4VFacet * { return a->GetFacet(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TessellatedSolid::GetNumberOfFacets() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TessellatedSolid::GetNumberOfFacets()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:185:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:188:11
     t.method("GetNumberOfFacets", [](G4TessellatedSolid const& a)->G4int { return a.GetNumberOfFacets(); }, jlcxx::arg("this"));
     t.method("GetNumberOfFacets", [](G4TessellatedSolid const* a)->G4int { return a->GetNumberOfFacets(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TessellatedSolid::GetFacetIndex(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TessellatedSolid::GetFacetIndex(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:186:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:189:11
     t.method("GetFacetIndex", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4int { return a.GetFacetIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("GetFacetIndex", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4int { return a->GetFacetIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMinXExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMinXExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:187:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:190:14
     t.method("GetMinXExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMinXExtent(); }, jlcxx::arg("this"));
     t.method("GetMinXExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMinXExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMaxXExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMaxXExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:188:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:191:14
     t.method("GetMaxXExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMaxXExtent(); }, jlcxx::arg("this"));
     t.method("GetMaxXExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMaxXExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMinYExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMinYExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:189:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:192:14
     t.method("GetMinYExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMinYExtent(); }, jlcxx::arg("this"));
     t.method("GetMinYExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMinYExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMaxYExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMaxYExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:190:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:193:14
     t.method("GetMaxYExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMaxYExtent(); }, jlcxx::arg("this"));
     t.method("GetMaxYExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMaxYExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMinZExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMinZExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:191:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:194:14
     t.method("GetMinZExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMinZExtent(); }, jlcxx::arg("this"));
     t.method("GetMinZExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMinZExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetMaxZExtent() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetMaxZExtent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:192:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:195:14
     t.method("GetMaxZExtent", [](G4TessellatedSolid const& a)->G4double { return a.GetMaxZExtent(); }, jlcxx::arg("this"));
     t.method("GetMaxZExtent", [](G4TessellatedSolid const* a)->G4double { return a->GetMaxZExtent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for EInside G4TessellatedSolid::Inside(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: EInside G4TessellatedSolid::Inside(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:199:13
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:201:13
     t.method("Inside", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->EInside { return a.Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("Inside", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->EInside { return a->Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TessellatedSolid::SurfaceNormal(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TessellatedSolid::SurfaceNormal(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:200:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:202:19
     t.method("SurfaceNormal", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4ThreeVector { return a.SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("SurfaceNormal", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4ThreeVector { return a->SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:201:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:203:14
     t.method("DistanceToIn", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a.DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
     t.method("DistanceToIn", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a->DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::DistanceToIn(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::DistanceToIn(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:203:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:204:14
     t.method("DistanceToIn", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToIn", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::DistanceToOut(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::DistanceToOut(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:204:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:205:14
     t.method("DistanceToOut", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToOut", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:205:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:206:14
     t.method("DistanceToOut", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4bool * arg3, G4ThreeVector * arg4)->G4double { return a.DistanceToOut(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcNorm"), jlcxx::arg("validNorm"), jlcxx::arg("norm"));
     t.method("DistanceToOut", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4bool * arg3, G4ThreeVector * arg4)->G4double { return a->DistanceToOut(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcNorm"), jlcxx::arg("validNorm"), jlcxx::arg("norm"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TessellatedSolid::Normal(const G4ThreeVector &, G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TessellatedSolid::Normal(const G4ThreeVector &, G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:218:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:216:20
     t.method("Normal", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0, G4ThreeVector & arg1)->G4bool { return a.Normal(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("n"));
     t.method("Normal", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0, G4ThreeVector & arg1)->G4bool { return a->Normal(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("n"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::SafetyFromOutside(const G4ThreeVector &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::SafetyFromOutside(const G4ThreeVector &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:227:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:225:22
     t.method("SafetyFromOutside", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4double { return a.SafetyFromOutside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("SafetyFromOutside", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0, G4bool arg1)->G4double { return a.SafetyFromOutside(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("aAccurate"));
     t.method("SafetyFromOutside", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4double { return a->SafetyFromOutside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
@@ -162,7 +162,7 @@ struct JlG4TessellatedSolid: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::SafetyFromInside(const G4ThreeVector &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::SafetyFromInside(const G4ThreeVector &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:236:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:233:22
     t.method("SafetyFromInside", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0)->G4double { return a.SafetyFromInside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("SafetyFromInside", [](G4TessellatedSolid const& a, const G4ThreeVector & arg0, G4bool arg1)->G4double { return a.SafetyFromInside(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("aAccurate"));
     t.method("SafetyFromInside", [](G4TessellatedSolid const* a, const G4ThreeVector & arg0)->G4double { return a->SafetyFromInside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
@@ -170,103 +170,103 @@ struct JlG4TessellatedSolid: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4GeometryType G4TessellatedSolid::GetEntityType() (" __HERE__ ")");
     // signature to use in the veto list: G4GeometryType G4TessellatedSolid::GetEntityType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:242:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:238:20
     t.method("GetEntityType", [](G4TessellatedSolid const& a)->G4GeometryType { return a.GetEntityType(); }, jlcxx::arg("this"));
     t.method("GetEntityType", [](G4TessellatedSolid const* a)->G4GeometryType { return a->GetEntityType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TessellatedSolid::IsFaceted() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TessellatedSolid::IsFaceted()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:247:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:243:12
     t.method("IsFaceted", [](G4TessellatedSolid const& a)->G4bool { return a.IsFaceted(); }, jlcxx::arg("this"));
     t.method("IsFaceted", [](G4TessellatedSolid const* a)->G4bool { return a->IsFaceted(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VSolid * G4TessellatedSolid::Clone() (" __HERE__ ")");
     // signature to use in the veto list: G4VSolid * G4TessellatedSolid::Clone()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:258:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:254:15
     t.method("Clone", [](G4TessellatedSolid const& a)->G4VSolid * { return a.Clone(); }, jlcxx::arg("this"));
     t.method("Clone", [](G4TessellatedSolid const* a)->G4VSolid * { return a->Clone(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TessellatedSolid::GetPointOnSurface() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TessellatedSolid::GetPointOnSurface()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:264:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:260:19
     t.method("GetPointOnSurface", [](G4TessellatedSolid const& a)->G4ThreeVector { return a.GetPointOnSurface(); }, jlcxx::arg("this"));
     t.method("GetPointOnSurface", [](G4TessellatedSolid const* a)->G4ThreeVector { return a->GetPointOnSurface(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetSurfaceArea() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetSurfaceArea()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:270:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:266:14
     t.method("GetSurfaceArea", [](G4TessellatedSolid& a)->G4double { return a.GetSurfaceArea(); }, jlcxx::arg("this"));
     t.method("GetSurfaceArea", [](G4TessellatedSolid* a)->G4double { return a->GetSurfaceArea(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TessellatedSolid::GetCubicVolume() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TessellatedSolid::GetCubicVolume()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:271:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:267:14
     t.method("GetCubicVolume", [](G4TessellatedSolid& a)->G4double { return a.GetCubicVolume(); }, jlcxx::arg("this"));
     t.method("GetCubicVolume", [](G4TessellatedSolid* a)->G4double { return a->GetCubicVolume(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::SetSolidClosed(const G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4TessellatedSolid::SetSolidClosed(const G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:276:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:272:10
     t.method("SetSolidClosed", [](G4TessellatedSolid& a, const G4bool arg0)->void { a.SetSolidClosed(arg0); }, jlcxx::arg("this"), jlcxx::arg("t"));
     t.method("SetSolidClosed", [](G4TessellatedSolid* a, const G4bool arg0)->void { a->SetSolidClosed(arg0); }, jlcxx::arg("this"), jlcxx::arg("t"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TessellatedSolid::GetSolidClosed() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TessellatedSolid::GetSolidClosed()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:277:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:273:12
     t.method("GetSolidClosed", [](G4TessellatedSolid const& a)->G4bool { return a.GetSolidClosed(); }, jlcxx::arg("this"));
     t.method("GetSolidClosed", [](G4TessellatedSolid const* a)->G4bool { return a->GetSolidClosed(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TessellatedSolid::CheckStructure() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TessellatedSolid::CheckStructure()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:287:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:283:11
     t.method("CheckStructure", [](G4TessellatedSolid const& a)->G4int { return a.CheckStructure(); }, jlcxx::arg("this"));
     t.method("CheckStructure", [](G4TessellatedSolid const* a)->G4int { return a->CheckStructure(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::SetMaxVoxels(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4TessellatedSolid::SetMaxVoxels(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:292:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:288:17
     t.method("SetMaxVoxels", [](G4TessellatedSolid& a, G4int arg0)->void { a.SetMaxVoxels(arg0); }, jlcxx::arg("this"), jlcxx::arg("max"));
     t.method("SetMaxVoxels", [](G4TessellatedSolid* a, G4int arg0)->void { a->SetMaxVoxels(arg0); }, jlcxx::arg("this"), jlcxx::arg("max"));
 
     DEBUG_MSG("Adding wrapper for G4Voxelizer & G4TessellatedSolid::GetVoxels() (" __HERE__ ")");
     // signature to use in the veto list: G4Voxelizer & G4TessellatedSolid::GetVoxels()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:297:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:293:25
     t.method("GetVoxels", [](G4TessellatedSolid& a)->G4Voxelizer & { return a.GetVoxels(); }, jlcxx::arg("this"));
     t.method("GetVoxels", [](G4TessellatedSolid* a)->G4Voxelizer & { return a->GetVoxels(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::BoundingLimits(G4ThreeVector &, G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4TessellatedSolid::BoundingLimits(G4ThreeVector &, G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:319:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:314:10
     t.method("BoundingLimits", [](G4TessellatedSolid const& a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a.BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
     t.method("BoundingLimits", [](G4TessellatedSolid const* a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a->BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
 
     DEBUG_MSG("Adding wrapper for G4Polyhedron * G4TessellatedSolid::CreatePolyhedron() (" __HERE__ ")");
     // signature to use in the veto list: G4Polyhedron * G4TessellatedSolid::CreatePolyhedron()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:324:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:319:19
     t.method("CreatePolyhedron", [](G4TessellatedSolid const& a)->G4Polyhedron * { return a.CreatePolyhedron(); }, jlcxx::arg("this"));
     t.method("CreatePolyhedron", [](G4TessellatedSolid const* a)->G4Polyhedron * { return a->CreatePolyhedron(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Polyhedron * G4TessellatedSolid::GetPolyhedron() (" __HERE__ ")");
     // signature to use in the veto list: G4Polyhedron * G4TessellatedSolid::GetPolyhedron()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:325:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:320:19
     t.method("GetPolyhedron", [](G4TessellatedSolid const& a)->G4Polyhedron * { return a.GetPolyhedron(); }, jlcxx::arg("this"));
     t.method("GetPolyhedron", [](G4TessellatedSolid const* a)->G4Polyhedron * { return a->GetPolyhedron(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TessellatedSolid::AllocatedMemoryWithoutVoxels() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TessellatedSolid::AllocatedMemoryWithoutVoxels()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:332:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:327:11
     t.method("AllocatedMemoryWithoutVoxels", [](G4TessellatedSolid& a)->G4int { return a.AllocatedMemoryWithoutVoxels(); }, jlcxx::arg("this"));
     t.method("AllocatedMemoryWithoutVoxels", [](G4TessellatedSolid* a)->G4int { return a->AllocatedMemoryWithoutVoxels(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TessellatedSolid::AllocatedMemory() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TessellatedSolid::AllocatedMemory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:333:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:328:11
     t.method("AllocatedMemory", [](G4TessellatedSolid& a)->G4int { return a.AllocatedMemory(); }, jlcxx::arg("this"));
     t.method("AllocatedMemory", [](G4TessellatedSolid* a)->G4int { return a->AllocatedMemory(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TessellatedSolid::DisplayAllocatedMemory() (" __HERE__ ")");
     // signature to use in the veto list: void G4TessellatedSolid::DisplayAllocatedMemory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:334:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:329:10
     t.method("DisplayAllocatedMemory", [](G4TessellatedSolid& a)->void { a.DisplayAllocatedMemory(); }, jlcxx::arg("this"));
     t.method("DisplayAllocatedMemory", [](G4TessellatedSolid* a)->void { a->DisplayAllocatedMemory(); }, jlcxx::arg("this"));
   }

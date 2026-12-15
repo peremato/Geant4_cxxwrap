@@ -18,7 +18,7 @@ struct JlG4MTRunManagerKernel: public Wrapper {
 
   JlG4MTRunManagerKernel(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4MTRunManagerKernel (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4MTRunManagerKernel.hh:66:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4MTRunManagerKernel.hh:66:7
     jlcxx::TypeWrapper<G4MTRunManagerKernel>  t = jlModule.add_type<G4MTRunManagerKernel>("G4MTRunManagerKernel",
       jlcxx::julia_base_type<G4RunManagerKernel>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4MTRunManagerKernel>>(new jlcxx::TypeWrapper<G4MTRunManagerKernel>(jlModule, t));
@@ -30,13 +30,13 @@ struct JlG4MTRunManagerKernel: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4MTRunManagerKernel::SetUpDecayChannels() (" __HERE__ ")");
     // signature to use in the veto list: void G4MTRunManagerKernel::SetUpDecayChannels()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4MTRunManagerKernel.hh:81:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4MTRunManagerKernel.hh:82:10
     t.method("SetUpDecayChannels", [](G4MTRunManagerKernel& a)->void { a.SetUpDecayChannels(); }, jlcxx::arg("this"));
     t.method("SetUpDecayChannels", [](G4MTRunManagerKernel* a)->void { a->SetUpDecayChannels(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4MTRunManagerKernel::BroadcastAbortRun(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4MTRunManagerKernel::BroadcastAbortRun(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4MTRunManagerKernel.hh:84:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4MTRunManagerKernel.hh:85:10
     t.method("BroadcastAbortRun", [](G4MTRunManagerKernel& a, G4bool arg0)->void { a.BroadcastAbortRun(arg0); }, jlcxx::arg("this"), jlcxx::arg("softAbort"));
     t.method("BroadcastAbortRun", [](G4MTRunManagerKernel* a, G4bool arg0)->void { a->BroadcastAbortRun(arg0); }, jlcxx::arg("this"), jlcxx::arg("softAbort"));
   }

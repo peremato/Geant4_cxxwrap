@@ -17,7 +17,7 @@ struct JlG4Voxelizer: public Wrapper {
 
   JlG4Voxelizer(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4Voxelizer (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Voxelizer.hh:68:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Voxelizer.hh:76:7
     jlcxx::TypeWrapper<G4Voxelizer>  t = jlModule.add_type<G4Voxelizer>("G4Voxelizer");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4Voxelizer>>(new jlcxx::TypeWrapper<G4Voxelizer>(jlModule, t));
   }

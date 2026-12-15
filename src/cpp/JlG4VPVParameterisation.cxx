@@ -17,7 +17,7 @@ struct JlG4VPVParameterisation: public Wrapper {
 
   JlG4VPVParameterisation(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VPVParameterisation (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:71:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:72:7
     jlcxx::TypeWrapper<G4VPVParameterisation>  t = jlModule.add_type<G4VPVParameterisation>("G4VPVParameterisation");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VPVParameterisation>>(new jlcxx::TypeWrapper<G4VPVParameterisation>(jlModule, t));
   }
@@ -27,19 +27,19 @@ struct JlG4VPVParameterisation: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeTransformation(const G4int, G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeTransformation(const G4int, G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:87:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:88:18
     t.method("ComputeTransformation", [](G4VPVParameterisation const& a, const G4int arg0, G4VPhysicalVolume * arg1)->void { a.ComputeTransformation(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("no"), jlcxx::arg("pv"));
     t.method("ComputeTransformation", [](G4VPVParameterisation const* a, const G4int arg0, G4VPhysicalVolume * arg1)->void { a->ComputeTransformation(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("no"), jlcxx::arg("pv"));
 
     DEBUG_MSG("Adding wrapper for G4VSolid * G4VPVParameterisation::ComputeSolid(const G4int, G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: G4VSolid * G4VPVParameterisation::ComputeSolid(const G4int, G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:97:23
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:97:23
     t.method("ComputeSolid", [](G4VPVParameterisation& a, const G4int arg0, G4VPhysicalVolume * arg1)->G4VSolid * { return a.ComputeSolid(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("no"), jlcxx::arg("pv"));
     t.method("ComputeSolid", [](G4VPVParameterisation* a, const G4int arg0, G4VPhysicalVolume * arg1)->G4VSolid * { return a->ComputeSolid(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("no"), jlcxx::arg("pv"));
 
     DEBUG_MSG("Adding wrapper for G4Material * G4VPVParameterisation::ComputeMaterial(const G4int, G4VPhysicalVolume *, const G4VTouchable *) (" __HERE__ ")");
     // signature to use in the veto list: G4Material * G4VPVParameterisation::ComputeMaterial(const G4int, G4VPhysicalVolume *, const G4VTouchable *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:108:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:108:25
     t.method("ComputeMaterial", [](G4VPVParameterisation& a, const G4int arg0, G4VPhysicalVolume * arg1)->G4Material * { return a.ComputeMaterial(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("repNo"), jlcxx::arg("currentVol"));
     t.method("ComputeMaterial", [](G4VPVParameterisation& a, const G4int arg0, G4VPhysicalVolume * arg1, const G4VTouchable * arg2)->G4Material * { return a.ComputeMaterial(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("repNo"), jlcxx::arg("currentVol"), jlcxx::arg("parentTouch"));
     t.method("ComputeMaterial", [](G4VPVParameterisation* a, const G4int arg0, G4VPhysicalVolume * arg1)->G4Material * { return a->ComputeMaterial(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("repNo"), jlcxx::arg("currentVol"));
@@ -47,91 +47,91 @@ struct JlG4VPVParameterisation: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VPVParameterisation::IsNested() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VPVParameterisation::IsNested()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:116:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:115:20
     t.method("IsNested", [](G4VPVParameterisation const& a)->G4bool { return a.IsNested(); }, jlcxx::arg("this"));
     t.method("IsNested", [](G4VPVParameterisation const* a)->G4bool { return a->IsNested(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VVolumeMaterialScanner * G4VPVParameterisation::GetMaterialScanner() (" __HERE__ ")");
     // signature to use in the veto list: G4VVolumeMaterialScanner * G4VPVParameterisation::GetMaterialScanner()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:117:39
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:116:39
     t.method("GetMaterialScanner", [](G4VPVParameterisation& a)->G4VVolumeMaterialScanner * { return a.GetMaterialScanner(); }, jlcxx::arg("this"));
     t.method("GetMaterialScanner", [](G4VPVParameterisation* a)->G4VVolumeMaterialScanner * { return a->GetMaterialScanner(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Box &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Box &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:123:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:122:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Box & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Box & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Tubs &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Tubs &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:126:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:123:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Tubs & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Tubs & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Trd &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Trd &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:129:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:124:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Trd & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Trd & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Trap &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Trap &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:132:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:125:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Trap & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Trap & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Cons &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Cons &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:135:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:126:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Cons & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Cons & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Sphere &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Sphere &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:138:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:127:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Sphere & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Sphere & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Orb &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Orb &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:141:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:128:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Orb & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Orb & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Ellipsoid &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Ellipsoid &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:144:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:129:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Ellipsoid & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Ellipsoid & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Torus &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Torus &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:147:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:130:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Torus & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Torus & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Para &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Para &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:150:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:131:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Para & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Para & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Polycone &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Polycone &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:153:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:132:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Polycone & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Polycone & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Polyhedra &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Polyhedra &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:156:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:133:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Polyhedra & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Polyhedra & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VPVParameterisation::ComputeDimensions(G4Hype &, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VPVParameterisation::ComputeDimensions(G4Hype &, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VPVParameterisation.hh:159:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VPVParameterisation.hh:134:18
     t.method("ComputeDimensions", [](G4VPVParameterisation const& a, G4Hype & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
     t.method("ComputeDimensions", [](G4VPVParameterisation const* a, G4Hype & arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
   }

@@ -18,7 +18,7 @@ struct JlHepPolyhedronEllipticalCone: public Wrapper {
 
   JlHepPolyhedronEllipticalCone(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronEllipticalCone (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:602:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:602:7
     jlcxx::TypeWrapper<HepPolyhedronEllipticalCone>  t = jlModule.add_type<HepPolyhedronEllipticalCone>("HepPolyhedronEllipticalCone",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronEllipticalCone>>(new jlcxx::TypeWrapper<HepPolyhedronEllipticalCone>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlHepPolyhedronEllipticalCone: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronEllipticalCone::HepPolyhedronEllipticalCone(G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:605:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:605:3
     t.constructor<G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("dx"), jlcxx::arg("dy"), jlcxx::arg("z"), jlcxx::arg("zcut1")    );
   }
 

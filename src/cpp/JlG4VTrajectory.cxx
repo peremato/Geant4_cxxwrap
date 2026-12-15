@@ -17,7 +17,7 @@ struct JlG4VTrajectory: public Wrapper {
 
   JlG4VTrajectory(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VTrajectory (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:58:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:58:7
     jlcxx::TypeWrapper<G4VTrajectory>  t = jlModule.add_type<G4VTrajectory>("G4VTrajectory");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VTrajectory>>(new jlcxx::TypeWrapper<G4VTrajectory>(jlModule, t));
   }
@@ -28,7 +28,7 @@ struct JlG4VTrajectory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VTrajectory::operator==(const G4VTrajectory &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VTrajectory::operator==(const G4VTrajectory &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:66:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:67:12
     t.method("==", [](G4VTrajectory const& a, const G4VTrajectory & arg0)->G4bool { return a.operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("==", [](G4VTrajectory const* a, const G4VTrajectory & arg0)->G4bool { return a->operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
@@ -36,85 +36,85 @@ struct JlG4VTrajectory: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4VTrajectory * G4VTrajectory::CloneForMaster() (" __HERE__ ")");
     // signature to use in the veto list: G4VTrajectory * G4VTrajectory::CloneForMaster()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:71:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:72:28
     t.method("CloneForMaster", [](G4VTrajectory const& a)->G4VTrajectory * { return a.CloneForMaster(); }, jlcxx::arg("this"));
     t.method("CloneForMaster", [](G4VTrajectory const* a)->G4VTrajectory * { return a->CloneForMaster(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4VTrajectory::GetTrackID() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4VTrajectory::GetTrackID()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:74:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:75:19
     t.method("GetTrackID", [](G4VTrajectory const& a)->G4int { return a.GetTrackID(); }, jlcxx::arg("this"));
     t.method("GetTrackID", [](G4VTrajectory const* a)->G4int { return a->GetTrackID(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4VTrajectory::GetParentID() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4VTrajectory::GetParentID()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:75:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:76:19
     t.method("GetParentID", [](G4VTrajectory const& a)->G4int { return a.GetParentID(); }, jlcxx::arg("this"));
     t.method("GetParentID", [](G4VTrajectory const* a)->G4int { return a->GetParentID(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4String G4VTrajectory::GetParticleName() (" __HERE__ ")");
     // signature to use in the veto list: G4String G4VTrajectory::GetParticleName()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:76:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:77:22
     t.method("GetParticleName", [](G4VTrajectory const& a)->G4String { return a.GetParticleName(); }, jlcxx::arg("this"));
     t.method("GetParticleName", [](G4VTrajectory const* a)->G4String { return a->GetParticleName(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTrajectory::GetCharge() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTrajectory::GetCharge()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:79:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:80:22
     t.method("GetCharge", [](G4VTrajectory const& a)->G4double { return a.GetCharge(); }, jlcxx::arg("this"));
     t.method("GetCharge", [](G4VTrajectory const* a)->G4double { return a->GetCharge(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4VTrajectory::GetPDGEncoding() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4VTrajectory::GetPDGEncoding()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:82:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:83:19
     t.method("GetPDGEncoding", [](G4VTrajectory const& a)->G4int { return a.GetPDGEncoding(); }, jlcxx::arg("this"));
     t.method("GetPDGEncoding", [](G4VTrajectory const* a)->G4int { return a->GetPDGEncoding(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4VTrajectory::GetInitialMomentum() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4VTrajectory::GetInitialMomentum()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:85:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:86:27
     t.method("GetInitialMomentum", [](G4VTrajectory const& a)->G4ThreeVector { return a.GetInitialMomentum(); }, jlcxx::arg("this"));
     t.method("GetInitialMomentum", [](G4VTrajectory const* a)->G4ThreeVector { return a->GetInitialMomentum(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4VTrajectory::GetPointEntries() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4VTrajectory::GetPointEntries()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:88:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:89:19
     t.method("GetPointEntries", [](G4VTrajectory const& a)->G4int { return a.GetPointEntries(); }, jlcxx::arg("this"));
     t.method("GetPointEntries", [](G4VTrajectory const* a)->G4int { return a->GetPointEntries(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VTrajectoryPoint * G4VTrajectory::GetPoint(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4VTrajectoryPoint * G4VTrajectory::GetPoint(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:91:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:92:33
     t.method("GetPoint", [](G4VTrajectory const& a, G4int arg0)->G4VTrajectoryPoint * { return a.GetPoint(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetPoint", [](G4VTrajectory const* a, G4int arg0)->G4VTrajectoryPoint * { return a->GetPoint(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for void G4VTrajectory::DrawTrajectory() (" __HERE__ ")");
     // signature to use in the veto list: void G4VTrajectory::DrawTrajectory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:102:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:103:18
     t.method("DrawTrajectory", [](G4VTrajectory const& a)->void { a.DrawTrajectory(); }, jlcxx::arg("this"));
     t.method("DrawTrajectory", [](G4VTrajectory const* a)->void { a->DrawTrajectory(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::vector<G4AttValue> * G4VTrajectory::CreateAttValues() (" __HERE__ ")");
     // signature to use in the veto list: std::vector<G4AttValue> * G4VTrajectory::CreateAttValues()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:120:36
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:121:38
     t.method("CreateAttValues", [](G4VTrajectory const& a)->std::vector<G4AttValue> * { return a.CreateAttValues(); }, jlcxx::arg("this"));
     t.method("CreateAttValues", [](G4VTrajectory const* a)->std::vector<G4AttValue> * { return a->CreateAttValues(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::shared_ptr<std::vector<G4AttValue>> G4VTrajectory::GetAttValues() (" __HERE__ ")");
     // signature to use in the veto list: std::shared_ptr<std::vector<G4AttValue>> G4VTrajectory::GetAttValues()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:128:44
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:129:46
     t.method("GetAttValues", [](G4VTrajectory const& a)->std::shared_ptr<std::vector<G4AttValue>> { return a.GetAttValues(); }, jlcxx::arg("this"));
     t.method("GetAttValues", [](G4VTrajectory const* a)->std::shared_ptr<std::vector<G4AttValue>> { return a->GetAttValues(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4VTrajectory::AppendStep(const G4Step *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VTrajectory::AppendStep(const G4Step *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:131:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:132:18
     t.method("AppendStep", [](G4VTrajectory& a, const G4Step * arg0)->void { a.AppendStep(arg0); }, jlcxx::arg("this"), jlcxx::arg("aStep"));
     t.method("AppendStep", [](G4VTrajectory* a, const G4Step * arg0)->void { a->AppendStep(arg0); }, jlcxx::arg("this"), jlcxx::arg("aStep"));
 
     DEBUG_MSG("Adding wrapper for void G4VTrajectory::MergeTrajectory(G4VTrajectory *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VTrajectory::MergeTrajectory(G4VTrajectory *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectory.hh:132:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectory.hh:133:18
     t.method("MergeTrajectory", [](G4VTrajectory& a, G4VTrajectory * arg0)->void { a.MergeTrajectory(arg0); }, jlcxx::arg("this"), jlcxx::arg("secondTrajectory"));
     t.method("MergeTrajectory", [](G4VTrajectory* a, G4VTrajectory * arg0)->void { a->MergeTrajectory(arg0); }, jlcxx::arg("this"), jlcxx::arg("secondTrajectory"));
   }

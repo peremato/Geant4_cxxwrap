@@ -17,7 +17,7 @@ struct JlG4VTrajectoryPoint: public Wrapper {
 
   JlG4VTrajectoryPoint(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VTrajectoryPoint (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:51:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:51:7
     jlcxx::TypeWrapper<G4VTrajectoryPoint>  t = jlModule.add_type<G4VTrajectoryPoint>("G4VTrajectoryPoint");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VTrajectoryPoint>>(new jlcxx::TypeWrapper<G4VTrajectoryPoint>(jlModule, t));
   }
@@ -28,7 +28,7 @@ struct JlG4VTrajectoryPoint: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VTrajectoryPoint::operator==(const G4VTrajectoryPoint &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VTrajectoryPoint::operator==(const G4VTrajectoryPoint &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:59:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:60:12
     t.method("==", [](G4VTrajectoryPoint const& a, const G4VTrajectoryPoint & arg0)->G4bool { return a.operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("==", [](G4VTrajectoryPoint const* a, const G4VTrajectoryPoint & arg0)->G4bool { return a->operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
@@ -36,25 +36,25 @@ struct JlG4VTrajectoryPoint: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for const G4ThreeVector G4VTrajectoryPoint::GetPosition() (" __HERE__ ")");
     // signature to use in the veto list: const G4ThreeVector G4VTrajectoryPoint::GetPosition()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:62:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:63:33
     t.method("GetPosition", [](G4VTrajectoryPoint const& a)->const G4ThreeVector { return a.GetPosition(); }, jlcxx::arg("this"));
     t.method("GetPosition", [](G4VTrajectoryPoint const* a)->const G4ThreeVector { return a->GetPosition(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4ThreeVector> * G4VTrajectoryPoint::GetAuxiliaryPoints() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4ThreeVector> * G4VTrajectoryPoint::GetAuxiliaryPoints()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:69:45
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:70:47
     t.method("GetAuxiliaryPoints", [](G4VTrajectoryPoint const& a)->const std::vector<G4ThreeVector> * { return a.GetAuxiliaryPoints(); }, jlcxx::arg("this"));
     t.method("GetAuxiliaryPoints", [](G4VTrajectoryPoint const* a)->const std::vector<G4ThreeVector> * { return a->GetAuxiliaryPoints(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::vector<G4AttValue> * G4VTrajectoryPoint::CreateAttValues() (" __HERE__ ")");
     // signature to use in the veto list: std::vector<G4AttValue> * G4VTrajectoryPoint::CreateAttValues()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:89:36
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:90:38
     t.method("CreateAttValues", [](G4VTrajectoryPoint const& a)->std::vector<G4AttValue> * { return a.CreateAttValues(); }, jlcxx::arg("this"));
     t.method("CreateAttValues", [](G4VTrajectoryPoint const* a)->std::vector<G4AttValue> * { return a->CreateAttValues(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::shared_ptr<std::vector<G4AttValue>> G4VTrajectoryPoint::GetAttValues() (" __HERE__ ")");
     // signature to use in the veto list: std::shared_ptr<std::vector<G4AttValue>> G4VTrajectoryPoint::GetAttValues()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTrajectoryPoint.hh:97:44
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTrajectoryPoint.hh:98:46
     t.method("GetAttValues", [](G4VTrajectoryPoint const& a)->std::shared_ptr<std::vector<G4AttValue>> { return a.GetAttValues(); }, jlcxx::arg("this"));
     t.method("GetAttValues", [](G4VTrajectoryPoint const* a)->std::shared_ptr<std::vector<G4AttValue>> { return a->GetAttValues(); }, jlcxx::arg("this"));
   }

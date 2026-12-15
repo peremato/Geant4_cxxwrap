@@ -17,7 +17,7 @@ struct JlG4VNotifier: public Wrapper {
 
   JlG4VNotifier(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VNotifier (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VNotifier.hh:39:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VNotifier.hh:39:7
     jlcxx::TypeWrapper<G4VNotifier>  t = jlModule.add_type<G4VNotifier>("G4VNotifier");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VNotifier>>(new jlcxx::TypeWrapper<G4VNotifier>(jlModule, t));
   }

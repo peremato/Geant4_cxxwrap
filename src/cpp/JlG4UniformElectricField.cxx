@@ -18,7 +18,7 @@ struct JlG4UniformElectricField: public Wrapper {
 
   JlG4UniformElectricField(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4UniformElectricField (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:46:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:47:7
     jlcxx::TypeWrapper<G4UniformElectricField>  t = jlModule.add_type<G4UniformElectricField>("G4UniformElectricField",
       jlcxx::julia_base_type<G4ElectricField>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4UniformElectricField>>(new jlcxx::TypeWrapper<G4UniformElectricField>(jlModule, t));
@@ -29,34 +29,34 @@ struct JlG4UniformElectricField: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4UniformElectricField::G4UniformElectricField(const G4ThreeVector &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:55:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:56:5
     t.constructor<const G4ThreeVector &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("FieldVector")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4UniformElectricField::G4UniformElectricField(G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:63:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:64:5
     t.constructor<G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("vField"), jlcxx::arg("vTheta"), jlcxx::arg("vPhi")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4UniformElectricField::G4UniformElectricField(const G4UniformElectricField &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:75:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:74:5
     t.constructor<const G4UniformElectricField &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("p")    );
 
     DEBUG_MSG("Adding wrapper for G4UniformElectricField & G4UniformElectricField::operator=(const G4UniformElectricField &) (" __HERE__ ")");
     // signature to use in the veto list: G4UniformElectricField & G4UniformElectricField::operator=(const G4UniformElectricField &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:76:29
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:75:29
     t.method("assign", [](G4UniformElectricField& a, const G4UniformElectricField & arg0)->G4UniformElectricField & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("assign", [](G4UniformElectricField* a, const G4UniformElectricField & arg0)->G4UniformElectricField & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for void G4UniformElectricField::GetFieldValue(const G4double[4], G4double *) (" __HERE__ ")");
     // signature to use in the veto list: void G4UniformElectricField::GetFieldValue(const G4double[4], G4double *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:81:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:80:10
     t.method("GetFieldValue", [](G4UniformElectricField const& a, const G4double arg0[4], G4double * arg1)->void { a.GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pos"), jlcxx::arg("field"));
     t.method("GetFieldValue", [](G4UniformElectricField const* a, const G4double arg0[4], G4double * arg1)->void { a->GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pos"), jlcxx::arg("field"));
 
     DEBUG_MSG("Adding wrapper for G4Field * G4UniformElectricField::Clone() (" __HERE__ ")");
     // signature to use in the veto list: G4Field * G4UniformElectricField::Clone()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UniformElectricField.hh:86:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UniformElectricField.hh:85:14
     t.method("Clone", [](G4UniformElectricField const& a)->G4Field * { return a.Clone(); }, jlcxx::arg("this"));
     t.method("Clone", [](G4UniformElectricField const* a)->G4Field * { return a->Clone(); }, jlcxx::arg("this"));
   }

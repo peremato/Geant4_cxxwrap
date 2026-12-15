@@ -24,15 +24,15 @@ struct JlG4ReferenceCountedHandle: public Wrapper {
 
   JlG4ReferenceCountedHandle(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ReferenceCountedHandle (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ReferenceCountedHandle.hh:59:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ReferenceCountedHandle.hh:59:7
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>>>("G4ReferenceCountedHandle");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>(jlModule, t));
     t.constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
-    auto t83_decl_methods = [this]<typename X> (jlcxx::TypeWrapper<G4ReferenceCountedHandle<X>> wrapped){
+    auto t81_decl_methods = [this]<typename X> (jlcxx::TypeWrapper<G4ReferenceCountedHandle<X>> wrapped){
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<G4ReferenceCountedHandle<G4TouchableHistory>>(t83_decl_methods);
+    t.apply<G4ReferenceCountedHandle<G4TouchableHistory>>(t81_decl_methods);
   }
 
   void add_methods() const{

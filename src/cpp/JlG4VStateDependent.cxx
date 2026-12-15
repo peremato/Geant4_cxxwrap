@@ -17,7 +17,7 @@ struct JlG4VStateDependent: public Wrapper {
 
   JlG4VStateDependent(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VStateDependent (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:46:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:49:7
     jlcxx::TypeWrapper<G4VStateDependent>  t = jlModule.add_type<G4VStateDependent>("G4VStateDependent");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VStateDependent>>(new jlcxx::TypeWrapper<G4VStateDependent>(jlModule, t));
   }
@@ -29,13 +29,13 @@ struct JlG4VStateDependent: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VStateDependent::operator==(const G4VStateDependent &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VStateDependent::operator==(const G4VStateDependent &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:51:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:55:12
     t.method("==", [](G4VStateDependent const& a, const G4VStateDependent & arg0)->G4bool { return a.operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("==", [](G4VStateDependent const* a, const G4VStateDependent & arg0)->G4bool { return a->operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4VStateDependent::operator!=(const G4VStateDependent &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VStateDependent::operator!=(const G4VStateDependent &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:52:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:56:12
     t.method("!=", [](G4VStateDependent const& a, const G4VStateDependent & arg0)->G4bool { return a.operator!=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("!=", [](G4VStateDependent const* a, const G4VStateDependent & arg0)->G4bool { return a->operator!=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
@@ -43,19 +43,19 @@ struct JlG4VStateDependent: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VStateDependent::Notify(G4ApplicationState) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VStateDependent::Notify(G4ApplicationState)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:54:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:66:20
     t.method("Notify", [](G4VStateDependent& a, G4ApplicationState arg0)->G4bool { return a.Notify(arg0); }, jlcxx::arg("this"), jlcxx::arg("requestedState"));
     t.method("Notify", [](G4VStateDependent* a, G4ApplicationState arg0)->G4bool { return a->Notify(arg0); }, jlcxx::arg("this"), jlcxx::arg("requestedState"));
 
     DEBUG_MSG("Adding wrapper for void G4VStateDependent::NotifyDeletion(const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VStateDependent::NotifyDeletion(const G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:61:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:68:18
     t.method("NotifyDeletion", [](G4VStateDependent& a, const G4Event * arg0)->void { a.NotifyDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("NotifyDeletion", [](G4VStateDependent* a, const G4Event * arg0)->void { a->NotifyDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4VStateDependent::NotifyDeletion(const G4Run *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VStateDependent::NotifyDeletion(const G4Run *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VStateDependent.hh:62:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VStateDependent.hh:69:18
     t.method("NotifyDeletion", [](G4VStateDependent& a, const G4Run * arg0)->void { a.NotifyDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("NotifyDeletion", [](G4VStateDependent* a, const G4Run * arg0)->void { a->NotifyDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
   }

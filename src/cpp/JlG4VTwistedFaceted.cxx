@@ -18,7 +18,7 @@ struct JlG4VTwistedFaceted: public Wrapper {
 
   JlG4VTwistedFaceted(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VTwistedFaceted (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:53:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:54:7
     jlcxx::TypeWrapper<G4VTwistedFaceted>  t = jlModule.add_type<G4VTwistedFaceted>("G4VTwistedFaceted",
       jlcxx::julia_base_type<G4VSolid>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VTwistedFaceted>>(new jlcxx::TypeWrapper<G4VTwistedFaceted>(jlModule, t));
@@ -29,36 +29,30 @@ struct JlG4VTwistedFaceted: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4VTwistedFaceted::G4VTwistedFaceted(const G4String &, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:74:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:75:5
     t.constructor<const G4String &, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("pname"), jlcxx::arg("PhiTwist"), jlcxx::arg("pDz"), jlcxx::arg("pTheta"), jlcxx::arg("pPhi"), jlcxx::arg("pDy1"), jlcxx::arg("pDx1"), jlcxx::arg("pDx2"), jlcxx::arg("pDy2"), jlcxx::arg("pDx3"), jlcxx::arg("pDx4"), jlcxx::arg("pAlph")    );
-
-    DEBUG_MSG("Adding wrapper for void G4VTwistedFaceted::ComputeDimensions(G4VPVParameterisation *, const G4int, const G4VPhysicalVolume *) (" __HERE__ ")");
-    // signature to use in the veto list: void G4VTwistedFaceted::ComputeDimensions(G4VPVParameterisation *, const G4int, const G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:96:10
-    t.method("ComputeDimensions", [](G4VTwistedFaceted& a, G4VPVParameterisation * arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a.ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
-    t.method("ComputeDimensions", [](G4VTwistedFaceted* a, G4VPVParameterisation * arg0, const G4int arg1, const G4VPhysicalVolume * arg2)->void { a->ComputeDimensions(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"));
 
     DEBUG_MSG("Adding wrapper for void G4VTwistedFaceted::BoundingLimits(G4ThreeVector &, G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4VTwistedFaceted::BoundingLimits(G4ThreeVector &, G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:105:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:98:10
     t.method("BoundingLimits", [](G4VTwistedFaceted const& a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a.BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
     t.method("BoundingLimits", [](G4VTwistedFaceted const* a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a->BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:127:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:118:14
     t.method("DistanceToIn", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a.DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
     t.method("DistanceToIn", [](G4VTwistedFaceted const* a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a->DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::DistanceToIn(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::DistanceToIn(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:129:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:119:14
     t.method("DistanceToIn", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToIn", [](G4VTwistedFaceted const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:130:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:120:14
     t.method("DistanceToOut", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a.DistanceToOut(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
     t.method("DistanceToOut", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2)->G4double { return a.DistanceToOut(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcnorm"));
     t.method("DistanceToOut", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4bool * arg3)->G4double { return a.DistanceToOut(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcnorm"), jlcxx::arg("validnorm"));
@@ -70,156 +64,156 @@ struct JlG4VTwistedFaceted: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::DistanceToOut(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::DistanceToOut(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:135:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:123:14
     t.method("DistanceToOut", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToOut", [](G4VTwistedFaceted const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for EInside G4VTwistedFaceted::Inside(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: EInside G4VTwistedFaceted::Inside(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:136:13
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:124:13
     t.method("Inside", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0)->EInside { return a.Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("Inside", [](G4VTwistedFaceted const* a, const G4ThreeVector & arg0)->EInside { return a->Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4VTwistedFaceted::SurfaceNormal(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4VTwistedFaceted::SurfaceNormal(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:137:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:125:19
     t.method("SurfaceNormal", [](G4VTwistedFaceted const& a, const G4ThreeVector & arg0)->G4ThreeVector { return a.SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("SurfaceNormal", [](G4VTwistedFaceted const* a, const G4ThreeVector & arg0)->G4ThreeVector { return a->SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4VTwistedFaceted::GetPointOnSurface() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4VTwistedFaceted::GetPointOnSurface()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:143:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:131:19
     t.method("GetPointOnSurface", [](G4VTwistedFaceted const& a)->G4ThreeVector { return a.GetPointOnSurface(); }, jlcxx::arg("this"));
     t.method("GetPointOnSurface", [](G4VTwistedFaceted const* a)->G4ThreeVector { return a->GetPointOnSurface(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetCubicVolume() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetCubicVolume()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:149:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:137:14
     t.method("GetCubicVolume", [](G4VTwistedFaceted& a)->G4double { return a.GetCubicVolume(); }, jlcxx::arg("this"));
     t.method("GetCubicVolume", [](G4VTwistedFaceted* a)->G4double { return a->GetCubicVolume(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetSurfaceArea() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetSurfaceArea()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:150:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:138:14
     t.method("GetSurfaceArea", [](G4VTwistedFaceted& a)->G4double { return a.GetSurfaceArea(); }, jlcxx::arg("this"));
     t.method("GetSurfaceArea", [](G4VTwistedFaceted* a)->G4double { return a->GetSurfaceArea(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Polyhedron * G4VTwistedFaceted::CreatePolyhedron() (" __HERE__ ")");
     // signature to use in the veto list: G4Polyhedron * G4VTwistedFaceted::CreatePolyhedron()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:156:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:144:19
     t.method("CreatePolyhedron", [](G4VTwistedFaceted const& a)->G4Polyhedron * { return a.CreatePolyhedron(); }, jlcxx::arg("this"));
     t.method("CreatePolyhedron", [](G4VTwistedFaceted const* a)->G4Polyhedron * { return a->CreatePolyhedron(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Polyhedron * G4VTwistedFaceted::GetPolyhedron() (" __HERE__ ")");
     // signature to use in the veto list: G4Polyhedron * G4VTwistedFaceted::GetPolyhedron()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:157:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:145:19
     t.method("GetPolyhedron", [](G4VTwistedFaceted const& a)->G4Polyhedron * { return a.GetPolyhedron(); }, jlcxx::arg("this"));
     t.method("GetPolyhedron", [](G4VTwistedFaceted const* a)->G4Polyhedron * { return a->GetPolyhedron(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetTwistAngle() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetTwistAngle()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:168:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:156:21
     t.method("GetTwistAngle", [](G4VTwistedFaceted const& a)->G4double { return a.GetTwistAngle(); }, jlcxx::arg("this"));
     t.method("GetTwistAngle", [](G4VTwistedFaceted const* a)->G4double { return a->GetTwistAngle(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDx1() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDx1()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:169:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:157:21
     t.method("GetDx1", [](G4VTwistedFaceted const& a)->G4double { return a.GetDx1(); }, jlcxx::arg("this"));
     t.method("GetDx1", [](G4VTwistedFaceted const* a)->G4double { return a->GetDx1(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDx2() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDx2()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:170:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:158:21
     t.method("GetDx2", [](G4VTwistedFaceted const& a)->G4double { return a.GetDx2(); }, jlcxx::arg("this"));
     t.method("GetDx2", [](G4VTwistedFaceted const* a)->G4double { return a->GetDx2(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDx3() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDx3()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:171:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:159:21
     t.method("GetDx3", [](G4VTwistedFaceted const& a)->G4double { return a.GetDx3(); }, jlcxx::arg("this"));
     t.method("GetDx3", [](G4VTwistedFaceted const* a)->G4double { return a->GetDx3(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDx4() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDx4()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:172:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:160:21
     t.method("GetDx4", [](G4VTwistedFaceted const& a)->G4double { return a.GetDx4(); }, jlcxx::arg("this"));
     t.method("GetDx4", [](G4VTwistedFaceted const* a)->G4double { return a->GetDx4(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDy1() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDy1()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:173:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:161:21
     t.method("GetDy1", [](G4VTwistedFaceted const& a)->G4double { return a.GetDy1(); }, jlcxx::arg("this"));
     t.method("GetDy1", [](G4VTwistedFaceted const* a)->G4double { return a->GetDy1(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDy2() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDy2()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:174:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:162:21
     t.method("GetDy2", [](G4VTwistedFaceted const& a)->G4double { return a.GetDy2(); }, jlcxx::arg("this"));
     t.method("GetDy2", [](G4VTwistedFaceted const* a)->G4double { return a->GetDy2(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetDz() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetDz()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:175:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:163:21
     t.method("GetDz", [](G4VTwistedFaceted const& a)->G4double { return a.GetDz(); }, jlcxx::arg("this"));
     t.method("GetDz", [](G4VTwistedFaceted const* a)->G4double { return a->GetDz(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetPhi() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetPhi()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:176:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:164:21
     t.method("GetPhi", [](G4VTwistedFaceted const& a)->G4double { return a.GetPhi(); }, jlcxx::arg("this"));
     t.method("GetPhi", [](G4VTwistedFaceted const* a)->G4double { return a->GetPhi(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetTheta() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetTheta()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:177:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:165:21
     t.method("GetTheta", [](G4VTwistedFaceted const& a)->G4double { return a.GetTheta(); }, jlcxx::arg("this"));
     t.method("GetTheta", [](G4VTwistedFaceted const* a)->G4double { return a->GetTheta(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetAlpha() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetAlpha()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:178:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:166:21
     t.method("GetAlpha", [](G4VTwistedFaceted const& a)->G4double { return a.GetAlpha(); }, jlcxx::arg("this"));
     t.method("GetAlpha", [](G4VTwistedFaceted const* a)->G4double { return a->GetAlpha(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::Xcoef(G4double, G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::Xcoef(G4double, G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:179:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:167:21
     t.method("Xcoef", [](G4VTwistedFaceted const& a, G4double arg0, G4double arg1, G4double arg2)->G4double { return a.Xcoef(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("u"), jlcxx::arg("phi"), jlcxx::arg("ftg"));
     t.method("Xcoef", [](G4VTwistedFaceted const* a, G4double arg0, G4double arg1, G4double arg2)->G4double { return a->Xcoef(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("u"), jlcxx::arg("phi"), jlcxx::arg("ftg"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetValueA(G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetValueA(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:180:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:168:21
     t.method("GetValueA", [](G4VTwistedFaceted const& a, G4double arg0)->G4double { return a.GetValueA(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
     t.method("GetValueA", [](G4VTwistedFaceted const* a, G4double arg0)->G4double { return a->GetValueA(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetValueB(G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetValueB(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:181:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:169:21
     t.method("GetValueB", [](G4VTwistedFaceted const& a, G4double arg0)->G4double { return a.GetValueB(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
     t.method("GetValueB", [](G4VTwistedFaceted const* a, G4double arg0)->G4double { return a->GetValueB(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
 
     DEBUG_MSG("Adding wrapper for G4double G4VTwistedFaceted::GetValueD(G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4VTwistedFaceted::GetValueD(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:182:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:170:21
     t.method("GetValueD", [](G4VTwistedFaceted const& a, G4double arg0)->G4double { return a.GetValueD(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
     t.method("GetValueD", [](G4VTwistedFaceted const* a, G4double arg0)->G4double { return a->GetValueD(arg0); }, jlcxx::arg("this"), jlcxx::arg("phi"));
 
     DEBUG_MSG("Adding wrapper for G4GeometryType G4VTwistedFaceted::GetEntityType() (" __HERE__ ")");
     // signature to use in the veto list: G4GeometryType G4VTwistedFaceted::GetEntityType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:187:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:175:20
     t.method("GetEntityType", [](G4VTwistedFaceted const& a)->G4GeometryType { return a.GetEntityType(); }, jlcxx::arg("this"));
     t.method("GetEntityType", [](G4VTwistedFaceted const* a)->G4GeometryType { return a->GetEntityType(); }, jlcxx::arg("this"));
 
 
     DEBUG_MSG("Adding wrapper for void G4VTwistedFaceted::G4VTwistedFaceted(const G4VTwistedFaceted &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:199:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:187:5
     t.constructor<const G4VTwistedFaceted &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("rhs")    );
 
     DEBUG_MSG("Adding wrapper for G4VTwistedFaceted & G4VTwistedFaceted::operator=(const G4VTwistedFaceted &) (" __HERE__ ")");
     // signature to use in the veto list: G4VTwistedFaceted & G4VTwistedFaceted::operator=(const G4VTwistedFaceted &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VTwistedFaceted.hh:200:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VTwistedFaceted.hh:188:24
     t.method("assign", [](G4VTwistedFaceted& a, const G4VTwistedFaceted & arg0)->G4VTwistedFaceted & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("rhs"));
     t.method("assign", [](G4VTwistedFaceted* a, const G4VTwistedFaceted & arg0)->G4VTwistedFaceted & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("rhs"));
   }

@@ -17,7 +17,7 @@ struct JlG4LogicalVolumeStore: public Wrapper {
 
   JlG4LogicalVolumeStore(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4LogicalVolumeStore (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:64:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:66:7
     jlcxx::TypeWrapper<G4LogicalVolumeStore>  t = jlModule.add_type<G4LogicalVolumeStore>("G4LogicalVolumeStore");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4LogicalVolumeStore>>(new jlcxx::TypeWrapper<G4LogicalVolumeStore>(jlModule, t));
   }
@@ -27,32 +27,32 @@ struct JlG4LogicalVolumeStore: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::Register(G4LogicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::Register(G4LogicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:82:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:84:17
     module_.method("G4LogicalVolumeStore!Register", [](G4LogicalVolume * arg0)->void { G4LogicalVolumeStore::Register(arg0); }, jlcxx::arg("pVolume"));
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::DeRegister(G4LogicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::DeRegister(G4LogicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:87:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:89:17
     module_.method("G4LogicalVolumeStore!DeRegister", [](G4LogicalVolume * arg0)->void { G4LogicalVolumeStore::DeRegister(arg0); }, jlcxx::arg("pVolume"));
 
     DEBUG_MSG("Adding wrapper for G4LogicalVolumeStore * G4LogicalVolumeStore::GetInstance() (" __HERE__ ")");
     // signature to use in the veto list: G4LogicalVolumeStore * G4LogicalVolumeStore::GetInstance()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:93:34
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:95:34
     module_.method("G4LogicalVolumeStore!GetInstance", []()->G4LogicalVolumeStore * { return G4LogicalVolumeStore::GetInstance(); });
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::SetNotifier(G4VStoreNotifier *) (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::SetNotifier(G4VStoreNotifier *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:98:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:100:17
     module_.method("G4LogicalVolumeStore!SetNotifier", [](G4VStoreNotifier * arg0)->void { G4LogicalVolumeStore::SetNotifier(arg0); }, jlcxx::arg("pNotifier"));
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::Clean() (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::Clean()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:103:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:105:17
     module_.method("G4LogicalVolumeStore!Clean", []()->void { G4LogicalVolumeStore::Clean(); });
 
     DEBUG_MSG("Adding wrapper for G4LogicalVolume * G4LogicalVolumeStore::GetVolume(const G4String &, G4bool, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4LogicalVolume * G4LogicalVolumeStore::GetVolume(const G4String &, G4bool, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:113:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:115:22
     t.method("GetVolume", [](G4LogicalVolumeStore const& a, const G4String & arg0)->G4LogicalVolume * { return a.GetVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("name"));
     t.method("GetVolume", [](G4LogicalVolumeStore const& a, const G4String & arg0, G4bool arg1)->G4LogicalVolume * { return a.GetVolume(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("name"), jlcxx::arg("verbose"));
     t.method("GetVolume", [](G4LogicalVolumeStore const& a, const G4String & arg0, G4bool arg1, G4bool arg2)->G4LogicalVolume * { return a.GetVolume(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("name"), jlcxx::arg("verbose"), jlcxx::arg("reverseSearch"));
@@ -62,19 +62,19 @@ struct JlG4LogicalVolumeStore: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4LogicalVolumeStore::IsMapValid() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4LogicalVolumeStore::IsMapValid()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:119:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:121:19
     t.method("IsMapValid", [](G4LogicalVolumeStore const& a)->G4bool { return a.IsMapValid(); }, jlcxx::arg("this"));
     t.method("IsMapValid", [](G4LogicalVolumeStore const* a)->G4bool { return a->IsMapValid(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::SetMapValid(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::SetMapValid(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:120:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:122:17
     t.method("SetMapValid", [](G4LogicalVolumeStore& a, G4bool arg0)->void { a.SetMapValid(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMapValid", [](G4LogicalVolumeStore* a, G4bool arg0)->void { a->SetMapValid(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for void G4LogicalVolumeStore::UpdateMap() (" __HERE__ ")");
     // signature to use in the veto list: void G4LogicalVolumeStore::UpdateMap()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4LogicalVolumeStore.hh:131:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4LogicalVolumeStore.hh:132:10
     t.method("UpdateMap", [](G4LogicalVolumeStore& a)->void { a.UpdateMap(); }, jlcxx::arg("this"));
     t.method("UpdateMap", [](G4LogicalVolumeStore* a)->void { a->UpdateMap(); }, jlcxx::arg("this"));
   }

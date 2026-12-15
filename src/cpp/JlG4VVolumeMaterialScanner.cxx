@@ -17,7 +17,7 @@ struct JlG4VVolumeMaterialScanner: public Wrapper {
 
   JlG4VVolumeMaterialScanner(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VVolumeMaterialScanner (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VVolumeMaterialScanner.hh:47:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VVolumeMaterialScanner.hh:48:7
     jlcxx::TypeWrapper<G4VVolumeMaterialScanner>  t = jlModule.add_type<G4VVolumeMaterialScanner>("G4VVolumeMaterialScanner");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VVolumeMaterialScanner>>(new jlcxx::TypeWrapper<G4VVolumeMaterialScanner>(jlModule, t));
   }

@@ -17,7 +17,7 @@ struct JlG4ReplicaData: public Wrapper {
 
   JlG4ReplicaData(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ReplicaData (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVReplica.hh:44:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVReplica.hh:44:7
     jlcxx::TypeWrapper<G4ReplicaData>  t = jlModule.add_type<G4ReplicaData>("G4ReplicaData");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4ReplicaData>>(new jlcxx::TypeWrapper<G4ReplicaData>(jlModule, t));
   }
@@ -28,18 +28,18 @@ struct JlG4ReplicaData: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4ReplicaData::initialize() (" __HERE__ ")");
     // signature to use in the veto list: void G4ReplicaData::initialize()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVReplica.hh:55:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVReplica.hh:58:10
     t.method("initialize", [](G4ReplicaData& a)->void { a.initialize(); }, jlcxx::arg("this"));
     t.method("initialize", [](G4ReplicaData* a)->void { a->initialize(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding fcopyNo methods  to provide read access to the field fcopyNo (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVReplica.hh:57:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVReplica.hh:60:11
     // signature to use in the veto list: G4ReplicaData::fcopyNo
     t.method("fcopyNo", [](const G4ReplicaData& a) -> G4int { return a.fcopyNo; }, jlcxx::arg("this"));
     t.method("fcopyNo", [](G4ReplicaData& a) -> G4int { return a.fcopyNo; }, jlcxx::arg("this"));
     t.method("fcopyNo", [](const G4ReplicaData* a) -> G4int { return a->fcopyNo; }, jlcxx::arg("this"));
     t.method("fcopyNo", [](G4ReplicaData* a) -> G4int { return a->fcopyNo; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVReplica.hh:57:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVReplica.hh:60:11
     // signature to use in the veto list: G4ReplicaData::fcopyNo
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding fcopyNo! methods to provide write access to the field fcopyNo (" __HERE__ ")");

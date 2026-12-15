@@ -18,7 +18,7 @@ struct JlG4CutTubs: public Wrapper {
 
   JlG4CutTubs(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4CutTubs (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:61:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:62:7
     jlcxx::TypeWrapper<G4CutTubs>  t = jlModule.add_type<G4CutTubs>("G4CutTubs",
       jlcxx::julia_base_type<G4CSGSolid>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4CutTubs>>(new jlcxx::TypeWrapper<G4CutTubs>(jlModule, t));
@@ -29,96 +29,96 @@ struct JlG4CutTubs: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::G4CutTubs(const G4String &, G4double, G4double, G4double, G4double, G4double, G4ThreeVector, G4ThreeVector) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:76:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:77:5
     t.constructor<const G4String &, G4double, G4double, G4double, G4double, G4double, G4ThreeVector, G4ThreeVector>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("pName"), jlcxx::arg("pRMin"), jlcxx::arg("pRMax"), jlcxx::arg("pDz"), jlcxx::arg("pSPhi"), jlcxx::arg("pDPhi"), jlcxx::arg("pLowNorm"), jlcxx::arg("pHighNorm")    );
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetInnerRadius() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetInnerRadius()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:93:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:88:21
     t.method("GetInnerRadius", [](G4CutTubs const& a)->G4double { return a.GetInnerRadius(); }, jlcxx::arg("this"));
     t.method("GetInnerRadius", [](G4CutTubs const* a)->G4double { return a->GetInnerRadius(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetOuterRadius() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetOuterRadius()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:94:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:89:21
     t.method("GetOuterRadius", [](G4CutTubs const& a)->G4double { return a.GetOuterRadius(); }, jlcxx::arg("this"));
     t.method("GetOuterRadius", [](G4CutTubs const* a)->G4double { return a->GetOuterRadius(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetZHalfLength() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetZHalfLength()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:95:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:90:21
     t.method("GetZHalfLength", [](G4CutTubs const& a)->G4double { return a.GetZHalfLength(); }, jlcxx::arg("this"));
     t.method("GetZHalfLength", [](G4CutTubs const* a)->G4double { return a->GetZHalfLength(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetStartPhiAngle() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetStartPhiAngle()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:96:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:91:21
     t.method("GetStartPhiAngle", [](G4CutTubs const& a)->G4double { return a.GetStartPhiAngle(); }, jlcxx::arg("this"));
     t.method("GetStartPhiAngle", [](G4CutTubs const* a)->G4double { return a->GetStartPhiAngle(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetDeltaPhiAngle() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetDeltaPhiAngle()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:97:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:92:21
     t.method("GetDeltaPhiAngle", [](G4CutTubs const& a)->G4double { return a.GetDeltaPhiAngle(); }, jlcxx::arg("this"));
     t.method("GetDeltaPhiAngle", [](G4CutTubs const* a)->G4double { return a->GetDeltaPhiAngle(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetSinStartPhi() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetSinStartPhi()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:98:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:93:21
     t.method("GetSinStartPhi", [](G4CutTubs const& a)->G4double { return a.GetSinStartPhi(); }, jlcxx::arg("this"));
     t.method("GetSinStartPhi", [](G4CutTubs const* a)->G4double { return a->GetSinStartPhi(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetCosStartPhi() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetCosStartPhi()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:99:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:94:21
     t.method("GetCosStartPhi", [](G4CutTubs const& a)->G4double { return a.GetCosStartPhi(); }, jlcxx::arg("this"));
     t.method("GetCosStartPhi", [](G4CutTubs const* a)->G4double { return a->GetCosStartPhi(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetSinEndPhi() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetSinEndPhi()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:100:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:95:21
     t.method("GetSinEndPhi", [](G4CutTubs const& a)->G4double { return a.GetSinEndPhi(); }, jlcxx::arg("this"));
     t.method("GetSinEndPhi", [](G4CutTubs const* a)->G4double { return a->GetSinEndPhi(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetCosEndPhi() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetCosEndPhi()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:101:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:96:21
     t.method("GetCosEndPhi", [](G4CutTubs const& a)->G4double { return a.GetCosEndPhi(); }, jlcxx::arg("this"));
     t.method("GetCosEndPhi", [](G4CutTubs const* a)->G4double { return a->GetCosEndPhi(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4CutTubs::GetLowNorm() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4CutTubs::GetLowNorm()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:102:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:97:26
     t.method("GetLowNorm", [](G4CutTubs const& a)->G4ThreeVector { return a.GetLowNorm(); }, jlcxx::arg("this"));
     t.method("GetLowNorm", [](G4CutTubs const* a)->G4ThreeVector { return a->GetLowNorm(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4CutTubs::GetHighNorm() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4CutTubs::GetHighNorm()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:103:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:98:26
     t.method("GetHighNorm", [](G4CutTubs const& a)->G4ThreeVector { return a.GetHighNorm(); }, jlcxx::arg("this"));
     t.method("GetHighNorm", [](G4CutTubs const* a)->G4ThreeVector { return a->GetHighNorm(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::SetInnerRadius(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::SetInnerRadius(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:108:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:103:17
     t.method("SetInnerRadius", [](G4CutTubs& a, G4double arg0)->void { a.SetInnerRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("newRMin"));
     t.method("SetInnerRadius", [](G4CutTubs* a, G4double arg0)->void { a->SetInnerRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("newRMin"));
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::SetOuterRadius(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::SetOuterRadius(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:109:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:104:17
     t.method("SetOuterRadius", [](G4CutTubs& a, G4double arg0)->void { a.SetOuterRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("newRMax"));
     t.method("SetOuterRadius", [](G4CutTubs* a, G4double arg0)->void { a->SetOuterRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("newRMax"));
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::SetZHalfLength(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::SetZHalfLength(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:110:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:105:17
     t.method("SetZHalfLength", [](G4CutTubs& a, G4double arg0)->void { a.SetZHalfLength(arg0); }, jlcxx::arg("this"), jlcxx::arg("newDz"));
     t.method("SetZHalfLength", [](G4CutTubs* a, G4double arg0)->void { a->SetZHalfLength(arg0); }, jlcxx::arg("this"), jlcxx::arg("newDz"));
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::SetStartPhiAngle(G4double, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::SetStartPhiAngle(G4double, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:111:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:106:17
     t.method("SetStartPhiAngle", [](G4CutTubs& a, G4double arg0)->void { a.SetStartPhiAngle(arg0); }, jlcxx::arg("this"), jlcxx::arg("newSPhi"));
     t.method("SetStartPhiAngle", [](G4CutTubs& a, G4double arg0, G4bool arg1)->void { a.SetStartPhiAngle(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("newSPhi"), jlcxx::arg("trig"));
     t.method("SetStartPhiAngle", [](G4CutTubs* a, G4double arg0)->void { a->SetStartPhiAngle(arg0); }, jlcxx::arg("this"), jlcxx::arg("newSPhi"));
@@ -126,55 +126,55 @@ struct JlG4CutTubs: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::SetDeltaPhiAngle(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::SetDeltaPhiAngle(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:112:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:107:17
     t.method("SetDeltaPhiAngle", [](G4CutTubs& a, G4double arg0)->void { a.SetDeltaPhiAngle(arg0); }, jlcxx::arg("this"), jlcxx::arg("newDPhi"));
     t.method("SetDeltaPhiAngle", [](G4CutTubs* a, G4double arg0)->void { a->SetDeltaPhiAngle(arg0); }, jlcxx::arg("this"), jlcxx::arg("newDPhi"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetCubicVolume() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetCubicVolume()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:118:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:113:14
     t.method("GetCubicVolume", [](G4CutTubs& a)->G4double { return a.GetCubicVolume(); }, jlcxx::arg("this"));
     t.method("GetCubicVolume", [](G4CutTubs* a)->G4double { return a->GetCubicVolume(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::GetSurfaceArea() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::GetSurfaceArea()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:119:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:114:14
     t.method("GetSurfaceArea", [](G4CutTubs& a)->G4double { return a.GetSurfaceArea(); }, jlcxx::arg("this"));
     t.method("GetSurfaceArea", [](G4CutTubs* a)->G4double { return a->GetSurfaceArea(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::BoundingLimits(G4ThreeVector &, G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4CutTubs::BoundingLimits(G4ThreeVector &, G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:126:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:121:10
     t.method("BoundingLimits", [](G4CutTubs const& a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a.BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
     t.method("BoundingLimits", [](G4CutTubs const* a, G4ThreeVector & arg0, G4ThreeVector & arg1)->void { a->BoundingLimits(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pMin"), jlcxx::arg("pMax"));
 
     DEBUG_MSG("Adding wrapper for EInside G4CutTubs::Inside(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: EInside G4CutTubs::Inside(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:147:13
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:141:13
     t.method("Inside", [](G4CutTubs const& a, const G4ThreeVector & arg0)->EInside { return a.Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("Inside", [](G4CutTubs const* a, const G4ThreeVector & arg0)->EInside { return a->Inside(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4CutTubs::SurfaceNormal(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4CutTubs::SurfaceNormal(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:148:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:142:19
     t.method("SurfaceNormal", [](G4CutTubs const& a, const G4ThreeVector & arg0)->G4ThreeVector { return a.SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("SurfaceNormal", [](G4CutTubs const* a, const G4ThreeVector & arg0)->G4ThreeVector { return a->SurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::DistanceToIn(const G4ThreeVector &, const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:149:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:143:14
     t.method("DistanceToIn", [](G4CutTubs const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a.DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
     t.method("DistanceToIn", [](G4CutTubs const* a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a->DistanceToIn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::DistanceToIn(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::DistanceToIn(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:151:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:144:14
     t.method("DistanceToIn", [](G4CutTubs const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToIn", [](G4CutTubs const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToIn(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::DistanceToOut(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4bool *, G4ThreeVector *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:152:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:145:14
     t.method("DistanceToOut", [](G4CutTubs const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1)->G4double { return a.DistanceToOut(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"));
     t.method("DistanceToOut", [](G4CutTubs const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2)->G4double { return a.DistanceToOut(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcNorm"));
     t.method("DistanceToOut", [](G4CutTubs const& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4bool * arg3)->G4double { return a.DistanceToOut(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("calcNorm"), jlcxx::arg("validNorm"));
@@ -186,42 +186,42 @@ struct JlG4CutTubs: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4double G4CutTubs::DistanceToOut(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4CutTubs::DistanceToOut(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:156:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:148:14
     t.method("DistanceToOut", [](G4CutTubs const& a, const G4ThreeVector & arg0)->G4double { return a.DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("DistanceToOut", [](G4CutTubs const* a, const G4ThreeVector & arg0)->G4double { return a->DistanceToOut(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4GeometryType G4CutTubs::GetEntityType() (" __HERE__ ")");
     // signature to use in the veto list: G4GeometryType G4CutTubs::GetEntityType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:161:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:153:20
     t.method("GetEntityType", [](G4CutTubs const& a)->G4GeometryType { return a.GetEntityType(); }, jlcxx::arg("this"));
     t.method("GetEntityType", [](G4CutTubs const* a)->G4GeometryType { return a->GetEntityType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4CutTubs::GetPointOnSurface() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4CutTubs::GetPointOnSurface()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:167:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:159:19
     t.method("GetPointOnSurface", [](G4CutTubs const& a)->G4ThreeVector { return a.GetPointOnSurface(); }, jlcxx::arg("this"));
     t.method("GetPointOnSurface", [](G4CutTubs const* a)->G4ThreeVector { return a->GetPointOnSurface(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VSolid * G4CutTubs::Clone() (" __HERE__ ")");
     // signature to use in the veto list: G4VSolid * G4CutTubs::Clone()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:173:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:165:15
     t.method("Clone", [](G4CutTubs const& a)->G4VSolid * { return a.Clone(); }, jlcxx::arg("this"));
     t.method("Clone", [](G4CutTubs const* a)->G4VSolid * { return a->Clone(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Polyhedron * G4CutTubs::CreatePolyhedron() (" __HERE__ ")");
     // signature to use in the veto list: G4Polyhedron * G4CutTubs::CreatePolyhedron()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:184:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:176:19
     t.method("CreatePolyhedron", [](G4CutTubs const& a)->G4Polyhedron * { return a.CreatePolyhedron(); }, jlcxx::arg("this"));
     t.method("CreatePolyhedron", [](G4CutTubs const* a)->G4Polyhedron * { return a->CreatePolyhedron(); }, jlcxx::arg("this"));
 
 
     DEBUG_MSG("Adding wrapper for void G4CutTubs::G4CutTubs(const G4CutTubs &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:196:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:188:5
     t.constructor<const G4CutTubs &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("rhs")    );
 
     DEBUG_MSG("Adding wrapper for G4CutTubs & G4CutTubs::operator=(const G4CutTubs &) (" __HERE__ ")");
     // signature to use in the veto list: G4CutTubs & G4CutTubs::operator=(const G4CutTubs &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4CutTubs.hh:197:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4CutTubs.hh:189:16
     t.method("assign", [](G4CutTubs& a, const G4CutTubs & arg0)->G4CutTubs & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("rhs"));
     t.method("assign", [](G4CutTubs* a, const G4CutTubs & arg0)->G4CutTubs & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("rhs"));
   }

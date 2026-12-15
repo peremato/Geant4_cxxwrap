@@ -18,7 +18,7 @@ struct JlG4TriangularFacet: public Wrapper {
 
   JlG4TriangularFacet(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4TriangularFacet (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:65:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:68:7
     jlcxx::TypeWrapper<G4TriangularFacet>  t = jlModule.add_type<G4TriangularFacet>("G4TriangularFacet",
       jlcxx::julia_base_type<G4VFacet>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4TriangularFacet>>(new jlcxx::TypeWrapper<G4TriangularFacet>(jlModule, t));
@@ -30,151 +30,151 @@ struct JlG4TriangularFacet: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::G4TriangularFacet(const G4ThreeVector &, const G4ThreeVector &, const G4ThreeVector &, G4FacetVertexType) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:86:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:89:5
     t.constructor<const G4ThreeVector &, const G4ThreeVector &, const G4ThreeVector &, G4FacetVertexType>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("Pt0"), jlcxx::arg("vt1"), jlcxx::arg("vt2"), jlcxx::arg("vType")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::G4TriangularFacet(const G4TriangularFacet &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:97:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:100:5
     t.constructor<const G4TriangularFacet &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("right")    );
 
 
     DEBUG_MSG("Adding wrapper for G4TriangularFacet & G4TriangularFacet::operator=(const G4TriangularFacet &) (" __HERE__ ")");
     // signature to use in the veto list: G4TriangularFacet & G4TriangularFacet::operator=(const G4TriangularFacet &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:103:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:106:24
     t.method("assign", [](G4TriangularFacet& a, const G4TriangularFacet & arg0)->G4TriangularFacet & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
     t.method("assign", [](G4TriangularFacet* a, const G4TriangularFacet & arg0)->G4TriangularFacet & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("right"));
 
 
     DEBUG_MSG("Adding wrapper for G4VFacet * G4TriangularFacet::GetClone() (" __HERE__ ")");
     // signature to use in the veto list: G4VFacet * G4TriangularFacet::GetClone()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:109:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:112:15
     t.method("GetClone", [](G4TriangularFacet& a)->G4VFacet * { return a.GetClone(); }, jlcxx::arg("this"));
     t.method("GetClone", [](G4TriangularFacet* a)->G4VFacet * { return a->GetClone(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4TriangularFacet * G4TriangularFacet::GetFlippedFacet() (" __HERE__ ")");
     // signature to use in the veto list: G4TriangularFacet * G4TriangularFacet::GetFlippedFacet()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:115:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:118:24
     t.method("GetFlippedFacet", [](G4TriangularFacet& a)->G4TriangularFacet * { return a.GetFlippedFacet(); }, jlcxx::arg("this"));
     t.method("GetFlippedFacet", [](G4TriangularFacet* a)->G4TriangularFacet * { return a->GetFlippedFacet(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TriangularFacet::Distance(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TriangularFacet::Distance(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:120:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:123:19
     t.method("Distance", [](G4TriangularFacet& a, const G4ThreeVector & arg0)->G4ThreeVector { return a.Distance(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("Distance", [](G4TriangularFacet* a, const G4ThreeVector & arg0)->G4ThreeVector { return a->Distance(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TriangularFacet::Distance(const G4ThreeVector &, G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TriangularFacet::Distance(const G4ThreeVector &, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:125:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:128:14
     t.method("Distance", [](G4TriangularFacet& a, const G4ThreeVector & arg0, G4double arg1)->G4double { return a.Distance(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("minDist"));
     t.method("Distance", [](G4TriangularFacet* a, const G4ThreeVector & arg0, G4double arg1)->G4double { return a->Distance(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("minDist"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TriangularFacet::Distance(const G4ThreeVector &, G4double, const G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TriangularFacet::Distance(const G4ThreeVector &, G4double, const G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:134:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:137:14
     t.method("Distance", [](G4TriangularFacet& a, const G4ThreeVector & arg0, G4double arg1, const G4bool arg2)->G4double { return a.Distance(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("minDist"), jlcxx::arg("outgoing"));
     t.method("Distance", [](G4TriangularFacet* a, const G4ThreeVector & arg0, G4double arg1, const G4bool arg2)->G4double { return a->Distance(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("minDist"), jlcxx::arg("outgoing"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TriangularFacet::Extent(const G4ThreeVector) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TriangularFacet::Extent(const G4ThreeVector)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:141:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:143:14
     t.method("Extent", [](G4TriangularFacet& a, const G4ThreeVector arg0)->G4double { return a.Extent(arg0); }, jlcxx::arg("this"), jlcxx::arg("axis"));
     t.method("Extent", [](G4TriangularFacet* a, const G4ThreeVector arg0)->G4double { return a->Extent(arg0); }, jlcxx::arg("this"), jlcxx::arg("axis"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TriangularFacet::Intersect(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4double &, G4double &, G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TriangularFacet::Intersect(const G4ThreeVector &, const G4ThreeVector &, const G4bool, G4double &, G4double &, G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:150:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:152:12
     t.method("Intersect", [](G4TriangularFacet& a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4double & arg3, G4double & arg4, G4ThreeVector & arg5)->G4bool { return a.Intersect(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("outgoing"), jlcxx::arg("distance"), jlcxx::arg("distFromSurface"), jlcxx::arg("normal"));
     t.method("Intersect", [](G4TriangularFacet* a, const G4ThreeVector & arg0, const G4ThreeVector & arg1, const G4bool arg2, G4double & arg3, G4double & arg4, G4ThreeVector & arg5)->G4bool { return a->Intersect(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("p"), jlcxx::arg("v"), jlcxx::arg("outgoing"), jlcxx::arg("distance"), jlcxx::arg("distFromSurface"), jlcxx::arg("normal"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TriangularFacet::GetArea() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TriangularFacet::GetArea()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:158:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:158:14
     t.method("GetArea", [](G4TriangularFacet const& a)->G4double { return a.GetArea(); }, jlcxx::arg("this"));
     t.method("GetArea", [](G4TriangularFacet const* a)->G4double { return a->GetArea(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TriangularFacet::GetPointOnFace() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TriangularFacet::GetPointOnFace()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:163:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:163:19
     t.method("GetPointOnFace", [](G4TriangularFacet const& a)->G4ThreeVector { return a.GetPointOnFace(); }, jlcxx::arg("this"));
     t.method("GetPointOnFace", [](G4TriangularFacet const* a)->G4ThreeVector { return a->GetPointOnFace(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TriangularFacet::GetSurfaceNormal() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TriangularFacet::GetSurfaceNormal()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:168:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:168:19
     t.method("GetSurfaceNormal", [](G4TriangularFacet const& a)->G4ThreeVector { return a.GetSurfaceNormal(); }, jlcxx::arg("this"));
     t.method("GetSurfaceNormal", [](G4TriangularFacet const* a)->G4ThreeVector { return a->GetSurfaceNormal(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::SetSurfaceNormal(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4TriangularFacet::SetSurfaceNormal(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:169:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:169:10
     t.method("SetSurfaceNormal", [](G4TriangularFacet& a, const G4ThreeVector & arg0)->void { a.SetSurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("normal"));
     t.method("SetSurfaceNormal", [](G4TriangularFacet* a, const G4ThreeVector & arg0)->void { a->SetSurfaceNormal(arg0); }, jlcxx::arg("this"), jlcxx::arg("normal"));
 
     DEBUG_MSG("Adding wrapper for G4GeometryType G4TriangularFacet::GetEntityType() (" __HERE__ ")");
     // signature to use in the veto list: G4GeometryType G4TriangularFacet::GetEntityType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:174:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:174:20
     t.method("GetEntityType", [](G4TriangularFacet const& a)->G4GeometryType { return a.GetEntityType(); }, jlcxx::arg("this"));
     t.method("GetEntityType", [](G4TriangularFacet const* a)->G4GeometryType { return a->GetEntityType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4TriangularFacet::IsDefined() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4TriangularFacet::IsDefined()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:179:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:179:19
     t.method("IsDefined", [](G4TriangularFacet const& a)->G4bool { return a.IsDefined(); }, jlcxx::arg("this"));
     t.method("IsDefined", [](G4TriangularFacet const* a)->G4bool { return a->IsDefined(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TriangularFacet::GetNumberOfVertices() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TriangularFacet::GetNumberOfVertices()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:184:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:184:18
     t.method("GetNumberOfVertices", [](G4TriangularFacet const& a)->G4int { return a.GetNumberOfVertices(); }, jlcxx::arg("this"));
     t.method("GetNumberOfVertices", [](G4TriangularFacet const* a)->G4int { return a->GetNumberOfVertices(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TriangularFacet::GetVertex(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TriangularFacet::GetVertex(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:189:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:189:26
     t.method("GetVertex", [](G4TriangularFacet const& a, G4int arg0)->G4ThreeVector { return a.GetVertex(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetVertex", [](G4TriangularFacet const* a, G4int arg0)->G4ThreeVector { return a->GetVertex(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::SetVertex(G4int, const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4TriangularFacet::SetVertex(G4int, const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:194:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:194:17
     t.method("SetVertex", [](G4TriangularFacet& a, G4int arg0, const G4ThreeVector & arg1)->void { a.SetVertex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("i"), jlcxx::arg("val"));
     t.method("SetVertex", [](G4TriangularFacet* a, G4int arg0, const G4ThreeVector & arg1)->void { a->SetVertex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("i"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::SetVertices(std::vector<G4ThreeVector> *) (" __HERE__ ")");
     // signature to use in the veto list: void G4TriangularFacet::SetVertices(std::vector<G4ThreeVector> *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:195:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:195:17
     t.method("SetVertices", [](G4TriangularFacet& a, std::vector<G4ThreeVector> * arg0)->void { a.SetVertices(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetVertices", [](G4TriangularFacet* a, std::vector<G4ThreeVector> * arg0)->void { a->SetVertices(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4double G4TriangularFacet::GetRadius() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4TriangularFacet::GetRadius()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:200:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:200:21
     t.method("GetRadius", [](G4TriangularFacet const& a)->G4double { return a.GetRadius(); }, jlcxx::arg("this"));
     t.method("GetRadius", [](G4TriangularFacet const* a)->G4double { return a->GetRadius(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4TriangularFacet::GetCircumcentre() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4TriangularFacet::GetCircumcentre()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:205:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:205:26
     t.method("GetCircumcentre", [](G4TriangularFacet const& a)->G4ThreeVector { return a.GetCircumcentre(); }, jlcxx::arg("this"));
     t.method("GetCircumcentre", [](G4TriangularFacet const* a)->G4ThreeVector { return a->GetCircumcentre(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TriangularFacet::AllocatedMemory() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TriangularFacet::AllocatedMemory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:210:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:210:18
     t.method("AllocatedMemory", [](G4TriangularFacet& a)->G4int { return a.AllocatedMemory(); }, jlcxx::arg("this"));
     t.method("AllocatedMemory", [](G4TriangularFacet* a)->G4int { return a->AllocatedMemory(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4TriangularFacet::GetVertexIndex(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4TriangularFacet::GetVertexIndex(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:215:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:215:18
     t.method("GetVertexIndex", [](G4TriangularFacet const& a, G4int arg0)->G4int { return a.GetVertexIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetVertexIndex", [](G4TriangularFacet const* a, G4int arg0)->G4int { return a->GetVertexIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for void G4TriangularFacet::SetVertexIndex(G4int, G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4TriangularFacet::SetVertexIndex(G4int, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TriangularFacet.hh:216:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TriangularFacet.hh:216:17
     t.method("SetVertexIndex", [](G4TriangularFacet& a, G4int arg0, G4int arg1)->void { a.SetVertexIndex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("i"), jlcxx::arg("j"));
     t.method("SetVertexIndex", [](G4TriangularFacet* a, G4int arg0, G4int arg1)->void { a->SetVertexIndex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("i"), jlcxx::arg("j"));
   }

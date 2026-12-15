@@ -18,7 +18,7 @@ struct JlHepPolyhedronHyperbolicMirror: public Wrapper {
 
   JlHepPolyhedronHyperbolicMirror(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronHyperbolicMirror (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:610:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:610:7
     jlcxx::TypeWrapper<HepPolyhedronHyperbolicMirror>  t = jlModule.add_type<HepPolyhedronHyperbolicMirror>("HepPolyhedronHyperbolicMirror",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronHyperbolicMirror>>(new jlcxx::TypeWrapper<HepPolyhedronHyperbolicMirror>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlHepPolyhedronHyperbolicMirror: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronHyperbolicMirror::HepPolyhedronHyperbolicMirror(G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:613:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:613:3
     t.constructor<G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("a"), jlcxx::arg("h"), jlcxx::arg("r")    );
   }
 

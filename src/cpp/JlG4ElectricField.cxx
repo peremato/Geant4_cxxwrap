@@ -18,7 +18,7 @@ struct JlG4ElectricField: public Wrapper {
 
   JlG4ElectricField(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ElectricField (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectricField.hh:45:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectricField.hh:47:7
     jlcxx::TypeWrapper<G4ElectricField>  t = jlModule.add_type<G4ElectricField>("G4ElectricField",
       jlcxx::julia_base_type<G4ElectroMagneticField>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4ElectricField>>(new jlcxx::TypeWrapper<G4ElectricField>(jlModule, t));
@@ -30,19 +30,19 @@ struct JlG4ElectricField: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4ElectricField & G4ElectricField::operator=(const G4ElectricField &) (" __HERE__ ")");
     // signature to use in the veto list: G4ElectricField & G4ElectricField::operator=(const G4ElectricField &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectricField.hh:59:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectricField.hh:61:22
     t.method("assign", [](G4ElectricField& a, const G4ElectricField & arg0)->G4ElectricField & { return a.operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
     t.method("assign", [](G4ElectricField* a, const G4ElectricField & arg0)->G4ElectricField & { return a->operator=(arg0); }, jlcxx::arg("this"), jlcxx::arg("p"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4ElectricField::DoesFieldChangeEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ElectricField::DoesFieldChangeEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectricField.hh:64:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectricField.hh:66:19
     t.method("DoesFieldChangeEnergy", [](G4ElectricField const& a)->G4bool { return a.DoesFieldChangeEnergy(); }, jlcxx::arg("this"));
     t.method("DoesFieldChangeEnergy", [](G4ElectricField const* a)->G4bool { return a->DoesFieldChangeEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4ElectricField::GetFieldValue(const G4double[4], G4double *) (" __HERE__ ")");
     // signature to use in the veto list: void G4ElectricField::GetFieldValue(const G4double[4], G4double *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ElectricField.hh:69:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ElectricField.hh:71:10
     t.method("GetFieldValue", [](G4ElectricField const& a, const G4double arg0[4], G4double * arg1)->void { a.GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("Point"), jlcxx::arg("Bfield"));
     t.method("GetFieldValue", [](G4ElectricField const* a, const G4double arg0[4], G4double * arg1)->void { a->GetFieldValue(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("Point"), jlcxx::arg("Bfield"));
   }

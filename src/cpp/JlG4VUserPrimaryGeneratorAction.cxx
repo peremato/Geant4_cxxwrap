@@ -17,7 +17,7 @@ struct JlG4VUserPrimaryGeneratorAction: public Wrapper {
 
   JlG4VUserPrimaryGeneratorAction(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VUserPrimaryGeneratorAction (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserPrimaryGeneratorAction.hh:47:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserPrimaryGeneratorAction.hh:47:7
     jlcxx::TypeWrapper<G4VUserPrimaryGeneratorAction>  t = jlModule.add_type<G4VUserPrimaryGeneratorAction>("G4VUserPrimaryGeneratorAction");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VUserPrimaryGeneratorAction>>(new jlcxx::TypeWrapper<G4VUserPrimaryGeneratorAction>(jlModule, t));
   }
@@ -27,7 +27,7 @@ struct JlG4VUserPrimaryGeneratorAction: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4VUserPrimaryGeneratorAction::GeneratePrimaries(G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4VUserPrimaryGeneratorAction::GeneratePrimaries(G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserPrimaryGeneratorAction.hh:53:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserPrimaryGeneratorAction.hh:54:18
     t.method("GeneratePrimaries", [](G4VUserPrimaryGeneratorAction& a, G4Event * arg0)->void { a.GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("anEvent"));
     t.method("GeneratePrimaries", [](G4VUserPrimaryGeneratorAction* a, G4Event * arg0)->void { a->GeneratePrimaries(arg0); }, jlcxx::arg("this"), jlcxx::arg("anEvent"));
   }

@@ -17,7 +17,7 @@ struct JlG4ProductionCutsTable: public Wrapper {
 
   JlG4ProductionCutsTable(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4ProductionCutsTable (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:56:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:57:7
     jlcxx::TypeWrapper<G4ProductionCutsTable>  t = jlModule.add_type<G4ProductionCutsTable>("G4ProductionCutsTable");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4ProductionCutsTable>>(new jlcxx::TypeWrapper<G4ProductionCutsTable>(jlModule, t));
   }
@@ -27,138 +27,138 @@ struct JlG4ProductionCutsTable: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4ProductionCutsTable * G4ProductionCutsTable::GetProductionCutsTable() (" __HERE__ ")");
     // signature to use in the veto list: G4ProductionCutsTable * G4ProductionCutsTable::GetProductionCutsTable()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:60:35
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:61:35
     module_.method("G4ProductionCutsTable!GetProductionCutsTable", []()->G4ProductionCutsTable * { return G4ProductionCutsTable::GetProductionCutsTable(); });
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::CreateCoupleTables() (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::CreateCoupleTables()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:69:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:70:10
     t.method("CreateCoupleTables", [](G4ProductionCutsTable& a)->void { a.CreateCoupleTables(); }, jlcxx::arg("this"));
     t.method("CreateCoupleTables", [](G4ProductionCutsTable* a)->void { a->CreateCoupleTables(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::UpdateCoupleTable(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::UpdateCoupleTable(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:72:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:73:10
     t.method("UpdateCoupleTable", [](G4ProductionCutsTable& a, G4VPhysicalVolume * arg0)->void { a.UpdateCoupleTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("currentWorld"));
     t.method("UpdateCoupleTable", [](G4ProductionCutsTable* a, G4VPhysicalVolume * arg0)->void { a->UpdateCoupleTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("currentWorld"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::SetEnergyRange(G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::SetEnergyRange(G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:75:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:76:10
     t.method("SetEnergyRange", [](G4ProductionCutsTable& a, G4double arg0, G4double arg1)->void { a.SetEnergyRange(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lowedge"), jlcxx::arg("highedge"));
     t.method("SetEnergyRange", [](G4ProductionCutsTable* a, G4double arg0, G4double arg1)->void { a->SetEnergyRange(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lowedge"), jlcxx::arg("highedge"));
 
     DEBUG_MSG("Adding wrapper for G4double G4ProductionCutsTable::GetLowEdgeEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4ProductionCutsTable::GetLowEdgeEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:78:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:79:14
     t.method("GetLowEdgeEnergy", [](G4ProductionCutsTable const& a)->G4double { return a.GetLowEdgeEnergy(); }, jlcxx::arg("this"));
     t.method("GetLowEdgeEnergy", [](G4ProductionCutsTable const* a)->G4double { return a->GetLowEdgeEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4ProductionCutsTable::GetHighEdgeEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4ProductionCutsTable::GetHighEdgeEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:79:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:80:14
     t.method("GetHighEdgeEnergy", [](G4ProductionCutsTable const& a)->G4double { return a.GetHighEdgeEnergy(); }, jlcxx::arg("this"));
     t.method("GetHighEdgeEnergy", [](G4ProductionCutsTable const* a)->G4double { return a->GetHighEdgeEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4ProductionCutsTable::GetMaxEnergyCut() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4ProductionCutsTable::GetMaxEnergyCut()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:82:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:83:14
     t.method("GetMaxEnergyCut", [](G4ProductionCutsTable& a)->G4double { return a.GetMaxEnergyCut(); }, jlcxx::arg("this"));
     t.method("GetMaxEnergyCut", [](G4ProductionCutsTable* a)->G4double { return a->GetMaxEnergyCut(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::SetMaxEnergyCut(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::SetMaxEnergyCut(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:83:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:84:10
     t.method("SetMaxEnergyCut", [](G4ProductionCutsTable& a, G4double arg0)->void { a.SetMaxEnergyCut(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
     t.method("SetMaxEnergyCut", [](G4ProductionCutsTable* a, G4double arg0)->void { a->SetMaxEnergyCut(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::DumpCouples() (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::DumpCouples()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:87:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:88:10
     t.method("DumpCouples", [](G4ProductionCutsTable const& a)->void { a.DumpCouples(); }, jlcxx::arg("this"));
     t.method("DumpCouples", [](G4ProductionCutsTable const* a)->void { a->DumpCouples(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4MCCIndexConversionTable * G4ProductionCutsTable::GetMCCIndexConversionTable() (" __HERE__ ")");
     // signature to use in the veto list: const G4MCCIndexConversionTable * G4ProductionCutsTable::GetMCCIndexConversionTable()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:90:38
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:91:38
     t.method("GetMCCIndexConversionTable", [](G4ProductionCutsTable const& a)->const G4MCCIndexConversionTable * { return a.GetMCCIndexConversionTable(); }, jlcxx::arg("this"));
     t.method("GetMCCIndexConversionTable", [](G4ProductionCutsTable const* a)->const G4MCCIndexConversionTable * { return a->GetMCCIndexConversionTable(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4double> * G4ProductionCutsTable::GetRangeCutsVector(std::size_t) (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4double> * G4ProductionCutsTable::GetRangeCutsVector(std::size_t)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:93:34
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:94:34
     t.method("GetRangeCutsVector", [](G4ProductionCutsTable const& a, std::size_t arg0)->const std::vector<G4double> * { return a.GetRangeCutsVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
     t.method("GetRangeCutsVector", [](G4ProductionCutsTable const* a, std::size_t arg0)->const std::vector<G4double> * { return a->GetRangeCutsVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4double> * G4ProductionCutsTable::GetEnergyCutsVector(std::size_t) (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4double> * G4ProductionCutsTable::GetEnergyCutsVector(std::size_t)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:94:34
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:95:34
     t.method("GetEnergyCutsVector", [](G4ProductionCutsTable const& a, std::size_t arg0)->const std::vector<G4double> * { return a.GetEnergyCutsVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
     t.method("GetEnergyCutsVector", [](G4ProductionCutsTable const* a, std::size_t arg0)->const std::vector<G4double> * { return a->GetEnergyCutsVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4ProductionCutsTable::GetTableSize() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4ProductionCutsTable::GetTableSize()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:96:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:97:17
     t.method("GetTableSize", [](G4ProductionCutsTable const& a)->std::size_t { return a.GetTableSize(); }, jlcxx::arg("this"));
     t.method("GetTableSize", [](G4ProductionCutsTable const* a)->std::size_t { return a->GetTableSize(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4MaterialCutsCouple * G4ProductionCutsTable::GetMaterialCutsCouple(G4int) (" __HERE__ ")");
     // signature to use in the veto list: const G4MaterialCutsCouple * G4ProductionCutsTable::GetMaterialCutsCouple(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:99:33
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:100:33
     t.method("GetMaterialCutsCouple", [](G4ProductionCutsTable const& a, G4int arg0)->const G4MaterialCutsCouple * { return a.GetMaterialCutsCouple(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetMaterialCutsCouple", [](G4ProductionCutsTable const* a, G4int arg0)->const G4MaterialCutsCouple * { return a->GetMaterialCutsCouple(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for const G4MaterialCutsCouple * G4ProductionCutsTable::GetMaterialCutsCouple(const G4Material *, const G4ProductionCuts *) (" __HERE__ ")");
     // signature to use in the veto list: const G4MaterialCutsCouple * G4ProductionCutsTable::GetMaterialCutsCouple(const G4Material *, const G4ProductionCuts *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:102:33
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:103:33
     t.method("GetMaterialCutsCouple", [](G4ProductionCutsTable const& a, const G4Material * arg0, const G4ProductionCuts * arg1)->const G4MaterialCutsCouple * { return a.GetMaterialCutsCouple(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("aMat"), jlcxx::arg("aCut"));
     t.method("GetMaterialCutsCouple", [](G4ProductionCutsTable const* a, const G4Material * arg0, const G4ProductionCuts * arg1)->const G4MaterialCutsCouple * { return a->GetMaterialCutsCouple(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("aMat"), jlcxx::arg("aCut"));
 
     DEBUG_MSG("Adding wrapper for G4int G4ProductionCutsTable::GetCoupleIndex(const G4MaterialCutsCouple *) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4ProductionCutsTable::GetCoupleIndex(const G4MaterialCutsCouple *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:106:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:107:11
     t.method("GetCoupleIndex", [](G4ProductionCutsTable const& a, const G4MaterialCutsCouple * arg0)->G4int { return a.GetCoupleIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("aCouple"));
     t.method("GetCoupleIndex", [](G4ProductionCutsTable const* a, const G4MaterialCutsCouple * arg0)->G4int { return a->GetCoupleIndex(arg0); }, jlcxx::arg("this"), jlcxx::arg("aCouple"));
 
     DEBUG_MSG("Adding wrapper for G4int G4ProductionCutsTable::GetCoupleIndex(const G4Material *, const G4ProductionCuts *) (" __HERE__ ")");
     // signature to use in the veto list: G4int G4ProductionCutsTable::GetCoupleIndex(const G4Material *, const G4ProductionCuts *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:107:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:108:11
     t.method("GetCoupleIndex", [](G4ProductionCutsTable const& a, const G4Material * arg0, const G4ProductionCuts * arg1)->G4int { return a.GetCoupleIndex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("aMat"), jlcxx::arg("aCut"));
     t.method("GetCoupleIndex", [](G4ProductionCutsTable const* a, const G4Material * arg0, const G4ProductionCuts * arg1)->G4int { return a->GetCoupleIndex(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("aMat"), jlcxx::arg("aCut"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4ProductionCutsTable::IsModified() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ProductionCutsTable::IsModified()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:112:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:112:12
     t.method("IsModified", [](G4ProductionCutsTable const& a)->G4bool { return a.IsModified(); }, jlcxx::arg("this"));
     t.method("IsModified", [](G4ProductionCutsTable const* a)->G4bool { return a->IsModified(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::PhysicsTableUpdated() (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::PhysicsTableUpdated()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:115:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:115:10
     t.method("PhysicsTableUpdated", [](G4ProductionCutsTable& a)->void { a.PhysicsTableUpdated(); }, jlcxx::arg("this"));
     t.method("PhysicsTableUpdated", [](G4ProductionCutsTable* a)->void { a->PhysicsTableUpdated(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4ProductionCuts * G4ProductionCutsTable::GetDefaultProductionCuts() (" __HERE__ ")");
     // signature to use in the veto list: G4ProductionCuts * G4ProductionCutsTable::GetDefaultProductionCuts()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:119:23
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:119:23
     t.method("GetDefaultProductionCuts", [](G4ProductionCutsTable const& a)->G4ProductionCuts * { return a.GetDefaultProductionCuts(); }, jlcxx::arg("this"));
     t.method("GetDefaultProductionCuts", [](G4ProductionCutsTable const* a)->G4ProductionCuts * { return a->GetDefaultProductionCuts(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4double G4ProductionCutsTable::ConvertRangeToEnergy(const G4ParticleDefinition *, const G4Material *, G4double) (" __HERE__ ")");
     // signature to use in the veto list: G4double G4ProductionCutsTable::ConvertRangeToEnergy(const G4ParticleDefinition *, const G4Material *, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:122:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:122:14
     t.method("ConvertRangeToEnergy", [](G4ProductionCutsTable& a, const G4ParticleDefinition * arg0, const G4Material * arg1, G4double arg2)->G4double { return a.ConvertRangeToEnergy(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("particle"), jlcxx::arg("material"), jlcxx::arg("range"));
     t.method("ConvertRangeToEnergy", [](G4ProductionCutsTable* a, const G4ParticleDefinition * arg0, const G4Material * arg1, G4double arg2)->G4double { return a->ConvertRangeToEnergy(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("particle"), jlcxx::arg("material"), jlcxx::arg("range"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::ResetConverters() (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::ResetConverters()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:128:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:127:10
     t.method("ResetConverters", [](G4ProductionCutsTable& a)->void { a.ResetConverters(); }, jlcxx::arg("this"));
     t.method("ResetConverters", [](G4ProductionCutsTable* a)->void { a->ResetConverters(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4ProductionCutsTable::StoreCutsTable(const G4String &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ProductionCutsTable::StoreCutsTable(const G4String &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:131:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:130:12
     t.method("StoreCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0)->G4bool { return a.StoreCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
     t.method("StoreCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0, G4bool arg1)->G4bool { return a.StoreCutsTable(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("directory"), jlcxx::arg("ascii"));
     t.method("StoreCutsTable", [](G4ProductionCutsTable* a, const G4String & arg0)->G4bool { return a->StoreCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
@@ -166,7 +166,7 @@ struct JlG4ProductionCutsTable: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4ProductionCutsTable::RetrieveCutsTable(const G4String &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ProductionCutsTable::RetrieveCutsTable(const G4String &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:136:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:134:12
     t.method("RetrieveCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0)->G4bool { return a.RetrieveCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
     t.method("RetrieveCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0, G4bool arg1)->G4bool { return a.RetrieveCutsTable(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("directory"), jlcxx::arg("ascii"));
     t.method("RetrieveCutsTable", [](G4ProductionCutsTable* a, const G4String & arg0)->G4bool { return a->RetrieveCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
@@ -174,7 +174,7 @@ struct JlG4ProductionCutsTable: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4ProductionCutsTable::CheckForRetrieveCutsTable(const G4String &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4ProductionCutsTable::CheckForRetrieveCutsTable(const G4String &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:141:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:138:12
     t.method("CheckForRetrieveCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0)->G4bool { return a.CheckForRetrieveCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
     t.method("CheckForRetrieveCutsTable", [](G4ProductionCutsTable& a, const G4String & arg0, G4bool arg1)->G4bool { return a.CheckForRetrieveCutsTable(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("directory"), jlcxx::arg("ascii"));
     t.method("CheckForRetrieveCutsTable", [](G4ProductionCutsTable* a, const G4String & arg0)->G4bool { return a->CheckForRetrieveCutsTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("directory"));
@@ -182,31 +182,31 @@ struct JlG4ProductionCutsTable: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4double * G4ProductionCutsTable::GetRangeCutsDoubleVector(std::size_t) (" __HERE__ ")");
     // signature to use in the veto list: G4double * G4ProductionCutsTable::GetRangeCutsDoubleVector(std::size_t)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:146:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:142:15
     t.method("GetRangeCutsDoubleVector", [](G4ProductionCutsTable const& a, std::size_t arg0)->G4double * { return a.GetRangeCutsDoubleVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
     t.method("GetRangeCutsDoubleVector", [](G4ProductionCutsTable const* a, std::size_t arg0)->G4double * { return a->GetRangeCutsDoubleVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
 
     DEBUG_MSG("Adding wrapper for G4double * G4ProductionCutsTable::GetEnergyCutsDoubleVector(std::size_t) (" __HERE__ ")");
     // signature to use in the veto list: G4double * G4ProductionCutsTable::GetEnergyCutsDoubleVector(std::size_t)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:147:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:143:15
     t.method("GetEnergyCutsDoubleVector", [](G4ProductionCutsTable const& a, std::size_t arg0)->G4double * { return a.GetEnergyCutsDoubleVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
     t.method("GetEnergyCutsDoubleVector", [](G4ProductionCutsTable const* a, std::size_t arg0)->G4double * { return a->GetEnergyCutsDoubleVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("pcIdx"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::SetEnergyCutVector(const std::vector<G4double> &, std::size_t) (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::SetEnergyCutVector(const std::vector<G4double> &, std::size_t)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:150:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:146:10
     t.method("SetEnergyCutVector", [](G4ProductionCutsTable& a, const std::vector<G4double> & arg0, std::size_t arg1)->void { a.SetEnergyCutVector(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("cutE"), jlcxx::arg("idx"));
     t.method("SetEnergyCutVector", [](G4ProductionCutsTable* a, const std::vector<G4double> & arg0, std::size_t arg1)->void { a->SetEnergyCutVector(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("cutE"), jlcxx::arg("idx"));
 
     DEBUG_MSG("Adding wrapper for void G4ProductionCutsTable::SetVerboseLevel(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4ProductionCutsTable::SetVerboseLevel(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:154:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:150:10
     t.method("SetVerboseLevel", [](G4ProductionCutsTable& a, G4int arg0)->void { a.SetVerboseLevel(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
     t.method("SetVerboseLevel", [](G4ProductionCutsTable* a, G4int arg0)->void { a->SetVerboseLevel(arg0); }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding wrapper for G4int G4ProductionCutsTable::GetVerboseLevel() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4ProductionCutsTable::GetVerboseLevel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4ProductionCutsTable.hh:155:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4ProductionCutsTable.hh:151:11
     t.method("GetVerboseLevel", [](G4ProductionCutsTable const& a)->G4int { return a.GetVerboseLevel(); }, jlcxx::arg("this"));
     t.method("GetVerboseLevel", [](G4ProductionCutsTable const* a)->G4int { return a->GetVerboseLevel(); }, jlcxx::arg("this"));
   }

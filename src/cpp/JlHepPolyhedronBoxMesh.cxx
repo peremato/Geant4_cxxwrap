@@ -18,7 +18,7 @@ struct JlHepPolyhedronBoxMesh: public Wrapper {
 
   JlHepPolyhedronBoxMesh(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronBoxMesh (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:624:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:624:7
     jlcxx::TypeWrapper<HepPolyhedronBoxMesh>  t = jlModule.add_type<HepPolyhedronBoxMesh>("HepPolyhedronBoxMesh",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronBoxMesh>>(new jlcxx::TypeWrapper<HepPolyhedronBoxMesh>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlHepPolyhedronBoxMesh: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronBoxMesh::HepPolyhedronBoxMesh(G4double, G4double, G4double, const std::vector<G4ThreeVector> &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:627:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:627:3
     t.constructor<G4double, G4double, G4double, const std::vector<G4ThreeVector> &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("sizeX"), jlcxx::arg("sizeY"), jlcxx::arg("sizeZ"), jlcxx::arg("positions")    );
   }
 

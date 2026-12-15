@@ -18,7 +18,7 @@ struct JlHepPolyhedronTetMesh: public Wrapper {
 
   JlHepPolyhedronTetMesh(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronTetMesh (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:617:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:617:7
     jlcxx::TypeWrapper<HepPolyhedronTetMesh>  t = jlModule.add_type<HepPolyhedronTetMesh>("HepPolyhedronTetMesh",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronTetMesh>>(new jlcxx::TypeWrapper<HepPolyhedronTetMesh>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlHepPolyhedronTetMesh: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronTetMesh::HepPolyhedronTetMesh(const std::vector<G4ThreeVector> &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:620:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:620:3
     t.constructor<const std::vector<G4ThreeVector> &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("tetrahedra")    );
   }
 

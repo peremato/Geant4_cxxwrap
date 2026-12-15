@@ -24,15 +24,15 @@ struct JlHepGeom_Normal3D: public Wrapper {
 
   JlHepGeom_Normal3D(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepGeom::Normal3D (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Geometry/Normal3D.h:33:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Geometry/Normal3D.h:33:9
     jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>  t =  jlModule.add_type<jlcxx::Parametric<jlcxx::TypeVar<1>>>("HepGeom!Normal3D");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>>(new jlcxx::TypeWrapper<jlcxx::Parametric<jlcxx::TypeVar<1>>>(jlModule, t));
     t.constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
-    auto t51_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Normal3D<T>> wrapped){
+    auto t70_decl_methods = [this]<typename T> (jlcxx::TypeWrapper<HepGeom::Normal3D<T>> wrapped){
       auto module_ = this->module_;
       wrapped.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes      );
     };
-    t.apply<HepGeom::Normal3D<double>>(t51_decl_methods);
+    t.apply<HepGeom::Normal3D<double>>(t70_decl_methods);
   }
 
   void add_methods() const{

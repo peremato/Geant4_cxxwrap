@@ -17,7 +17,7 @@ struct JlG4Field: public Wrapper {
 
   JlG4Field(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4Field (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Field.hh:66:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Field.hh:68:7
     jlcxx::TypeWrapper<G4Field>  t = jlModule.add_type<G4Field>("G4Field");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4Field>>(new jlcxx::TypeWrapper<G4Field>(jlModule, t));
   }

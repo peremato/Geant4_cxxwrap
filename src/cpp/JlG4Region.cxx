@@ -17,7 +17,7 @@ struct JlG4Region: public Wrapper {
 
   JlG4Region(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4Region (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:89:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:92:7
     jlcxx::TypeWrapper<G4Region>  t = jlModule.add_type<G4Region>("G4Region");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4Region>>(new jlcxx::TypeWrapper<G4Region>(jlModule, t));
   }
@@ -27,13 +27,13 @@ struct JlG4Region: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4Region::G4Region(const G4String &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:97:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:100:5
     t.constructor<const G4String &>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("name")    );
     module_.set_override_module(jl_base_module);
 
     DEBUG_MSG("Adding wrapper for G4bool G4Region::operator==(const G4Region &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4Region::operator==(const G4Region &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:113:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:116:19
     t.method("==", [](G4Region const& a, const G4Region & arg0)->G4bool { return a.operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("rg"));
     t.method("==", [](G4Region const* a, const G4Region & arg0)->G4bool { return a->operator==(arg0); }, jlcxx::arg("this"), jlcxx::arg("rg"));
 
@@ -41,7 +41,7 @@ struct JlG4Region: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4Region::AddRootLogicalVolume(G4LogicalVolume *, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::AddRootLogicalVolume(G4LogicalVolume *, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:124:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:127:10
     t.method("AddRootLogicalVolume", [](G4Region& a, G4LogicalVolume * arg0)->void { a.AddRootLogicalVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("lv"));
     t.method("AddRootLogicalVolume", [](G4Region& a, G4LogicalVolume * arg0, G4bool arg1)->void { a.AddRootLogicalVolume(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("search"));
     t.method("AddRootLogicalVolume", [](G4Region* a, G4LogicalVolume * arg0)->void { a->AddRootLogicalVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("lv"));
@@ -49,7 +49,7 @@ struct JlG4Region: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4Region::RemoveRootLogicalVolume(G4LogicalVolume *, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::RemoveRootLogicalVolume(G4LogicalVolume *, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:133:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:136:10
     t.method("RemoveRootLogicalVolume", [](G4Region& a, G4LogicalVolume * arg0)->void { a.RemoveRootLogicalVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("lv"));
     t.method("RemoveRootLogicalVolume", [](G4Region& a, G4LogicalVolume * arg0, G4bool arg1)->void { a.RemoveRootLogicalVolume(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("scan"));
     t.method("RemoveRootLogicalVolume", [](G4Region* a, G4LogicalVolume * arg0)->void { a->RemoveRootLogicalVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("lv"));
@@ -57,180 +57,192 @@ struct JlG4Region: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetName(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetName(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:138:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:141:10
     t.method("SetName", [](G4Region& a, const G4String & arg0)->void { a.SetName(arg0); }, jlcxx::arg("this"), jlcxx::arg("name"));
     t.method("SetName", [](G4Region* a, const G4String & arg0)->void { a->SetName(arg0); }, jlcxx::arg("this"), jlcxx::arg("name"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4Region::GetName() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4Region::GetName()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:139:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:142:28
     t.method("GetName", [](G4Region const& a)->const G4String & { return a.GetName(); }, jlcxx::arg("this"));
     t.method("GetName", [](G4Region const* a)->const G4String & { return a->GetName(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::RegionModified(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::RegionModified(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:145:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:148:17
     t.method("RegionModified", [](G4Region& a, G4bool arg0)->void { a.RegionModified(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
     t.method("RegionModified", [](G4Region* a, G4bool arg0)->void { a->RegionModified(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4Region::IsModified() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4Region::IsModified()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:146:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:149:19
     t.method("IsModified", [](G4Region const& a)->G4bool { return a.IsModified(); }, jlcxx::arg("this"));
     t.method("IsModified", [](G4Region const* a)->G4bool { return a->IsModified(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetProductionCuts(G4ProductionCuts *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetProductionCuts(G4ProductionCuts *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:151:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:154:17
     t.method("SetProductionCuts", [](G4Region& a, G4ProductionCuts * arg0)->void { a.SetProductionCuts(arg0); }, jlcxx::arg("this"), jlcxx::arg("cut"));
     t.method("SetProductionCuts", [](G4Region* a, G4ProductionCuts * arg0)->void { a->SetProductionCuts(arg0); }, jlcxx::arg("this"), jlcxx::arg("cut"));
 
     DEBUG_MSG("Adding wrapper for G4ProductionCuts * G4Region::GetProductionCuts() (" __HERE__ ")");
     // signature to use in the veto list: G4ProductionCuts * G4Region::GetProductionCuts()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:152:30
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:155:30
     t.method("GetProductionCuts", [](G4Region const& a)->G4ProductionCuts * { return a.GetProductionCuts(); }, jlcxx::arg("this"));
     t.method("GetProductionCuts", [](G4Region const* a)->G4ProductionCuts * { return a->GetProductionCuts(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4Region::GetNumberOfMaterials() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4Region::GetNumberOfMaterials()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:167:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:168:24
     t.method("GetNumberOfMaterials", [](G4Region const& a)->std::size_t { return a.GetNumberOfMaterials(); }, jlcxx::arg("this"));
     t.method("GetNumberOfMaterials", [](G4Region const* a)->std::size_t { return a->GetNumberOfMaterials(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4Region::GetNumberOfRootVolumes() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4Region::GetNumberOfRootVolumes()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:168:24
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:169:24
     t.method("GetNumberOfRootVolumes", [](G4Region const& a)->std::size_t { return a.GetNumberOfRootVolumes(); }, jlcxx::arg("this"));
     t.method("GetNumberOfRootVolumes", [](G4Region const* a)->std::size_t { return a->GetNumberOfRootVolumes(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::UpdateMaterialList() (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::UpdateMaterialList()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:174:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:175:10
     t.method("UpdateMaterialList", [](G4Region& a)->void { a.UpdateMaterialList(); }, jlcxx::arg("this"));
     t.method("UpdateMaterialList", [](G4Region* a)->void { a->UpdateMaterialList(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::ClearMaterialList() (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::ClearMaterialList()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:179:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:180:10
     t.method("ClearMaterialList", [](G4Region& a)->void { a.ClearMaterialList(); }, jlcxx::arg("this"));
     t.method("ClearMaterialList", [](G4Region* a)->void { a->ClearMaterialList(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::ScanVolumeTree(G4LogicalVolume *, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::ScanVolumeTree(G4LogicalVolume *, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:185:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:186:10
     t.method("ScanVolumeTree", [](G4Region& a, G4LogicalVolume * arg0, G4bool arg1)->void { a.ScanVolumeTree(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("region"));
     t.method("ScanVolumeTree", [](G4Region* a, G4LogicalVolume * arg0, G4bool arg1)->void { a->ScanVolumeTree(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("lv"), jlcxx::arg("region"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetUserLimits(G4UserLimits *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetUserLimits(G4UserLimits *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:197:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:198:17
     t.method("SetUserLimits", [](G4Region& a, G4UserLimits * arg0)->void { a.SetUserLimits(arg0); }, jlcxx::arg("this"), jlcxx::arg("ul"));
     t.method("SetUserLimits", [](G4Region* a, G4UserLimits * arg0)->void { a->SetUserLimits(arg0); }, jlcxx::arg("this"), jlcxx::arg("ul"));
 
     DEBUG_MSG("Adding wrapper for G4UserLimits * G4Region::GetUserLimits() (" __HERE__ ")");
     // signature to use in the veto list: G4UserLimits * G4Region::GetUserLimits()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:198:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:199:26
     t.method("GetUserLimits", [](G4Region const& a)->G4UserLimits * { return a.GetUserLimits(); }, jlcxx::arg("this"));
     t.method("GetUserLimits", [](G4Region const* a)->G4UserLimits * { return a->GetUserLimits(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::ClearMap() (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::ClearMap()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:203:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:204:17
     t.method("ClearMap", [](G4Region& a)->void { a.ClearMap(); }, jlcxx::arg("this"));
     t.method("ClearMap", [](G4Region* a)->void { a->ClearMap(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::RegisterMaterialCouplePair(G4Material *, G4MaterialCutsCouple *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::RegisterMaterialCouplePair(G4Material *, G4MaterialCutsCouple *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:209:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:210:17
     t.method("RegisterMaterialCouplePair", [](G4Region& a, G4Material * arg0, G4MaterialCutsCouple * arg1)->void { a.RegisterMaterialCouplePair(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("mat"), jlcxx::arg("couple"));
     t.method("RegisterMaterialCouplePair", [](G4Region* a, G4Material * arg0, G4MaterialCutsCouple * arg1)->void { a->RegisterMaterialCouplePair(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("mat"), jlcxx::arg("couple"));
 
     DEBUG_MSG("Adding wrapper for G4MaterialCutsCouple * G4Region::FindCouple(G4Material *) (" __HERE__ ")");
     // signature to use in the veto list: G4MaterialCutsCouple * G4Region::FindCouple(G4Material *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:216:34
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:216:34
     t.method("FindCouple", [](G4Region& a, G4Material * arg0)->G4MaterialCutsCouple * { return a.FindCouple(arg0); }, jlcxx::arg("this"), jlcxx::arg("mat"));
     t.method("FindCouple", [](G4Region* a, G4Material * arg0)->G4MaterialCutsCouple * { return a->FindCouple(arg0); }, jlcxx::arg("this"), jlcxx::arg("mat"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetFastSimulationManager(G4FastSimulationManager *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetFastSimulationManager(G4FastSimulationManager *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:223:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:223:10
     t.method("SetFastSimulationManager", [](G4Region& a, G4FastSimulationManager * arg0)->void { a.SetFastSimulationManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("fsm"));
     t.method("SetFastSimulationManager", [](G4Region* a, G4FastSimulationManager * arg0)->void { a->SetFastSimulationManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("fsm"));
 
     DEBUG_MSG("Adding wrapper for G4FastSimulationManager * G4Region::GetFastSimulationManager() (" __HERE__ ")");
     // signature to use in the veto list: G4FastSimulationManager * G4Region::GetFastSimulationManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:224:30
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:224:30
     t.method("GetFastSimulationManager", [](G4Region const& a)->G4FastSimulationManager * { return a.GetFastSimulationManager(); }, jlcxx::arg("this"));
     t.method("GetFastSimulationManager", [](G4Region const* a)->G4FastSimulationManager * { return a->GetFastSimulationManager(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::ClearFastSimulationManager() (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::ClearFastSimulationManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:230:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:230:10
     t.method("ClearFastSimulationManager", [](G4Region& a)->void { a.ClearFastSimulationManager(); }, jlcxx::arg("this"));
     t.method("ClearFastSimulationManager", [](G4Region* a)->void { a->ClearFastSimulationManager(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetFieldManager(G4FieldManager *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetFieldManager(G4FieldManager *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:238:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:238:17
     t.method("SetFieldManager", [](G4Region& a, G4FieldManager * arg0)->void { a.SetFieldManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("fm"));
     t.method("SetFieldManager", [](G4Region* a, G4FieldManager * arg0)->void { a->SetFieldManager(arg0); }, jlcxx::arg("this"), jlcxx::arg("fm"));
 
     DEBUG_MSG("Adding wrapper for G4FieldManager * G4Region::GetFieldManager() (" __HERE__ ")");
     // signature to use in the veto list: G4FieldManager * G4Region::GetFieldManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:239:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:239:28
     t.method("GetFieldManager", [](G4Region const& a)->G4FieldManager * { return a.GetFieldManager(); }, jlcxx::arg("this"));
     t.method("GetFieldManager", [](G4Region const* a)->G4FieldManager * { return a->GetFieldManager(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VPhysicalVolume * G4Region::GetWorldPhysical() (" __HERE__ ")");
     // signature to use in the veto list: G4VPhysicalVolume * G4Region::GetWorldPhysical()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:249:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:249:31
     t.method("GetWorldPhysical", [](G4Region const& a)->G4VPhysicalVolume * { return a.GetWorldPhysical(); }, jlcxx::arg("this"));
     t.method("GetWorldPhysical", [](G4Region const* a)->G4VPhysicalVolume * { return a->GetWorldPhysical(); }, jlcxx::arg("this"));
 
-    DEBUG_MSG("Adding wrapper for void G4Region::SetWorld(G4VPhysicalVolume *) (" __HERE__ ")");
-    // signature to use in the veto list: void G4Region::SetWorld(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:255:10
-    t.method("SetWorld", [](G4Region& a, G4VPhysicalVolume * arg0)->void { a.SetWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
-    t.method("SetWorld", [](G4Region* a, G4VPhysicalVolume * arg0)->void { a->SetWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
+    DEBUG_MSG("Adding wrapper for G4bool G4Region::SetWorld(G4VPhysicalVolume *) (" __HERE__ ")");
+    // signature to use in the veto list: G4bool G4Region::SetWorld(G4VPhysicalVolume *)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:257:12
+    t.method("SetWorld", [](G4Region& a, G4VPhysicalVolume * arg0)->G4bool { return a.SetWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
+    t.method("SetWorld", [](G4Region* a, G4VPhysicalVolume * arg0)->G4bool { return a->SetWorld(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
+
+    DEBUG_MSG("Adding wrapper for void G4Region::SetWorldPhysical(G4VPhysicalVolume *) (" __HERE__ ")");
+    // signature to use in the veto list: void G4Region::SetWorldPhysical(G4VPhysicalVolume *)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:263:17
+    t.method("SetWorldPhysical", [](G4Region& a, G4VPhysicalVolume * arg0)->void { a.SetWorldPhysical(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
+    t.method("SetWorldPhysical", [](G4Region* a, G4VPhysicalVolume * arg0)->void { a->SetWorldPhysical(arg0); }, jlcxx::arg("this"), jlcxx::arg("wp"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4Region::BelongsTo(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4Region::BelongsTo(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:261:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:270:12
     t.method("BelongsTo", [](G4Region const& a, G4VPhysicalVolume * arg0)->G4bool { return a.BelongsTo(arg0); }, jlcxx::arg("this"), jlcxx::arg("pv"));
     t.method("BelongsTo", [](G4Region const* a, G4VPhysicalVolume * arg0)->G4bool { return a->BelongsTo(arg0); }, jlcxx::arg("this"), jlcxx::arg("pv"));
 
     DEBUG_MSG("Adding wrapper for G4Region * G4Region::GetParentRegion(G4bool &) (" __HERE__ ")");
     // signature to use in the veto list: G4Region * G4Region::GetParentRegion(G4bool &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:269:15
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:285:15
     t.method("GetParentRegion", [](G4Region const& a, G4bool & arg0)->G4Region * { return a.GetParentRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("unique"));
     t.method("GetParentRegion", [](G4Region const* a, G4bool & arg0)->G4Region * { return a->GetParentRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("unique"));
 
     DEBUG_MSG("Adding wrapper for void G4Region::SetRegionalSteppingAction(G4UserSteppingAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::SetRegionalSteppingAction(G4UserSteppingAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:274:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:290:10
     t.method("SetRegionalSteppingAction", [](G4Region& a, G4UserSteppingAction * arg0)->void { a.SetRegionalSteppingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("rusa"));
     t.method("SetRegionalSteppingAction", [](G4Region* a, G4UserSteppingAction * arg0)->void { a->SetRegionalSteppingAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("rusa"));
 
     DEBUG_MSG("Adding wrapper for G4UserSteppingAction * G4Region::GetRegionalSteppingAction() (" __HERE__ ")");
     // signature to use in the veto list: G4UserSteppingAction * G4Region::GetRegionalSteppingAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:275:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:291:27
     t.method("GetRegionalSteppingAction", [](G4Region const& a)->G4UserSteppingAction * { return a.GetRegionalSteppingAction(); }, jlcxx::arg("this"));
     t.method("GetRegionalSteppingAction", [](G4Region const* a)->G4UserSteppingAction * { return a->GetRegionalSteppingAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4Region::GetInstanceID() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4Region::GetInstanceID()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:287:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:303:18
     t.method("GetInstanceID", [](G4Region const& a)->G4int { return a.GetInstanceID(); }, jlcxx::arg("this"));
     t.method("GetInstanceID", [](G4Region const* a)->G4int { return a->GetInstanceID(); }, jlcxx::arg("this"));
 
+    DEBUG_MSG("Adding wrapper for G4bool G4Region::HasSubInstance() (" __HERE__ ")");
+    // signature to use in the veto list: G4bool G4Region::HasSubInstance()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:310:12
+    t.method("HasSubInstance", [](G4Region const& a)->G4bool { return a.HasSubInstance(); }, jlcxx::arg("this"));
+    t.method("HasSubInstance", [](G4Region const* a)->G4bool { return a->HasSubInstance(); }, jlcxx::arg("this"));
+
     DEBUG_MSG("Adding wrapper for void G4Region::Clean() (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::Clean()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:297:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:320:17
     module_.method("G4Region!Clean", []()->void { G4Region::Clean(); });
 
     DEBUG_MSG("Adding wrapper for void G4Region::UsedInMassGeometry(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::UsedInMassGeometry(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:303:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:326:17
     t.method("UsedInMassGeometry", [](G4Region& a)->void { a.UsedInMassGeometry(); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("UsedInMassGeometry", [](G4Region& a, G4bool arg0)->void { a.UsedInMassGeometry(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("UsedInMassGeometry", [](G4Region* a)->void { a->UsedInMassGeometry(); }, jlcxx::arg("this"), jlcxx::arg("val"));
@@ -238,7 +250,7 @@ struct JlG4Region: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4Region::UsedInParallelGeometry(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4Region::UsedInParallelGeometry(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:304:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:327:17
     t.method("UsedInParallelGeometry", [](G4Region& a)->void { a.UsedInParallelGeometry(); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("UsedInParallelGeometry", [](G4Region& a, G4bool arg0)->void { a.UsedInParallelGeometry(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("UsedInParallelGeometry", [](G4Region* a)->void { a->UsedInParallelGeometry(); }, jlcxx::arg("this"), jlcxx::arg("val"));
@@ -246,13 +258,13 @@ struct JlG4Region: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4Region::IsInMassGeometry() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4Region::IsInMassGeometry()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:305:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:328:19
     t.method("IsInMassGeometry", [](G4Region const& a)->G4bool { return a.IsInMassGeometry(); }, jlcxx::arg("this"));
     t.method("IsInMassGeometry", [](G4Region const* a)->G4bool { return a->IsInMassGeometry(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4Region::IsInParallelGeometry() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4Region::IsInParallelGeometry()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:306:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:329:19
     t.method("IsInParallelGeometry", [](G4Region const& a)->G4bool { return a.IsInParallelGeometry(); }, jlcxx::arg("this"));
     t.method("IsInParallelGeometry", [](G4Region const* a)->G4bool { return a->IsInParallelGeometry(); }, jlcxx::arg("this"));
   }

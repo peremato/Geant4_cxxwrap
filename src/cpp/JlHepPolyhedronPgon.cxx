@@ -18,7 +18,7 @@ struct JlHepPolyhedronPgon: public Wrapper {
 
   JlHepPolyhedronPgon(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronPgon (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:543:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:543:7
     jlcxx::TypeWrapper<HepPolyhedronPgon>  t = jlModule.add_type<HepPolyhedronPgon>("HepPolyhedronPgon",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronPgon>>(new jlcxx::TypeWrapper<HepPolyhedronPgon>(jlModule, t));
@@ -29,12 +29,12 @@ struct JlHepPolyhedronPgon: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronPgon::HepPolyhedronPgon(G4double, G4double, G4int, G4int, const G4double *, const G4double *, const G4double *) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:546:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:546:3
     t.constructor<G4double, G4double, G4int, G4int, const G4double *, const G4double *, const G4double *>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("phi"), jlcxx::arg("dphi"), jlcxx::arg("npdv"), jlcxx::arg("nz"), jlcxx::arg("z"), jlcxx::arg("rmin"), jlcxx::arg("rmax")    );
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronPgon::HepPolyhedronPgon(G4double, G4double, G4int, const std::vector<G4TwoVector> &) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:550:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:550:3
     t.constructor<G4double, G4double, G4int, const std::vector<G4TwoVector> &>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("phi"), jlcxx::arg("dphi"), jlcxx::arg("npdv"), jlcxx::arg("rz")    );
   }
 

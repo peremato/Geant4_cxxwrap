@@ -17,7 +17,7 @@ struct JlG4VertexComparator: public Wrapper {
 
   JlG4VertexComparator(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VertexComparator (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:118:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:119:7
     jlcxx::TypeWrapper<G4VertexComparator>  t = jlModule.add_type<G4VertexComparator>("G4VertexComparator");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VertexComparator>>(new jlcxx::TypeWrapper<G4VertexComparator>(jlModule, t));
   }
@@ -28,7 +28,7 @@ struct JlG4VertexComparator: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4VertexComparator::operator()(const G4VertexInfo &, const G4VertexInfo &) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4VertexComparator::operator()(const G4VertexInfo &, const G4VertexInfo &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:122:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:123:12
     t.method("paren", [](G4VertexComparator const& a, const G4VertexInfo & arg0, const G4VertexInfo & arg1)->G4bool { return a.operator()(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("l"), jlcxx::arg("r"));
     t.method("paren", [](G4VertexComparator const* a, const G4VertexInfo & arg0, const G4VertexInfo & arg1)->G4bool { return a->operator()(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("l"), jlcxx::arg("r"));
   }

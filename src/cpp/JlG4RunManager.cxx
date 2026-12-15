@@ -17,7 +17,7 @@ struct JlG4RunManager: public Wrapper {
 
   JlG4RunManager(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4RunManager (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:138:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:138:7
     jlcxx::TypeWrapper<G4RunManager>  t = jlModule.add_type<G4RunManager>("G4RunManager");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4RunManager>>(new jlcxx::TypeWrapper<G4RunManager>(jlModule, t));
   }
@@ -28,12 +28,12 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4RunManager * G4RunManager::GetRunManager() (" __HERE__ ")");
     // signature to use in the veto list: G4RunManager * G4RunManager::GetRunManager()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:147:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:148:26
     module_.method("G4RunManager!GetRunManager", []()->G4RunManager * { return G4RunManager::GetRunManager(); });
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::BeamOn(G4int, const char *, G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::BeamOn(G4int, const char *, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:168:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:169:18
     t.method("BeamOn", [](G4RunManager& a, G4int arg0)->void { a.BeamOn(arg0); }, jlcxx::arg("this"), jlcxx::arg("n_event"));
     t.method("BeamOn", [](G4RunManager& a, G4int arg0, const char * arg1)->void { a.BeamOn(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"));
     t.method("BeamOn", [](G4RunManager& a, G4int arg0, const char * arg1, G4int arg2)->void { a.BeamOn(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"), jlcxx::arg("n_select"));
@@ -43,13 +43,13 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::Initialize() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::Initialize()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:181:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:182:18
     t.method("Initialize", [](G4RunManager& a)->void { a.Initialize(); }, jlcxx::arg("this"));
     t.method("Initialize", [](G4RunManager* a)->void { a->Initialize(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::DefineWorldVolume(G4VPhysicalVolume *, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::DefineWorldVolume(G4VPhysicalVolume *, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:189:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:190:18
     t.method("DefineWorldVolume", [](G4RunManager& a, G4VPhysicalVolume * arg0)->void { a.DefineWorldVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldVol"));
     t.method("DefineWorldVolume", [](G4RunManager& a, G4VPhysicalVolume * arg0, G4bool arg1)->void { a.DefineWorldVolume(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("worldVol"), jlcxx::arg("topologyIsChanged"));
     t.method("DefineWorldVolume", [](G4RunManager* a, G4VPhysicalVolume * arg0)->void { a->DefineWorldVolume(arg0); }, jlcxx::arg("this"), jlcxx::arg("worldVol"));
@@ -57,7 +57,7 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::AbortRun(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::AbortRun(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:198:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:199:18
     t.method("AbortRun", [](G4RunManager& a)->void { a.AbortRun(); }, jlcxx::arg("this"), jlcxx::arg("softAbort"));
     t.method("AbortRun", [](G4RunManager& a, G4bool arg0)->void { a.AbortRun(arg0); }, jlcxx::arg("this"), jlcxx::arg("softAbort"));
     t.method("AbortRun", [](G4RunManager* a)->void { a->AbortRun(); }, jlcxx::arg("this"), jlcxx::arg("softAbort"));
@@ -65,43 +65,43 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::AbortEvent() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::AbortEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:203:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:204:18
     t.method("AbortEvent", [](G4RunManager& a)->void { a.AbortEvent(); }, jlcxx::arg("this"));
     t.method("AbortEvent", [](G4RunManager* a)->void { a->AbortEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::InitializeGeometry() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::InitializeGeometry()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:210:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:211:18
     t.method("InitializeGeometry", [](G4RunManager& a)->void { a.InitializeGeometry(); }, jlcxx::arg("this"));
     t.method("InitializeGeometry", [](G4RunManager* a)->void { a->InitializeGeometry(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::GeometryOptimisation() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::GeometryOptimisation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:211:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:212:18
     t.method("GeometryOptimisation", [](G4RunManager& a)->void { a.GeometryOptimisation(); }, jlcxx::arg("this"));
     t.method("GeometryOptimisation", [](G4RunManager* a)->void { a->GeometryOptimisation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::InitializePhysics() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::InitializePhysics()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:212:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:213:18
     t.method("InitializePhysics", [](G4RunManager& a)->void { a.InitializePhysics(); }, jlcxx::arg("this"));
     t.method("InitializePhysics", [](G4RunManager* a)->void { a->InitializePhysics(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4RunManager::ConfirmBeamOnCondition() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4RunManager::ConfirmBeamOnCondition()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:229:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:230:20
     t.method("ConfirmBeamOnCondition", [](G4RunManager& a)->G4bool { return a.ConfirmBeamOnCondition(); }, jlcxx::arg("this"));
     t.method("ConfirmBeamOnCondition", [](G4RunManager* a)->G4bool { return a->ConfirmBeamOnCondition(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::RunInitialization() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::RunInitialization()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:230:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:231:18
     t.method("RunInitialization", [](G4RunManager& a)->void { a.RunInitialization(); }, jlcxx::arg("this"));
     t.method("RunInitialization", [](G4RunManager* a)->void { a->RunInitialization(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::DoEventLoop(G4int, const char *, G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::DoEventLoop(G4int, const char *, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:231:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:232:18
     t.method("DoEventLoop", [](G4RunManager& a, G4int arg0)->void { a.DoEventLoop(arg0); }, jlcxx::arg("this"), jlcxx::arg("n_event"));
     t.method("DoEventLoop", [](G4RunManager& a, G4int arg0, const char * arg1)->void { a.DoEventLoop(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"));
     t.method("DoEventLoop", [](G4RunManager& a, G4int arg0, const char * arg1, G4int arg2)->void { a.DoEventLoop(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"), jlcxx::arg("n_select"));
@@ -111,13 +111,13 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::RunTermination() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::RunTermination()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:232:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:233:18
     t.method("RunTermination", [](G4RunManager& a)->void { a.RunTermination(); }, jlcxx::arg("this"));
     t.method("RunTermination", [](G4RunManager* a)->void { a->RunTermination(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::InitializeEventLoop(G4int, const char *, G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::InitializeEventLoop(G4int, const char *, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:235:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:236:18
     t.method("InitializeEventLoop", [](G4RunManager& a, G4int arg0)->void { a.InitializeEventLoop(arg0); }, jlcxx::arg("this"), jlcxx::arg("n_event"));
     t.method("InitializeEventLoop", [](G4RunManager& a, G4int arg0, const char * arg1)->void { a.InitializeEventLoop(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"));
     t.method("InitializeEventLoop", [](G4RunManager& a, G4int arg0, const char * arg1, G4int arg2)->void { a.InitializeEventLoop(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("n_event"), jlcxx::arg("macroFile"), jlcxx::arg("n_select"));
@@ -127,55 +127,55 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ProcessOneEvent(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ProcessOneEvent(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:237:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:238:18
     t.method("ProcessOneEvent", [](G4RunManager& a, G4int arg0)->void { a.ProcessOneEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i_event"));
     t.method("ProcessOneEvent", [](G4RunManager* a, G4int arg0)->void { a->ProcessOneEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i_event"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::TerminateOneEvent() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::TerminateOneEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:238:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:239:18
     t.method("TerminateOneEvent", [](G4RunManager& a)->void { a.TerminateOneEvent(); }, jlcxx::arg("this"));
     t.method("TerminateOneEvent", [](G4RunManager* a)->void { a->TerminateOneEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::TerminateEventLoop() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::TerminateEventLoop()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:239:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:240:18
     t.method("TerminateEventLoop", [](G4RunManager& a)->void { a.TerminateEventLoop(); }, jlcxx::arg("this"));
     t.method("TerminateEventLoop", [](G4RunManager* a)->void { a->TerminateEventLoop(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Event * G4RunManager::GenerateEvent(G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4Event * G4RunManager::GenerateEvent(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:249:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:250:22
     t.method("GenerateEvent", [](G4RunManager& a, G4int arg0)->G4Event * { return a.GenerateEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i_event"));
     t.method("GenerateEvent", [](G4RunManager* a, G4int arg0)->G4Event * { return a->GenerateEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i_event"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::AnalyzeEvent(G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::AnalyzeEvent(G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:250:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:251:18
     t.method("AnalyzeEvent", [](G4RunManager& a, G4Event * arg0)->void { a.AnalyzeEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("anEvent"));
     t.method("AnalyzeEvent", [](G4RunManager* a, G4Event * arg0)->void { a->AnalyzeEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("anEvent"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetNumberOfThreads(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetNumberOfThreads(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:254:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:255:18
     t.method("SetNumberOfThreads", [](G4RunManager& a, G4int arg0)->void { a.SetNumberOfThreads(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetNumberOfThreads", [](G4RunManager* a, G4int arg0)->void { a->SetNumberOfThreads(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetNumberOfThreads() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetNumberOfThreads()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:255:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:256:19
     t.method("GetNumberOfThreads", [](G4RunManager const& a)->G4int { return a.GetNumberOfThreads(); }, jlcxx::arg("this"));
     t.method("GetNumberOfThreads", [](G4RunManager const* a)->G4int { return a->GetNumberOfThreads(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::DumpRegion(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::DumpRegion(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:258:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:259:10
     t.method("DumpRegion", [](G4RunManager const& a, const G4String & arg0)->void { a.DumpRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("rname"));
     t.method("DumpRegion", [](G4RunManager const* a, const G4String & arg0)->void { a->DumpRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("rname"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::DumpRegion(G4Region *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::DumpRegion(G4Region *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:262:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:263:10
     t.method("DumpRegion", [](G4RunManager const& a)->void { a.DumpRegion(); }, jlcxx::arg("this"), jlcxx::arg("region"));
     t.method("DumpRegion", [](G4RunManager const& a, G4Region * arg0)->void { a.DumpRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("region"));
     t.method("DumpRegion", [](G4RunManager const* a)->void { a->DumpRegion(); }, jlcxx::arg("this"), jlcxx::arg("region"));
@@ -183,7 +183,7 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::GeometryHasBeenModified(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::GeometryHasBeenModified(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:270:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:271:10
     t.method("GeometryHasBeenModified", [](G4RunManager& a)->void { a.GeometryHasBeenModified(); }, jlcxx::arg("this"), jlcxx::arg("prop"));
     t.method("GeometryHasBeenModified", [](G4RunManager& a, G4bool arg0)->void { a.GeometryHasBeenModified(arg0); }, jlcxx::arg("this"), jlcxx::arg("prop"));
     t.method("GeometryHasBeenModified", [](G4RunManager* a)->void { a->GeometryHasBeenModified(); }, jlcxx::arg("this"), jlcxx::arg("prop"));
@@ -191,7 +191,7 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ReinitializeGeometry(G4bool, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ReinitializeGeometry(G4bool, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:281:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:282:10
     t.method("ReinitializeGeometry", [](G4RunManager& a)->void { a.ReinitializeGeometry(); }, jlcxx::arg("this"), jlcxx::arg("destroyFirst"), jlcxx::arg("prop"));
     t.method("ReinitializeGeometry", [](G4RunManager& a, G4bool arg0)->void { a.ReinitializeGeometry(arg0); }, jlcxx::arg("this"), jlcxx::arg("destroyFirst"));
     t.method("ReinitializeGeometry", [](G4RunManager& a, G4bool arg0, G4bool arg1)->void { a.ReinitializeGeometry(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("destroyFirst"), jlcxx::arg("prop"));
@@ -201,43 +201,43 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::PhysicsHasBeenModified() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::PhysicsHasBeenModified()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:288:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:289:17
     t.method("PhysicsHasBeenModified", [](G4RunManager& a)->void { a.PhysicsHasBeenModified(); }, jlcxx::arg("this"));
     t.method("PhysicsHasBeenModified", [](G4RunManager* a)->void { a->PhysicsHasBeenModified(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::CutOffHasBeenModified() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::CutOffHasBeenModified()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:290:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:291:17
     t.method("CutOffHasBeenModified", [](G4RunManager& a)->void { a.CutOffHasBeenModified(); }, jlcxx::arg("this"));
     t.method("CutOffHasBeenModified", [](G4RunManager* a)->void { a->CutOffHasBeenModified(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ReOptimizeMotherOf(G4VPhysicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ReOptimizeMotherOf(G4VPhysicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:301:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:302:10
     t.method("ReOptimizeMotherOf", [](G4RunManager& a, G4VPhysicalVolume * arg0)->void { a.ReOptimizeMotherOf(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("ReOptimizeMotherOf", [](G4RunManager* a, G4VPhysicalVolume * arg0)->void { a->ReOptimizeMotherOf(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ReOptimize(G4LogicalVolume *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ReOptimize(G4LogicalVolume *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:304:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:305:10
     t.method("ReOptimize", [](G4RunManager& a, G4LogicalVolume * arg0)->void { a.ReOptimize(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("ReOptimize", [](G4RunManager* a, G4LogicalVolume * arg0)->void { a->ReOptimize(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetGeometryToBeOptimized(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetGeometryToBeOptimized(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:306:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:307:17
     t.method("SetGeometryToBeOptimized", [](G4RunManager& a, G4bool arg0)->void { a.SetGeometryToBeOptimized(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
     t.method("SetGeometryToBeOptimized", [](G4RunManager* a, G4bool arg0)->void { a->SetGeometryToBeOptimized(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4RunManager::GetGeometryToBeOptimized() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4RunManager::GetGeometryToBeOptimized()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:314:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:316:19
     t.method("GetGeometryToBeOptimized", [](G4RunManager& a)->G4bool { return a.GetGeometryToBeOptimized(); }, jlcxx::arg("this"));
     t.method("GetGeometryToBeOptimized", [](G4RunManager* a)->G4bool { return a->GetGeometryToBeOptimized(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::GeometryDirectlyUpdated(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::GeometryDirectlyUpdated(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:316:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:318:10
     t.method("GeometryDirectlyUpdated", [](G4RunManager& a)->void { a.GeometryDirectlyUpdated(); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("GeometryDirectlyUpdated", [](G4RunManager& a, G4bool arg0)->void { a.GeometryDirectlyUpdated(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("GeometryDirectlyUpdated", [](G4RunManager* a)->void { a->GeometryDirectlyUpdated(); }, jlcxx::arg("this"), jlcxx::arg("val"));
@@ -245,174 +245,174 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4RunManager::IfGeometryHasBeenDestroyed() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4RunManager::IfGeometryHasBeenDestroyed()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:321:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:323:19
     module_.method("G4RunManager!IfGeometryHasBeenDestroyed", []()->G4bool { return G4RunManager::IfGeometryHasBeenDestroyed(); });
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ConstructScoringWorlds() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ConstructScoringWorlds()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:323:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:325:18
     t.method("ConstructScoringWorlds", [](G4RunManager& a)->void { a.ConstructScoringWorlds(); }, jlcxx::arg("this"));
     t.method("ConstructScoringWorlds", [](G4RunManager* a)->void { a->ConstructScoringWorlds(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::rndmSaveThisRun() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::rndmSaveThisRun()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:325:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:327:18
     t.method("rndmSaveThisRun", [](G4RunManager& a)->void { a.rndmSaveThisRun(); }, jlcxx::arg("this"));
     t.method("rndmSaveThisRun", [](G4RunManager* a)->void { a->rndmSaveThisRun(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::rndmSaveThisEvent() (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::rndmSaveThisEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:326:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:328:18
     t.method("rndmSaveThisEvent", [](G4RunManager& a)->void { a.rndmSaveThisEvent(); }, jlcxx::arg("this"));
     t.method("rndmSaveThisEvent", [](G4RunManager* a)->void { a->rndmSaveThisEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::RestoreRandomNumberStatus(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::RestoreRandomNumberStatus(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:327:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:329:18
     t.method("RestoreRandomNumberStatus", [](G4RunManager& a, const G4String & arg0)->void { a.RestoreRandomNumberStatus(arg0); }, jlcxx::arg("this"), jlcxx::arg("fileN"));
     t.method("RestoreRandomNumberStatus", [](G4RunManager* a, const G4String & arg0)->void { a->RestoreRandomNumberStatus(arg0); }, jlcxx::arg("this"), jlcxx::arg("fileN"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::RestoreRndmEachEvent(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::RestoreRndmEachEvent(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:328:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:330:18
     t.method("RestoreRndmEachEvent", [](G4RunManager& a, G4bool arg0)->void { a.RestoreRndmEachEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("RestoreRndmEachEvent", [](G4RunManager* a, G4bool arg0)->void { a->RestoreRndmEachEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserInitialization(G4VUserDetectorConstruction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserInitialization(G4VUserDetectorConstruction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:344:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:344:18
     t.method("SetUserInitialization", [](G4RunManager& a, G4VUserDetectorConstruction * arg0)->void { a.SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
     t.method("SetUserInitialization", [](G4RunManager* a, G4VUserDetectorConstruction * arg0)->void { a->SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserInitialization(G4VUserPhysicsList *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserInitialization(G4VUserPhysicsList *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:345:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:345:18
     t.method("SetUserInitialization", [](G4RunManager& a, G4VUserPhysicsList * arg0)->void { a.SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
     t.method("SetUserInitialization", [](G4RunManager* a, G4VUserPhysicsList * arg0)->void { a->SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserInitialization(G4VUserActionInitialization *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserInitialization(G4VUserActionInitialization *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:346:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:346:18
     t.method("SetUserInitialization", [](G4RunManager& a, G4VUserActionInitialization * arg0)->void { a.SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
     t.method("SetUserInitialization", [](G4RunManager* a, G4VUserActionInitialization * arg0)->void { a->SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserInitialization(G4UserWorkerInitialization *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserInitialization(G4UserWorkerInitialization *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:347:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:347:18
     t.method("SetUserInitialization", [](G4RunManager& a, G4UserWorkerInitialization * arg0)->void { a.SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
     t.method("SetUserInitialization", [](G4RunManager* a, G4UserWorkerInitialization * arg0)->void { a->SetUserInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("userInit"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4UserRunAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4UserRunAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:349:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:349:18
     t.method("SetUserAction", [](G4RunManager& a, G4UserRunAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4UserRunAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4VUserPrimaryGeneratorAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4VUserPrimaryGeneratorAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:350:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:350:18
     t.method("SetUserAction", [](G4RunManager& a, G4VUserPrimaryGeneratorAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4VUserPrimaryGeneratorAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4UserEventAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4UserEventAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:351:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:351:18
     t.method("SetUserAction", [](G4RunManager& a, G4UserEventAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4UserEventAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4UserStackingAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4UserStackingAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:352:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:352:18
     t.method("SetUserAction", [](G4RunManager& a, G4UserStackingAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4UserStackingAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4UserTrackingAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4UserTrackingAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:353:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:353:18
     t.method("SetUserAction", [](G4RunManager& a, G4UserTrackingAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4UserTrackingAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetUserAction(G4UserSteppingAction *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetUserAction(G4UserSteppingAction *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:354:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:354:18
     t.method("SetUserAction", [](G4RunManager& a, G4UserSteppingAction * arg0)->void { a.SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
     t.method("SetUserAction", [](G4RunManager* a, G4UserSteppingAction * arg0)->void { a->SetUserAction(arg0); }, jlcxx::arg("this"), jlcxx::arg("userAction"));
 
     DEBUG_MSG("Adding wrapper for const G4VUserDetectorConstruction * G4RunManager::GetUserDetectorConstruction() (" __HERE__ ")");
     // signature to use in the veto list: const G4VUserDetectorConstruction * G4RunManager::GetUserDetectorConstruction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:357:47
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:357:47
     t.method("GetUserDetectorConstruction", [](G4RunManager const& a)->const G4VUserDetectorConstruction * { return a.GetUserDetectorConstruction(); }, jlcxx::arg("this"));
     t.method("GetUserDetectorConstruction", [](G4RunManager const* a)->const G4VUserDetectorConstruction * { return a->GetUserDetectorConstruction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4VUserPhysicsList * G4RunManager::GetUserPhysicsList() (" __HERE__ ")");
     // signature to use in the veto list: const G4VUserPhysicsList * G4RunManager::GetUserPhysicsList()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:361:38
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:361:38
     t.method("GetUserPhysicsList", [](G4RunManager const& a)->const G4VUserPhysicsList * { return a.GetUserPhysicsList(); }, jlcxx::arg("this"));
     t.method("GetUserPhysicsList", [](G4RunManager const* a)->const G4VUserPhysicsList * { return a->GetUserPhysicsList(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4VUserActionInitialization * G4RunManager::GetUserActionInitialization() (" __HERE__ ")");
     // signature to use in the veto list: const G4VUserActionInitialization * G4RunManager::GetUserActionInitialization()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:362:47
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:362:47
     t.method("GetUserActionInitialization", [](G4RunManager const& a)->const G4VUserActionInitialization * { return a.GetUserActionInitialization(); }, jlcxx::arg("this"));
     t.method("GetUserActionInitialization", [](G4RunManager const* a)->const G4VUserActionInitialization * { return a->GetUserActionInitialization(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VUserActionInitialization * G4RunManager::GetNonConstUserActionInitialization() (" __HERE__ ")");
     // signature to use in the veto list: G4VUserActionInitialization * G4RunManager::GetNonConstUserActionInitialization()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:366:41
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:366:41
     t.method("GetNonConstUserActionInitialization", [](G4RunManager const& a)->G4VUserActionInitialization * { return a.GetNonConstUserActionInitialization(); }, jlcxx::arg("this"));
     t.method("GetNonConstUserActionInitialization", [](G4RunManager const* a)->G4VUserActionInitialization * { return a->GetNonConstUserActionInitialization(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserWorkerInitialization * G4RunManager::GetUserWorkerInitialization() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserWorkerInitialization * G4RunManager::GetUserWorkerInitialization()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:370:46
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:370:46
     t.method("GetUserWorkerInitialization", [](G4RunManager const& a)->const G4UserWorkerInitialization * { return a.GetUserWorkerInitialization(); }, jlcxx::arg("this"));
     t.method("GetUserWorkerInitialization", [](G4RunManager const* a)->const G4UserWorkerInitialization * { return a->GetUserWorkerInitialization(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserRunAction * G4RunManager::GetUserRunAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserRunAction * G4RunManager::GetUserRunAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:378:35
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:378:35
     t.method("GetUserRunAction", [](G4RunManager const& a)->const G4UserRunAction * { return a.GetUserRunAction(); }, jlcxx::arg("this"));
     t.method("GetUserRunAction", [](G4RunManager const* a)->const G4UserRunAction * { return a->GetUserRunAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4VUserPrimaryGeneratorAction * G4RunManager::GetUserPrimaryGeneratorAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4VUserPrimaryGeneratorAction * G4RunManager::GetUserPrimaryGeneratorAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:379:49
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:379:49
     t.method("GetUserPrimaryGeneratorAction", [](G4RunManager const& a)->const G4VUserPrimaryGeneratorAction * { return a.GetUserPrimaryGeneratorAction(); }, jlcxx::arg("this"));
     t.method("GetUserPrimaryGeneratorAction", [](G4RunManager const* a)->const G4VUserPrimaryGeneratorAction * { return a->GetUserPrimaryGeneratorAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserEventAction * G4RunManager::GetUserEventAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserEventAction * G4RunManager::GetUserEventAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:383:37
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:383:37
     t.method("GetUserEventAction", [](G4RunManager const& a)->const G4UserEventAction * { return a.GetUserEventAction(); }, jlcxx::arg("this"));
     t.method("GetUserEventAction", [](G4RunManager const* a)->const G4UserEventAction * { return a->GetUserEventAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserStackingAction * G4RunManager::GetUserStackingAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserStackingAction * G4RunManager::GetUserStackingAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:384:40
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:384:40
     t.method("GetUserStackingAction", [](G4RunManager const& a)->const G4UserStackingAction * { return a.GetUserStackingAction(); }, jlcxx::arg("this"));
     t.method("GetUserStackingAction", [](G4RunManager const* a)->const G4UserStackingAction * { return a->GetUserStackingAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserTrackingAction * G4RunManager::GetUserTrackingAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserTrackingAction * G4RunManager::GetUserTrackingAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:385:40
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:385:40
     t.method("GetUserTrackingAction", [](G4RunManager const& a)->const G4UserTrackingAction * { return a.GetUserTrackingAction(); }, jlcxx::arg("this"));
     t.method("GetUserTrackingAction", [](G4RunManager const* a)->const G4UserTrackingAction * { return a->GetUserTrackingAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4UserSteppingAction * G4RunManager::GetUserSteppingAction() (" __HERE__ ")");
     // signature to use in the veto list: const G4UserSteppingAction * G4RunManager::GetUserSteppingAction()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:386:40
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:386:40
     t.method("GetUserSteppingAction", [](G4RunManager const& a)->const G4UserSteppingAction * { return a.GetUserSteppingAction(); }, jlcxx::arg("this"));
     t.method("GetUserSteppingAction", [](G4RunManager const* a)->const G4UserSteppingAction * { return a->GetUserSteppingAction(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetNumberOfAdditionalWaitingStacks(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetNumberOfAdditionalWaitingStacks(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:392:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:392:17
     t.method("SetNumberOfAdditionalWaitingStacks", [](G4RunManager& a, G4int arg0)->void { a.SetNumberOfAdditionalWaitingStacks(arg0); }, jlcxx::arg("this"), jlcxx::arg("iAdd"));
     t.method("SetNumberOfAdditionalWaitingStacks", [](G4RunManager* a, G4int arg0)->void { a->SetNumberOfAdditionalWaitingStacks(arg0); }, jlcxx::arg("this"), jlcxx::arg("iAdd"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetDefaultClassification(G4TrackStatus, G4ClassificationOfNewTrack, G4ExceptionSeverity) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetDefaultClassification(G4TrackStatus, G4ClassificationOfNewTrack, G4ExceptionSeverity)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:401:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:402:5
     t.method("SetDefaultClassification", [](G4RunManager& a, G4TrackStatus arg0, G4ClassificationOfNewTrack arg1)->void { a.SetDefaultClassification(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("ts"), jlcxx::arg("val"));
     t.method("SetDefaultClassification", [](G4RunManager& a, G4TrackStatus arg0, G4ClassificationOfNewTrack arg1, G4ExceptionSeverity arg2)->void { a.SetDefaultClassification(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("ts"), jlcxx::arg("val"), jlcxx::arg("es"));
     t.method("SetDefaultClassification", [](G4RunManager* a, G4TrackStatus arg0, G4ClassificationOfNewTrack arg1)->void { a->SetDefaultClassification(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("ts"), jlcxx::arg("val"));
@@ -420,7 +420,7 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetDefaultClassification(const G4ParticleDefinition *, G4ClassificationOfNewTrack, G4ExceptionSeverity) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetDefaultClassification(const G4ParticleDefinition *, G4ClassificationOfNewTrack, G4ExceptionSeverity)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:405:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:408:5
     t.method("SetDefaultClassification", [](G4RunManager& a, const G4ParticleDefinition * arg0, G4ClassificationOfNewTrack arg1)->void { a.SetDefaultClassification(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pd"), jlcxx::arg("val"));
     t.method("SetDefaultClassification", [](G4RunManager& a, const G4ParticleDefinition * arg0, G4ClassificationOfNewTrack arg1, G4ExceptionSeverity arg2)->void { a.SetDefaultClassification(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("pd"), jlcxx::arg("val"), jlcxx::arg("es"));
     t.method("SetDefaultClassification", [](G4RunManager* a, const G4ParticleDefinition * arg0, G4ClassificationOfNewTrack arg1)->void { a->SetDefaultClassification(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("pd"), jlcxx::arg("val"));
@@ -428,235 +428,235 @@ struct JlG4RunManager: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for const G4String & G4RunManager::GetVersionString() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4RunManager::GetVersionString()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:411:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:414:28
     t.method("GetVersionString", [](G4RunManager const& a)->const G4String & { return a.GetVersionString(); }, jlcxx::arg("this"));
     t.method("GetVersionString", [](G4RunManager const* a)->const G4String & { return a->GetVersionString(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetPrimaryTransformer(G4PrimaryTransformer *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetPrimaryTransformer(G4PrimaryTransformer *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:413:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:416:17
     t.method("SetPrimaryTransformer", [](G4RunManager& a, G4PrimaryTransformer * arg0)->void { a.SetPrimaryTransformer(arg0); }, jlcxx::arg("this"), jlcxx::arg("pt"));
     t.method("SetPrimaryTransformer", [](G4RunManager* a, G4PrimaryTransformer * arg0)->void { a->SetPrimaryTransformer(arg0); }, jlcxx::arg("this"), jlcxx::arg("pt"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::StoreRandomNumberStatusToG4Event(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::StoreRandomNumberStatusToG4Event(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:423:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:426:17
     t.method("StoreRandomNumberStatusToG4Event", [](G4RunManager& a, G4int arg0)->void { a.StoreRandomNumberStatusToG4Event(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
     t.method("StoreRandomNumberStatusToG4Event", [](G4RunManager* a, G4int arg0)->void { a->StoreRandomNumberStatusToG4Event(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetFlagRandomNumberStatusToG4Event() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetFlagRandomNumberStatusToG4Event()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:429:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:432:18
     t.method("GetFlagRandomNumberStatusToG4Event", [](G4RunManager const& a)->G4int { return a.GetFlagRandomNumberStatusToG4Event(); }, jlcxx::arg("this"));
     t.method("GetFlagRandomNumberStatusToG4Event", [](G4RunManager const* a)->G4int { return a->GetFlagRandomNumberStatusToG4Event(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetRandomNumberStore(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetRandomNumberStore(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:434:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:437:17
     t.method("SetRandomNumberStore", [](G4RunManager& a, G4bool arg0)->void { a.SetRandomNumberStore(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
     t.method("SetRandomNumberStore", [](G4RunManager* a, G4bool arg0)->void { a->SetRandomNumberStore(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4RunManager::GetRandomNumberStore() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4RunManager::GetRandomNumberStore()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:435:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:438:19
     t.method("GetRandomNumberStore", [](G4RunManager const& a)->G4bool { return a.GetRandomNumberStore(); }, jlcxx::arg("this"));
     t.method("GetRandomNumberStore", [](G4RunManager const* a)->G4bool { return a->GetRandomNumberStore(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetRandomNumberStoreDir(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetRandomNumberStoreDir(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:436:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:439:17
     t.method("SetRandomNumberStoreDir", [](G4RunManager& a, const G4String & arg0)->void { a.SetRandomNumberStoreDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("dir"));
     t.method("SetRandomNumberStoreDir", [](G4RunManager* a, const G4String & arg0)->void { a->SetRandomNumberStoreDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("dir"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4RunManager::GetRandomNumberStoreDir() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4RunManager::GetRandomNumberStoreDir()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:455:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:459:28
     t.method("GetRandomNumberStoreDir", [](G4RunManager const& a)->const G4String & { return a.GetRandomNumberStoreDir(); }, jlcxx::arg("this"));
     t.method("GetRandomNumberStoreDir", [](G4RunManager const* a)->const G4String & { return a->GetRandomNumberStoreDir(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4RunManager::GetRandomNumberStatusForThisRun() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4RunManager::GetRandomNumberStatusForThisRun()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:456:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:460:28
     t.method("GetRandomNumberStatusForThisRun", [](G4RunManager const& a)->const G4String & { return a.GetRandomNumberStatusForThisRun(); }, jlcxx::arg("this"));
     t.method("GetRandomNumberStatusForThisRun", [](G4RunManager const* a)->const G4String & { return a->GetRandomNumberStatusForThisRun(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4RunManager::GetRandomNumberStatusForThisEvent() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4RunManager::GetRandomNumberStatusForThisEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:460:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:464:28
     t.method("GetRandomNumberStatusForThisEvent", [](G4RunManager const& a)->const G4String & { return a.GetRandomNumberStatusForThisEvent(); }, jlcxx::arg("this"));
     t.method("GetRandomNumberStatusForThisEvent", [](G4RunManager const* a)->const G4String & { return a->GetRandomNumberStatusForThisEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetRandomNumberStorePerEvent(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetRandomNumberStorePerEvent(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:468:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:473:17
     t.method("SetRandomNumberStorePerEvent", [](G4RunManager& a, G4bool arg0)->void { a.SetRandomNumberStorePerEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
     t.method("SetRandomNumberStorePerEvent", [](G4RunManager* a, G4bool arg0)->void { a->SetRandomNumberStorePerEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("flag"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4RunManager::GetRandomNumberStorePerEvent() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4RunManager::GetRandomNumberStorePerEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:469:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:474:19
     t.method("GetRandomNumberStorePerEvent", [](G4RunManager const& a)->G4bool { return a.GetRandomNumberStorePerEvent(); }, jlcxx::arg("this"));
     t.method("GetRandomNumberStorePerEvent", [](G4RunManager const* a)->G4bool { return a->GetRandomNumberStorePerEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetVerboseLevel(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetVerboseLevel(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:471:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:476:17
     t.method("SetVerboseLevel", [](G4RunManager& a, G4int arg0)->void { a.SetVerboseLevel(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
     t.method("SetVerboseLevel", [](G4RunManager* a, G4int arg0)->void { a->SetVerboseLevel(arg0); }, jlcxx::arg("this"), jlcxx::arg("vl"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetVerboseLevel() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetVerboseLevel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:476:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:481:18
     t.method("GetVerboseLevel", [](G4RunManager const& a)->G4int { return a.GetVerboseLevel(); }, jlcxx::arg("this"));
     t.method("GetVerboseLevel", [](G4RunManager const* a)->G4int { return a->GetVerboseLevel(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetPrintProgress() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetPrintProgress()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:477:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:482:18
     t.method("GetPrintProgress", [](G4RunManager& a)->G4int { return a.GetPrintProgress(); }, jlcxx::arg("this"));
     t.method("GetPrintProgress", [](G4RunManager* a)->G4int { return a->GetPrintProgress(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetPrintProgress(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetPrintProgress(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:478:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:483:17
     t.method("SetPrintProgress", [](G4RunManager& a, G4int arg0)->void { a.SetPrintProgress(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("SetPrintProgress", [](G4RunManager* a, G4int arg0)->void { a->SetPrintProgress(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetNumberOfEventsToBeStored(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetNumberOfEventsToBeStored(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:484:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:489:17
     t.method("SetNumberOfEventsToBeStored", [](G4RunManager& a, G4int arg0)->void { a.SetNumberOfEventsToBeStored(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetNumberOfEventsToBeStored", [](G4RunManager* a, G4int arg0)->void { a->SetNumberOfEventsToBeStored(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for const G4Run * G4RunManager::GetCurrentRun() (" __HERE__ ")");
     // signature to use in the veto list: const G4Run * G4RunManager::GetCurrentRun()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:488:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:493:25
     t.method("GetCurrentRun", [](G4RunManager const& a)->const G4Run * { return a.GetCurrentRun(); }, jlcxx::arg("this"));
     t.method("GetCurrentRun", [](G4RunManager const* a)->const G4Run * { return a->GetCurrentRun(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4Run * G4RunManager::GetNonConstCurrentRun() (" __HERE__ ")");
     // signature to use in the veto list: G4Run * G4RunManager::GetNonConstCurrentRun()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:489:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:494:19
     t.method("GetNonConstCurrentRun", [](G4RunManager const& a)->G4Run * { return a.GetNonConstCurrentRun(); }, jlcxx::arg("this"));
     t.method("GetNonConstCurrentRun", [](G4RunManager const* a)->G4Run * { return a->GetNonConstCurrentRun(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4Event * G4RunManager::GetCurrentEvent() (" __HERE__ ")");
     // signature to use in the veto list: const G4Event * G4RunManager::GetCurrentEvent()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:493:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:498:27
     t.method("GetCurrentEvent", [](G4RunManager const& a)->const G4Event * { return a.GetCurrentEvent(); }, jlcxx::arg("this"));
     t.method("GetCurrentEvent", [](G4RunManager const* a)->const G4Event * { return a->GetCurrentEvent(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4Event * G4RunManager::GetPreviousEvent(G4int) (" __HERE__ ")");
     // signature to use in the veto list: const G4Event * G4RunManager::GetPreviousEvent(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:500:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:505:27
     t.method("GetPreviousEvent", [](G4RunManager const& a, G4int arg0)->const G4Event * { return a.GetPreviousEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("GetPreviousEvent", [](G4RunManager const* a, G4int arg0)->const G4Event * { return a->GetPreviousEvent(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetRunIDCounter(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetRunIDCounter(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:514:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:521:17
     t.method("SetRunIDCounter", [](G4RunManager& a, G4int arg0)->void { a.SetRunIDCounter(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
     t.method("SetRunIDCounter", [](G4RunManager* a, G4int arg0)->void { a->SetRunIDCounter(arg0); }, jlcxx::arg("this"), jlcxx::arg("i"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetNumberOfParallelWorld() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetNumberOfParallelWorld()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:516:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:523:18
     t.method("GetNumberOfParallelWorld", [](G4RunManager const& a)->G4int { return a.GetNumberOfParallelWorld(); }, jlcxx::arg("this"));
     t.method("GetNumberOfParallelWorld", [](G4RunManager const* a)->G4int { return a->GetNumberOfParallelWorld(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetNumberOfEventsToBeProcessed(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetNumberOfEventsToBeProcessed(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:517:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:524:17
     t.method("SetNumberOfEventsToBeProcessed", [](G4RunManager& a, G4int arg0)->void { a.SetNumberOfEventsToBeProcessed(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetNumberOfEventsToBeProcessed", [](G4RunManager* a, G4int arg0)->void { a->SetNumberOfEventsToBeProcessed(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetNumberOfEventsToBeProcessed() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetNumberOfEventsToBeProcessed()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:518:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:525:18
     t.method("GetNumberOfEventsToBeProcessed", [](G4RunManager const& a)->G4int { return a.GetNumberOfEventsToBeProcessed(); }, jlcxx::arg("this"));
     t.method("GetNumberOfEventsToBeProcessed", [](G4RunManager const* a)->G4int { return a->GetNumberOfEventsToBeProcessed(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetNumberOfSelectEvents() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetNumberOfSelectEvents()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:519:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:526:18
     t.method("GetNumberOfSelectEvents", [](G4RunManager const& a)->G4int { return a.GetNumberOfSelectEvents(); }, jlcxx::arg("this"));
     t.method("GetNumberOfSelectEvents", [](G4RunManager const* a)->G4int { return a->GetNumberOfSelectEvents(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4RunManager::GetSelectMacro() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4RunManager::GetSelectMacro()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:520:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:527:28
     t.method("GetSelectMacro", [](G4RunManager const& a)->const G4String & { return a.GetSelectMacro(); }, jlcxx::arg("this"));
     t.method("GetSelectMacro", [](G4RunManager const* a)->const G4String & { return a->GetSelectMacro(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4RunManager::RMType G4RunManager::GetRunManagerType() (" __HERE__ ")");
     // signature to use in the veto list: G4RunManager::RMType G4RunManager::GetRunManagerType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:532:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:539:19
     t.method("GetRunManagerType", [](G4RunManager const& a)->G4RunManager::RMType { return a.GetRunManagerType(); }, jlcxx::arg("this"));
     t.method("GetRunManagerType", [](G4RunManager const* a)->G4RunManager::RMType { return a->GetRunManagerType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::RegisterSubEventType(G4int, G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::RegisterSubEventType(G4int, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:536:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:543:18
     t.method("RegisterSubEventType", [](G4RunManager& a, G4int arg0, G4int arg1)->void { a.RegisterSubEventType(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
     t.method("RegisterSubEventType", [](G4RunManager* a, G4int arg0, G4int arg1)->void { a->RegisterSubEventType(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::MergeTrajectories(const G4SubEvent *, const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::MergeTrajectories(const G4SubEvent *, const G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:541:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:549:18
     t.method("MergeTrajectories", [](G4RunManager& a, const G4SubEvent * arg0, const G4Event * arg1)->void { a.MergeTrajectories(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
     t.method("MergeTrajectories", [](G4RunManager* a, const G4SubEvent * arg0, const G4Event * arg1)->void { a->MergeTrajectories(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::UpdateScoringForSubEvent(const G4SubEvent *, const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::UpdateScoringForSubEvent(const G4SubEvent *, const G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:546:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:555:18
     t.method("UpdateScoringForSubEvent", [](G4RunManager& a, const G4SubEvent * arg0, const G4Event * arg1)->void { a.UpdateScoringForSubEvent(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
     t.method("UpdateScoringForSubEvent", [](G4RunManager* a, const G4SubEvent * arg0, const G4Event * arg1)->void { a->UpdateScoringForSubEvent(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for const G4SubEvent * G4RunManager::GetSubEvent(G4int, G4bool &, G4long &, G4long &, G4long &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: const G4SubEvent * G4RunManager::GetSubEvent(G4int, G4bool &, G4long &, G4long &, G4long &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:551:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:561:31
     t.method("GetSubEvent", [](G4RunManager& a, G4int arg0, G4bool & arg1, G4long & arg2, G4long & arg3, G4long & arg4, G4bool arg5)->const G4SubEvent * { return a.GetSubEvent(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"), jlcxx::arg("arg3"), jlcxx::arg("arg4"), jlcxx::arg("arg5"));
     t.method("GetSubEvent", [](G4RunManager* a, G4int arg0, G4bool & arg1, G4long & arg2, G4long & arg3, G4long & arg4, G4bool arg5)->const G4SubEvent * { return a->GetSubEvent(arg0, arg1, arg2, arg3, arg4, arg5); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"), jlcxx::arg("arg2"), jlcxx::arg("arg3"), jlcxx::arg("arg4"), jlcxx::arg("arg5"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SubEventFinished(const G4SubEvent *, const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SubEventFinished(const G4SubEvent *, const G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:558:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:568:18
     t.method("SubEventFinished", [](G4RunManager& a, const G4SubEvent * arg0, const G4Event * arg1)->void { a.SubEventFinished(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
     t.method("SubEventFinished", [](G4RunManager* a, const G4SubEvent * arg0, const G4Event * arg1)->void { a->SubEventFinished(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("arg0"), jlcxx::arg("arg1"));
 
     DEBUG_MSG("Adding wrapper for G4int G4RunManager::GetSubEventType() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4RunManager::GetSubEventType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:563:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:574:19
     t.method("GetSubEventType", [](G4RunManager const& a)->G4int { return a.GetSubEventType(); }, jlcxx::arg("this"));
     t.method("GetSubEventType", [](G4RunManager const* a)->G4int { return a->GetSubEventType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::SetSubEventType(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::SetSubEventType(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:569:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:581:18
     t.method("SetSubEventType", [](G4RunManager& a, G4int arg0)->void { a.SetSubEventType(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetSubEventType", [](G4RunManager* a, G4int arg0)->void { a->SetSubEventType(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for std::size_t G4RunManager::GetMaxNTrack() (" __HERE__ ")");
     // signature to use in the veto list: std::size_t G4RunManager::GetMaxNTrack()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:574:25
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:587:25
     t.method("GetMaxNTrack", [](G4RunManager const& a)->std::size_t { return a.GetMaxNTrack(); }, jlcxx::arg("this"));
     t.method("GetMaxNTrack", [](G4RunManager const* a)->std::size_t { return a->GetMaxNTrack(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::TrajectoriesToBeMerged(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::TrajectoriesToBeMerged(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:576:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:588:18
     t.method("TrajectoriesToBeMerged", [](G4RunManager& a, G4bool arg0)->void { a.TrajectoriesToBeMerged(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("TrajectoriesToBeMerged", [](G4RunManager* a, G4bool arg0)->void { a->TrajectoriesToBeMerged(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ReportEventDeletion(const G4Event *) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ReportEventDeletion(const G4Event *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:582:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:595:18
     t.method("ReportEventDeletion", [](G4RunManager& a, const G4Event * arg0)->void { a.ReportEventDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
     t.method("ReportEventDeletion", [](G4RunManager* a, const G4Event * arg0)->void { a->ReportEventDeletion(arg0); }, jlcxx::arg("this"), jlcxx::arg("evt"));
 
     DEBUG_MSG("Adding wrapper for void G4RunManager::ResetNavigatorAtInitialization(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4RunManager::ResetNavigatorAtInitialization(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4RunManager.hh:587:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4RunManager.hh:600:17
     t.method("ResetNavigatorAtInitialization", [](G4RunManager& a)->void { a.ResetNavigatorAtInitialization(); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("ResetNavigatorAtInitialization", [](G4RunManager& a, G4bool arg0)->void { a.ResetNavigatorAtInitialization(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("ResetNavigatorAtInitialization", [](G4RunManager* a)->void { a->ResetNavigatorAtInitialization(); }, jlcxx::arg("this"), jlcxx::arg("val"));

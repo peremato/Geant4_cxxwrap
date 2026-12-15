@@ -17,7 +17,7 @@ struct JlCLHEP_HepRotationX: public Wrapper {
 
   JlCLHEP_HepRotationX(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type CLHEP::HepRotationX (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/RotationX.h:39:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Vector/RotationX.h:39:7
     jlcxx::TypeWrapper<CLHEP::HepRotationX>  t = jlModule.add_type<CLHEP::HepRotationX>("CLHEP!HepRotationX");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<CLHEP::HepRotationX>>(new jlcxx::TypeWrapper<CLHEP::HepRotationX>(jlModule, t));
   }

@@ -18,7 +18,7 @@ struct JlG4PolyhedronCone: public Wrapper {
 
   JlG4PolyhedronCone(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4PolyhedronCone (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:165:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Polyhedron.hh:173:7
     jlcxx::TypeWrapper<G4PolyhedronCone>  t = jlModule.add_type<G4PolyhedronCone>("G4PolyhedronCone",
       jlcxx::julia_base_type<G4Polyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4PolyhedronCone>>(new jlcxx::TypeWrapper<G4PolyhedronCone>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlG4PolyhedronCone: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4PolyhedronCone::G4PolyhedronCone(G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Polyhedron.hh:167:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Polyhedron.hh:177:5
     t.constructor<G4double, G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("Rmn1"), jlcxx::arg("Rmx1"), jlcxx::arg("Rmn2"), jlcxx::arg("Rmx2"), jlcxx::arg("Dz")    );
   }
 

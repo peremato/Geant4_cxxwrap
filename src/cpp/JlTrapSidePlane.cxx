@@ -17,7 +17,7 @@ struct JlTrapSidePlane: public Wrapper {
 
   JlTrapSidePlane(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type TrapSidePlane (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:88:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:88:8
     jlcxx::TypeWrapper<TrapSidePlane>  t = jlModule.add_type<TrapSidePlane>("TrapSidePlane");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<TrapSidePlane>>(new jlcxx::TypeWrapper<TrapSidePlane>(jlModule, t));
   }
@@ -27,13 +27,13 @@ struct JlTrapSidePlane: public Wrapper {
     t.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
 
     DEBUG_MSG("Adding a methods  to provide read access to the field a (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:14
     // signature to use in the veto list: TrapSidePlane::a
     t.method("a", [](const TrapSidePlane& a) -> G4double { return a.a; }, jlcxx::arg("this"));
     t.method("a", [](TrapSidePlane& a) -> G4double { return a.a; }, jlcxx::arg("this"));
     t.method("a", [](const TrapSidePlane* a) -> G4double { return a->a; }, jlcxx::arg("this"));
     t.method("a", [](TrapSidePlane* a) -> G4double { return a->a; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:14
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:14
     // signature to use in the veto list: TrapSidePlane::a
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding a! methods to provide write access to the field a (" __HERE__ ")");
@@ -43,13 +43,13 @@ struct JlTrapSidePlane: public Wrapper {
     t.method("a!", [](TrapSidePlane* a, G4double val) -> G4double { return a->a = val; }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding b methods  to provide read access to the field b (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:17
     // signature to use in the veto list: TrapSidePlane::b
     t.method("b", [](const TrapSidePlane& a) -> G4double { return a.b; }, jlcxx::arg("this"));
     t.method("b", [](TrapSidePlane& a) -> G4double { return a.b; }, jlcxx::arg("this"));
     t.method("b", [](const TrapSidePlane* a) -> G4double { return a->b; }, jlcxx::arg("this"));
     t.method("b", [](TrapSidePlane* a) -> G4double { return a->b; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:16
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:17
     // signature to use in the veto list: TrapSidePlane::b
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding b! methods to provide write access to the field b (" __HERE__ ")");
@@ -59,13 +59,13 @@ struct JlTrapSidePlane: public Wrapper {
     t.method("b!", [](TrapSidePlane* a, G4double val) -> G4double { return a->b = val; }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding c methods  to provide read access to the field c (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:20
     // signature to use in the veto list: TrapSidePlane::c
     t.method("c", [](const TrapSidePlane& a) -> G4double { return a.c; }, jlcxx::arg("this"));
     t.method("c", [](TrapSidePlane& a) -> G4double { return a.c; }, jlcxx::arg("this"));
     t.method("c", [](const TrapSidePlane* a) -> G4double { return a->c; }, jlcxx::arg("this"));
     t.method("c", [](TrapSidePlane* a) -> G4double { return a->c; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:20
     // signature to use in the veto list: TrapSidePlane::c
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding c! methods to provide write access to the field c (" __HERE__ ")");
@@ -75,13 +75,13 @@ struct JlTrapSidePlane: public Wrapper {
     t.method("c!", [](TrapSidePlane* a, G4double val) -> G4double { return a->c = val; }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding d methods  to provide read access to the field d (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:23
     // signature to use in the veto list: TrapSidePlane::d
     t.method("d", [](const TrapSidePlane& a) -> G4double { return a.d; }, jlcxx::arg("this"));
     t.method("d", [](TrapSidePlane& a) -> G4double { return a.d; }, jlcxx::arg("this"));
     t.method("d", [](const TrapSidePlane* a) -> G4double { return a->d; }, jlcxx::arg("this"));
     t.method("d", [](TrapSidePlane* a) -> G4double { return a->d; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Trap.hh:90:20
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Trap.hh:90:23
     // signature to use in the veto list: TrapSidePlane::d
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding d! methods to provide write access to the field d (" __HERE__ ")");

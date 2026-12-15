@@ -18,7 +18,7 @@ struct JlFTFP_BERT: public Wrapper {
 
   JlFTFP_BERT(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type FTFP_BERT (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/FTFP_BERT.hh:46:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/FTFP_BERT.hh:46:7
     jlcxx::TypeWrapper<FTFP_BERT>  t = jlModule.add_type<FTFP_BERT>("FTFP_BERT",
       jlcxx::julia_base_type<G4VModularPhysicsList>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<FTFP_BERT>>(new jlcxx::TypeWrapper<FTFP_BERT>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlFTFP_BERT: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void FTFP_BERT::FTFP_BERT(G4int) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/FTFP_BERT.hh:49:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/FTFP_BERT.hh:50:5
     t.constructor<G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("ver")    );
   }
 

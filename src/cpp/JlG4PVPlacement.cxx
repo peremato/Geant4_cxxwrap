@@ -18,7 +18,7 @@ struct JlG4PVPlacement: public Wrapper {
 
   JlG4PVPlacement(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4PVPlacement (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:46:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:50:7
     jlcxx::TypeWrapper<G4PVPlacement>  t = jlModule.add_type<G4PVPlacement>("G4PVPlacement",
       jlcxx::julia_base_type<G4VPhysicalVolume>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4PVPlacement>>(new jlcxx::TypeWrapper<G4PVPlacement>(jlModule, t));
@@ -29,43 +29,43 @@ struct JlG4PVPlacement: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::G4PVPlacement(G4RotationMatrix *, const G4ThreeVector &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:71:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:75:5
     t.constructor<G4RotationMatrix *, const G4ThreeVector &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pRot"), jlcxx::arg("tlate"), jlcxx::arg("pCurrentLogical"), jlcxx::arg("pName"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo")    );
     t.constructor<G4RotationMatrix *, const G4ThreeVector &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pRot"), jlcxx::arg("tlate"), jlcxx::arg("pCurrentLogical"), jlcxx::arg("pName"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo"), jlcxx::arg("pSurfChk")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::G4PVPlacement(const G4Transform3D &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:103:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:103:5
     t.constructor<const G4Transform3D &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("Transform3D"), jlcxx::arg("pCurrentLogical"), jlcxx::arg("pName"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo")    );
     t.constructor<const G4Transform3D &, G4LogicalVolume *, const G4String &, G4LogicalVolume *, G4bool, G4int, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("Transform3D"), jlcxx::arg("pCurrentLogical"), jlcxx::arg("pName"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo"), jlcxx::arg("pSurfChk")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::G4PVPlacement(G4RotationMatrix *, const G4ThreeVector &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:116:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:112:5
     t.constructor<G4RotationMatrix *, const G4ThreeVector &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pRot"), jlcxx::arg("tlate"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo")    );
     t.constructor<G4RotationMatrix *, const G4ThreeVector &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pRot"), jlcxx::arg("tlate"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo"), jlcxx::arg("pSurfChk")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::G4PVPlacement(const G4Transform3D &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:129:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:120:5
     t.constructor<const G4Transform3D &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("Transform3D"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo")    );
     t.constructor<const G4Transform3D &, const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, G4bool, G4int, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("Transform3D"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pMany"), jlcxx::arg("pCopyNo"), jlcxx::arg("pSurfChk")    );
 
     DEBUG_MSG("Adding wrapper for G4int G4PVPlacement::GetCopyNo() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4PVPlacement::GetCopyNo()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:158:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:145:18
     t.method("GetCopyNo", [](G4PVPlacement const& a)->G4int { return a.GetCopyNo(); }, jlcxx::arg("this"));
     t.method("GetCopyNo", [](G4PVPlacement const* a)->G4int { return a->GetCopyNo(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::SetCopyNo(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4PVPlacement::SetCopyNo(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:159:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:146:10
     t.method("SetCopyNo", [](G4PVPlacement& a, G4int arg0)->void { a.SetCopyNo(arg0); }, jlcxx::arg("this"), jlcxx::arg("CopyNo"));
     t.method("SetCopyNo", [](G4PVPlacement* a, G4int arg0)->void { a->SetCopyNo(arg0); }, jlcxx::arg("this"), jlcxx::arg("CopyNo"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVPlacement::CheckOverlaps(G4int, G4double, G4bool, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVPlacement::CheckOverlaps(G4int, G4double, G4bool, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:175:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:162:12
     t.method("CheckOverlaps", [](G4PVPlacement& a)->G4bool { return a.CheckOverlaps(); }, jlcxx::arg("this"));
     t.method("CheckOverlaps", [](G4PVPlacement& a, G4int arg0)->G4bool { return a.CheckOverlaps(arg0); }, jlcxx::arg("this"), jlcxx::arg("res"));
     t.method("CheckOverlaps", [](G4PVPlacement& a, G4int arg0, G4double arg1)->G4bool { return a.CheckOverlaps(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("res"), jlcxx::arg("tol"));
@@ -79,49 +79,49 @@ struct JlG4PVPlacement: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVPlacement::IsMany() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVPlacement::IsMany()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:181:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:168:12
     t.method("IsMany", [](G4PVPlacement const& a)->G4bool { return a.IsMany(); }, jlcxx::arg("this"));
     t.method("IsMany", [](G4PVPlacement const* a)->G4bool { return a->IsMany(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVPlacement::IsReplicated() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVPlacement::IsReplicated()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:182:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:169:12
     t.method("IsReplicated", [](G4PVPlacement const& a)->G4bool { return a.IsReplicated(); }, jlcxx::arg("this"));
     t.method("IsReplicated", [](G4PVPlacement const* a)->G4bool { return a->IsReplicated(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVPlacement::IsParameterised() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVPlacement::IsParameterised()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:183:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:170:12
     t.method("IsParameterised", [](G4PVPlacement const& a)->G4bool { return a.IsParameterised(); }, jlcxx::arg("this"));
     t.method("IsParameterised", [](G4PVPlacement const* a)->G4bool { return a->IsParameterised(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VPVParameterisation * G4PVPlacement::GetParameterisation() (" __HERE__ ")");
     // signature to use in the veto list: G4VPVParameterisation * G4PVPlacement::GetParameterisation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:184:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:171:28
     t.method("GetParameterisation", [](G4PVPlacement const& a)->G4VPVParameterisation * { return a.GetParameterisation(); }, jlcxx::arg("this"));
     t.method("GetParameterisation", [](G4PVPlacement const* a)->G4VPVParameterisation * { return a->GetParameterisation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4PVPlacement::GetReplicationData(EAxis &, G4int &, G4double &, G4double &, G4bool &) (" __HERE__ ")");
     // signature to use in the veto list: void G4PVPlacement::GetReplicationData(EAxis &, G4int &, G4double &, G4double &, G4bool &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:185:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:172:10
     t.method("GetReplicationData", [](G4PVPlacement const& a, EAxis & arg0, G4int & arg1, G4double & arg2, G4double & arg3, G4bool & arg4)->void { a.GetReplicationData(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("axis"), jlcxx::arg("nReplicas"), jlcxx::arg("width"), jlcxx::arg("offset"), jlcxx::arg("consuming"));
     t.method("GetReplicationData", [](G4PVPlacement const* a, EAxis & arg0, G4int & arg1, G4double & arg2, G4double & arg3, G4bool & arg4)->void { a->GetReplicationData(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("axis"), jlcxx::arg("nReplicas"), jlcxx::arg("width"), jlcxx::arg("offset"), jlcxx::arg("consuming"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVPlacement::IsRegularStructure() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVPlacement::IsRegularStructure()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:194:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:178:12
     t.method("IsRegularStructure", [](G4PVPlacement const& a)->G4bool { return a.IsRegularStructure(); }, jlcxx::arg("this"));
     t.method("IsRegularStructure", [](G4PVPlacement const* a)->G4bool { return a->IsRegularStructure(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4PVPlacement::GetRegularStructureId() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4PVPlacement::GetRegularStructureId()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:195:11
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:179:11
     t.method("GetRegularStructureId", [](G4PVPlacement const& a)->G4int { return a.GetRegularStructureId(); }, jlcxx::arg("this"));
     t.method("GetRegularStructureId", [](G4PVPlacement const* a)->G4int { return a->GetRegularStructureId(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for EVolume G4PVPlacement::VolumeType() (" __HERE__ ")");
     // signature to use in the veto list: EVolume G4PVPlacement::VolumeType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVPlacement.hh:200:13
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVPlacement.hh:184:13
     t.method("VolumeType", [](G4PVPlacement const& a)->EVolume { return a.VolumeType(); }, jlcxx::arg("this"));
     t.method("VolumeType", [](G4PVPlacement const* a)->EVolume { return a->VolumeType(); }, jlcxx::arg("this"));
   }

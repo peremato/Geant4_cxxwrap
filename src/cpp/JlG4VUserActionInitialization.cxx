@@ -17,7 +17,7 @@ struct JlG4VUserActionInitialization: public Wrapper {
 
   JlG4VUserActionInitialization(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VUserActionInitialization (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserActionInitialization.hh:58:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserActionInitialization.hh:58:7
     jlcxx::TypeWrapper<G4VUserActionInitialization>  t = jlModule.add_type<G4VUserActionInitialization>("G4VUserActionInitialization");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VUserActionInitialization>>(new jlcxx::TypeWrapper<G4VUserActionInitialization>(jlModule, t));
   }
@@ -27,19 +27,19 @@ struct JlG4VUserActionInitialization: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4VUserActionInitialization::Build() (" __HERE__ ")");
     // signature to use in the veto list: void G4VUserActionInitialization::Build()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserActionInitialization.hh:66:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserActionInitialization.hh:67:18
     t.method("Build", [](G4VUserActionInitialization const& a)->void { a.Build(); }, jlcxx::arg("this"));
     t.method("Build", [](G4VUserActionInitialization const* a)->void { a->Build(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4VUserActionInitialization::BuildForMaster() (" __HERE__ ")");
     // signature to use in the veto list: void G4VUserActionInitialization::BuildForMaster()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserActionInitialization.hh:73:18
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserActionInitialization.hh:74:18
     t.method("BuildForMaster", [](G4VUserActionInitialization const& a)->void { a.BuildForMaster(); }, jlcxx::arg("this"));
     t.method("BuildForMaster", [](G4VUserActionInitialization const* a)->void { a->BuildForMaster(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VSteppingVerbose * G4VUserActionInitialization::InitializeSteppingVerbose() (" __HERE__ ")");
     // signature to use in the veto list: G4VSteppingVerbose * G4VUserActionInitialization::InitializeSteppingVerbose()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4VUserActionInitialization.hh:81:33
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4VUserActionInitialization.hh:82:33
     t.method("InitializeSteppingVerbose", [](G4VUserActionInitialization const& a)->G4VSteppingVerbose * { return a.InitializeSteppingVerbose(); }, jlcxx::arg("this"));
     t.method("InitializeSteppingVerbose", [](G4VUserActionInitialization const* a)->G4VSteppingVerbose * { return a->InitializeSteppingVerbose(); }, jlcxx::arg("this"));
   }

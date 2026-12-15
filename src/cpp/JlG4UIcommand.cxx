@@ -17,7 +17,7 @@ struct JlG4UIcommand: public Wrapper {
 
   JlG4UIcommand(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4UIcommand (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4UIcommand.hh:50:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4UIcommand.hh:50:7
     jlcxx::TypeWrapper<G4UIcommand>  t = jlModule.add_type<G4UIcommand>("G4UIcommand");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4UIcommand>>(new jlcxx::TypeWrapper<G4UIcommand>(jlModule, t));
   }

@@ -18,7 +18,7 @@ struct JlG4PVParameterised: public Wrapper {
 
   JlG4PVParameterised(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4PVParameterised (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:49:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:51:7
     jlcxx::TypeWrapper<G4PVParameterised>  t = jlModule.add_type<G4PVParameterised>("G4PVParameterised",
       jlcxx::julia_base_type<G4PVReplica>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4PVParameterised>>(new jlcxx::TypeWrapper<G4PVParameterised>(jlModule, t));
@@ -29,49 +29,49 @@ struct JlG4PVParameterised: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4PVParameterised::G4PVParameterised(const G4String &, G4LogicalVolume *, G4LogicalVolume *, const EAxis, const G4int, G4VPVParameterisation *, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:66:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:68:5
     t.constructor<const G4String &, G4LogicalVolume *, G4LogicalVolume *, const EAxis, const G4int, G4VPVParameterisation *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pAxis"), jlcxx::arg("nReplicas"), jlcxx::arg("pParam")    );
     t.constructor<const G4String &, G4LogicalVolume *, G4LogicalVolume *, const EAxis, const G4int, G4VPVParameterisation *, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMotherLogical"), jlcxx::arg("pAxis"), jlcxx::arg("nReplicas"), jlcxx::arg("pParam"), jlcxx::arg("pSurfChk")    );
 
 
     DEBUG_MSG("Adding wrapper for void G4PVParameterised::G4PVParameterised(const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, const EAxis, const G4int, G4VPVParameterisation *, G4bool) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:86:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:84:5
     t.constructor<const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, const EAxis, const G4int, G4VPVParameterisation *>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pAxis"), jlcxx::arg("nReplicas"), jlcxx::arg("pParam")    );
     t.constructor<const G4String &, G4LogicalVolume *, G4VPhysicalVolume *, const EAxis, const G4int, G4VPVParameterisation *, G4bool>(/*finalize=*/jlcxx::finalize_policy::no, jlcxx::arg("this"), jlcxx::arg("pName"), jlcxx::arg("pLogical"), jlcxx::arg("pMother"), jlcxx::arg("pAxis"), jlcxx::arg("nReplicas"), jlcxx::arg("pParam"), jlcxx::arg("pSurfChk")    );
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVParameterised::IsParameterised() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVParameterised::IsParameterised()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:109:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:103:12
     t.method("IsParameterised", [](G4PVParameterised const& a)->G4bool { return a.IsParameterised(); }, jlcxx::arg("this"));
     t.method("IsParameterised", [](G4PVParameterised const* a)->G4bool { return a->IsParameterised(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for EVolume G4PVParameterised::VolumeType() (" __HERE__ ")");
     // signature to use in the veto list: EVolume G4PVParameterised::VolumeType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:114:13
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:108:13
     t.method("VolumeType", [](G4PVParameterised const& a)->EVolume { return a.VolumeType(); }, jlcxx::arg("this"));
     t.method("VolumeType", [](G4PVParameterised const* a)->EVolume { return a->VolumeType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4VPVParameterisation * G4PVParameterised::GetParameterisation() (" __HERE__ ")");
     // signature to use in the veto list: G4VPVParameterisation * G4PVParameterised::GetParameterisation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:119:28
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:113:28
     t.method("GetParameterisation", [](G4PVParameterised const& a)->G4VPVParameterisation * { return a.GetParameterisation(); }, jlcxx::arg("this"));
     t.method("GetParameterisation", [](G4PVParameterised const* a)->G4VPVParameterisation * { return a->GetParameterisation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4PVParameterised::GetReplicationData(EAxis &, G4int &, G4double &, G4double &, G4bool &) (" __HERE__ ")");
     // signature to use in the veto list: void G4PVParameterised::GetReplicationData(EAxis &, G4int &, G4double &, G4double &, G4bool &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:130:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:124:10
     t.method("GetReplicationData", [](G4PVParameterised const& a, EAxis & arg0, G4int & arg1, G4double & arg2, G4double & arg3, G4bool & arg4)->void { a.GetReplicationData(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("axis"), jlcxx::arg("nReplicas"), jlcxx::arg("width"), jlcxx::arg("offset"), jlcxx::arg("consuming"));
     t.method("GetReplicationData", [](G4PVParameterised const* a, EAxis & arg0, G4int & arg1, G4double & arg2, G4double & arg3, G4bool & arg4)->void { a->GetReplicationData(arg0, arg1, arg2, arg3, arg4); }, jlcxx::arg("this"), jlcxx::arg("axis"), jlcxx::arg("nReplicas"), jlcxx::arg("width"), jlcxx::arg("offset"), jlcxx::arg("consuming"));
 
     DEBUG_MSG("Adding wrapper for void G4PVParameterised::SetRegularStructureId(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4PVParameterised::SetRegularStructureId(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:139:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:130:10
     t.method("SetRegularStructureId", [](G4PVParameterised& a, G4int arg0)->void { a.SetRegularStructureId(arg0); }, jlcxx::arg("this"), jlcxx::arg("code"));
     t.method("SetRegularStructureId", [](G4PVParameterised* a, G4int arg0)->void { a->SetRegularStructureId(arg0); }, jlcxx::arg("this"), jlcxx::arg("code"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4PVParameterised::CheckOverlaps(G4int, G4double, G4bool, G4int) (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4PVParameterised::CheckOverlaps(G4int, G4double, G4bool, G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4PVParameterised.hh:155:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4PVParameterised.hh:146:12
     t.method("CheckOverlaps", [](G4PVParameterised& a)->G4bool { return a.CheckOverlaps(); }, jlcxx::arg("this"));
     t.method("CheckOverlaps", [](G4PVParameterised& a, G4int arg0)->G4bool { return a.CheckOverlaps(arg0); }, jlcxx::arg("this"), jlcxx::arg("res"));
     t.method("CheckOverlaps", [](G4PVParameterised& a, G4int arg0, G4double arg1)->G4bool { return a.CheckOverlaps(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("res"), jlcxx::arg("tol"));

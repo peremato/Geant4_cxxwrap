@@ -18,7 +18,7 @@ struct JlHepPolyhedronTrd2: public Wrapper {
 
   JlHepPolyhedronTrd2(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepPolyhedronTrd2 (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:447:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:447:7
     jlcxx::TypeWrapper<HepPolyhedronTrd2>  t = jlModule.add_type<HepPolyhedronTrd2>("HepPolyhedronTrd2",
       jlcxx::julia_base_type<HepPolyhedron>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepPolyhedronTrd2>>(new jlcxx::TypeWrapper<HepPolyhedronTrd2>(jlModule, t));
@@ -29,7 +29,7 @@ struct JlHepPolyhedronTrd2: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepPolyhedronTrd2::HepPolyhedronTrd2(G4double, G4double, G4double, G4double, G4double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:450:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:450:3
     t.constructor<G4double, G4double, G4double, G4double, G4double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("Dx1"), jlcxx::arg("Dx2"), jlcxx::arg("Dy1"), jlcxx::arg("Dy2"), jlcxx::arg("Dz")    );
   }
 

@@ -17,7 +17,7 @@ struct JlCLHEP_HepRep4x4Symmetric: public Wrapper {
 
   JlCLHEP_HepRep4x4Symmetric(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type CLHEP::HepRep4x4Symmetric (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Vector/RotationInterfaces.h:366:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Vector/RotationInterfaces.h:366:8
     jlcxx::TypeWrapper<CLHEP::HepRep4x4Symmetric>  t = jlModule.add_type<CLHEP::HepRep4x4Symmetric>("CLHEP!HepRep4x4Symmetric");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<CLHEP::HepRep4x4Symmetric>>(new jlcxx::TypeWrapper<CLHEP::HepRep4x4Symmetric>(jlModule, t));
   }

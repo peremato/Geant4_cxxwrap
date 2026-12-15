@@ -17,7 +17,7 @@ struct JlG4RegionData: public Wrapper {
 
   JlG4RegionData(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4RegionData (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:63:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:65:7
     jlcxx::TypeWrapper<G4RegionData>  t = jlModule.add_type<G4RegionData>("G4RegionData");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4RegionData>>(new jlcxx::TypeWrapper<G4RegionData>(jlModule, t));
   }
@@ -28,18 +28,18 @@ struct JlG4RegionData: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4RegionData::initialize() (" __HERE__ ")");
     // signature to use in the veto list: void G4RegionData::initialize()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:67:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:69:10
     t.method("initialize", [](G4RegionData& a)->void { a.initialize(); }, jlcxx::arg("this"));
     t.method("initialize", [](G4RegionData* a)->void { a->initialize(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding fFastSimulationManager methods  to provide read access to the field fFastSimulationManager (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:73:30
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:75:30
     // signature to use in the veto list: G4RegionData::fFastSimulationManager
     t.method("fFastSimulationManager", [](const G4RegionData& a) -> G4FastSimulationManager * { return a.fFastSimulationManager; }, jlcxx::arg("this"));
     t.method("fFastSimulationManager", [](G4RegionData& a) -> G4FastSimulationManager * { return a.fFastSimulationManager; }, jlcxx::arg("this"));
     t.method("fFastSimulationManager", [](const G4RegionData* a) -> G4FastSimulationManager * { return a->fFastSimulationManager; }, jlcxx::arg("this"));
     t.method("fFastSimulationManager", [](G4RegionData* a) -> G4FastSimulationManager * { return a->fFastSimulationManager; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:73:30
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:75:30
     // signature to use in the veto list: G4RegionData::fFastSimulationManager
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding fFastSimulationManager! methods to provide write access to the field fFastSimulationManager (" __HERE__ ")");
@@ -49,13 +49,13 @@ struct JlG4RegionData: public Wrapper {
     t.method("fFastSimulationManager!", [](G4RegionData* a, G4FastSimulationManager * val) -> G4FastSimulationManager * { return a->fFastSimulationManager = val; }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding fRegionalSteppingAction methods  to provide read access to the field fRegionalSteppingAction (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:74:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:76:27
     // signature to use in the veto list: G4RegionData::fRegionalSteppingAction
     t.method("fRegionalSteppingAction", [](const G4RegionData& a) -> G4UserSteppingAction * { return a.fRegionalSteppingAction; }, jlcxx::arg("this"));
     t.method("fRegionalSteppingAction", [](G4RegionData& a) -> G4UserSteppingAction * { return a.fRegionalSteppingAction; }, jlcxx::arg("this"));
     t.method("fRegionalSteppingAction", [](const G4RegionData* a) -> G4UserSteppingAction * { return a->fRegionalSteppingAction; }, jlcxx::arg("this"));
     t.method("fRegionalSteppingAction", [](G4RegionData* a) -> G4UserSteppingAction * { return a->fRegionalSteppingAction; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4Region.hh:74:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4Region.hh:76:27
     // signature to use in the veto list: G4RegionData::fRegionalSteppingAction
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding fRegionalSteppingAction! methods to provide write access to the field fRegionalSteppingAction (" __HERE__ ")");

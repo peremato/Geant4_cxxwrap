@@ -17,7 +17,7 @@ struct JlG4EmParameters: public Wrapper {
 
   JlG4EmParameters(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4EmParameters (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:103:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:104:7
     jlcxx::TypeWrapper<G4EmParameters>  t = jlModule.add_type<G4EmParameters>("G4EmParameters");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4EmParameters>>(new jlcxx::TypeWrapper<G4EmParameters>(jlModule, t));
   }
@@ -27,1098 +27,1170 @@ struct JlG4EmParameters: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for G4EmParameters * G4EmParameters::Instance() (" __HERE__ ")");
     // signature to use in the veto list: G4EmParameters * G4EmParameters::Instance()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:107:26
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:108:28
     module_.method("G4EmParameters!Instance", []()->G4EmParameters * { return G4EmParameters::Instance(); });
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDefaults() (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDefaults()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:111:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:112:10
     t.method("SetDefaults", [](G4EmParameters& a)->void { a.SetDefaults(); }, jlcxx::arg("this"));
     t.method("SetDefaults", [](G4EmParameters* a)->void { a->SetDefaults(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::Dump() (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::Dump()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:115:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:116:10
     t.method("Dump", [](G4EmParameters& a)->void { a.Dump(); }, jlcxx::arg("this"));
     t.method("Dump", [](G4EmParameters* a)->void { a->Dump(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLossFluctuations(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLossFluctuations(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:119:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:120:10
     t.method("SetLossFluctuations", [](G4EmParameters& a, G4bool arg0)->void { a.SetLossFluctuations(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLossFluctuations", [](G4EmParameters* a, G4bool arg0)->void { a->SetLossFluctuations(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::LossFluctuation() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::LossFluctuation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:120:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:121:12
     t.method("LossFluctuation", [](G4EmParameters const& a)->G4bool { return a.LossFluctuation(); }, jlcxx::arg("this"));
     t.method("LossFluctuation", [](G4EmParameters const* a)->G4bool { return a->LossFluctuation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetBuildCSDARange(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetBuildCSDARange(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:122:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:123:10
     t.method("SetBuildCSDARange", [](G4EmParameters& a, G4bool arg0)->void { a.SetBuildCSDARange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetBuildCSDARange", [](G4EmParameters* a, G4bool arg0)->void { a->SetBuildCSDARange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::BuildCSDARange() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::BuildCSDARange()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:123:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:124:12
     t.method("BuildCSDARange", [](G4EmParameters const& a)->G4bool { return a.BuildCSDARange(); }, jlcxx::arg("this"));
     t.method("BuildCSDARange", [](G4EmParameters const* a)->G4bool { return a->BuildCSDARange(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLPM(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLPM(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:125:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:126:10
     t.method("SetLPM", [](G4EmParameters& a, G4bool arg0)->void { a.SetLPM(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLPM", [](G4EmParameters* a, G4bool arg0)->void { a->SetLPM(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::LPM() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::LPM()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:126:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:127:12
     t.method("LPM", [](G4EmParameters const& a)->G4bool { return a.LPM(); }, jlcxx::arg("this"));
     t.method("LPM", [](G4EmParameters const* a)->G4bool { return a->LPM(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseCutAsFinalRange(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetUseCutAsFinalRange(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:128:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:129:10
     t.method("SetUseCutAsFinalRange", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseCutAsFinalRange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetUseCutAsFinalRange", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseCutAsFinalRange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseCutAsFinalRange() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseCutAsFinalRange()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:129:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:130:12
     t.method("UseCutAsFinalRange", [](G4EmParameters const& a)->G4bool { return a.UseCutAsFinalRange(); }, jlcxx::arg("this"));
     t.method("UseCutAsFinalRange", [](G4EmParameters const* a)->G4bool { return a->UseCutAsFinalRange(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetApplyCuts(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetApplyCuts(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:131:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:132:10
     t.method("SetApplyCuts", [](G4EmParameters& a, G4bool arg0)->void { a.SetApplyCuts(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetApplyCuts", [](G4EmParameters* a, G4bool arg0)->void { a->SetApplyCuts(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::ApplyCuts() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::ApplyCuts()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:132:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:133:12
     t.method("ApplyCuts", [](G4EmParameters const& a)->G4bool { return a.ApplyCuts(); }, jlcxx::arg("this"));
     t.method("ApplyCuts", [](G4EmParameters const* a)->G4bool { return a->ApplyCuts(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetFluo(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetFluo(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:134:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:135:10
     t.method("SetFluo", [](G4EmParameters& a, G4bool arg0)->void { a.SetFluo(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetFluo", [](G4EmParameters* a, G4bool arg0)->void { a->SetFluo(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::Fluo() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::Fluo()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:135:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:136:12
     t.method("Fluo", [](G4EmParameters const& a)->G4bool { return a.Fluo(); }, jlcxx::arg("this"));
     t.method("Fluo", [](G4EmParameters const* a)->G4bool { return a->Fluo(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4EmFluoDirectory G4EmParameters::FluoDirectory() (" __HERE__ ")");
     // signature to use in the veto list: G4EmFluoDirectory G4EmParameters::FluoDirectory()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:137:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:138:23
     t.method("FluoDirectory", [](G4EmParameters const& a)->G4EmFluoDirectory { return a.FluoDirectory(); }, jlcxx::arg("this"));
     t.method("FluoDirectory", [](G4EmParameters const* a)->G4EmFluoDirectory { return a->FluoDirectory(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetFluoDirectory(G4EmFluoDirectory) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetFluoDirectory(G4EmFluoDirectory)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:139:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:140:10
     t.method("SetFluoDirectory", [](G4EmParameters& a, G4EmFluoDirectory arg0)->void { a.SetFluoDirectory(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetFluoDirectory", [](G4EmParameters* a, G4EmFluoDirectory arg0)->void { a->SetFluoDirectory(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetBeardenFluoDir(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetBeardenFluoDir(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:140:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:141:10
     t.method("SetBeardenFluoDir", [](G4EmParameters& a, G4bool arg0)->void { a.SetBeardenFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetBeardenFluoDir", [](G4EmParameters* a, G4bool arg0)->void { a->SetBeardenFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetANSTOFluoDir(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetANSTOFluoDir(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:141:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:142:10
     t.method("SetANSTOFluoDir", [](G4EmParameters& a, G4bool arg0)->void { a.SetANSTOFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetANSTOFluoDir", [](G4EmParameters* a, G4bool arg0)->void { a->SetANSTOFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetXDB_EADLFluoDir(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetXDB_EADLFluoDir(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:142:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:143:10
     t.method("SetXDB_EADLFluoDir", [](G4EmParameters& a, G4bool arg0)->void { a.SetXDB_EADLFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetXDB_EADLFluoDir", [](G4EmParameters* a, G4bool arg0)->void { a->SetXDB_EADLFluoDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::BeardenFluoDir() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::BeardenFluoDir()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:144:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:145:12
     t.method("BeardenFluoDir", [](G4EmParameters& a)->G4bool { return a.BeardenFluoDir(); }, jlcxx::arg("this"));
     t.method("BeardenFluoDir", [](G4EmParameters* a)->G4bool { return a->BeardenFluoDir(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::ANSTOFluoDir() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::ANSTOFluoDir()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:145:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:146:12
     t.method("ANSTOFluoDir", [](G4EmParameters& a)->G4bool { return a.ANSTOFluoDir(); }, jlcxx::arg("this"));
     t.method("ANSTOFluoDir", [](G4EmParameters* a)->G4bool { return a->ANSTOFluoDir(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetAuger(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetAuger(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:147:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:148:10
     t.method("SetAuger", [](G4EmParameters& a, G4bool arg0)->void { a.SetAuger(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetAuger", [](G4EmParameters* a, G4bool arg0)->void { a->SetAuger(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetAugerCascade(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetAugerCascade(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:148:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:149:10
     t.method("SetAugerCascade", [](G4EmParameters& a, G4bool arg0)->void { a.SetAugerCascade(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetAugerCascade", [](G4EmParameters* a, G4bool arg0)->void { a->SetAugerCascade(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::Auger() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::Auger()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:149:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:150:12
     t.method("Auger", [](G4EmParameters const& a)->G4bool { return a.Auger(); }, jlcxx::arg("this"));
     t.method("Auger", [](G4EmParameters const* a)->G4bool { return a->Auger(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::AugerCascade() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::AugerCascade()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:150:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:151:12
     t.method("AugerCascade", [](G4EmParameters const& a)->G4bool { return a.AugerCascade(); }, jlcxx::arg("this"));
     t.method("AugerCascade", [](G4EmParameters const* a)->G4bool { return a->AugerCascade(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetPixe(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetPixe(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:152:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:153:10
     t.method("SetPixe", [](G4EmParameters& a, G4bool arg0)->void { a.SetPixe(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetPixe", [](G4EmParameters* a, G4bool arg0)->void { a->SetPixe(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::Pixe() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::Pixe()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:153:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:154:12
     t.method("Pixe", [](G4EmParameters const& a)->G4bool { return a.Pixe(); }, jlcxx::arg("this"));
     t.method("Pixe", [](G4EmParameters const* a)->G4bool { return a->Pixe(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDeexcitationIgnoreCut(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDeexcitationIgnoreCut(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:155:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:156:10
     t.method("SetDeexcitationIgnoreCut", [](G4EmParameters& a, G4bool arg0)->void { a.SetDeexcitationIgnoreCut(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetDeexcitationIgnoreCut", [](G4EmParameters* a, G4bool arg0)->void { a->SetDeexcitationIgnoreCut(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::DeexcitationIgnoreCut() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::DeexcitationIgnoreCut()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:156:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:157:12
     t.method("DeexcitationIgnoreCut", [](G4EmParameters const& a)->G4bool { return a.DeexcitationIgnoreCut(); }, jlcxx::arg("this"));
     t.method("DeexcitationIgnoreCut", [](G4EmParameters const* a)->G4bool { return a->DeexcitationIgnoreCut(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLateralDisplacement(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLateralDisplacement(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:158:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:159:10
     t.method("SetLateralDisplacement", [](G4EmParameters& a, G4bool arg0)->void { a.SetLateralDisplacement(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLateralDisplacement", [](G4EmParameters* a, G4bool arg0)->void { a->SetLateralDisplacement(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::LateralDisplacement() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::LateralDisplacement()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:159:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:160:12
     t.method("LateralDisplacement", [](G4EmParameters const& a)->G4bool { return a.LateralDisplacement(); }, jlcxx::arg("this"));
     t.method("LateralDisplacement", [](G4EmParameters const* a)->G4bool { return a->LateralDisplacement(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLateralDisplacementAlg96(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLateralDisplacementAlg96(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:161:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:162:10
     t.method("SetLateralDisplacementAlg96", [](G4EmParameters& a, G4bool arg0)->void { a.SetLateralDisplacementAlg96(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLateralDisplacementAlg96", [](G4EmParameters* a, G4bool arg0)->void { a->SetLateralDisplacementAlg96(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::LateralDisplacementAlg96() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::LateralDisplacementAlg96()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:162:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:163:12
     t.method("LateralDisplacementAlg96", [](G4EmParameters const& a)->G4bool { return a.LateralDisplacementAlg96(); }, jlcxx::arg("this"));
     t.method("LateralDisplacementAlg96", [](G4EmParameters const* a)->G4bool { return a->LateralDisplacementAlg96(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMuHadLateralDisplacement(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMuHadLateralDisplacement(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:164:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:165:10
     t.method("SetMuHadLateralDisplacement", [](G4EmParameters& a, G4bool arg0)->void { a.SetMuHadLateralDisplacement(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMuHadLateralDisplacement", [](G4EmParameters* a, G4bool arg0)->void { a->SetMuHadLateralDisplacement(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::MuHadLateralDisplacement() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::MuHadLateralDisplacement()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:165:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:166:12
     t.method("MuHadLateralDisplacement", [](G4EmParameters const& a)->G4bool { return a.MuHadLateralDisplacement(); }, jlcxx::arg("this"));
     t.method("MuHadLateralDisplacement", [](G4EmParameters const* a)->G4bool { return a->MuHadLateralDisplacement(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::ActivateAngularGeneratorForIonisation(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::ActivateAngularGeneratorForIonisation(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:167:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:168:10
     t.method("ActivateAngularGeneratorForIonisation", [](G4EmParameters& a, G4bool arg0)->void { a.ActivateAngularGeneratorForIonisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("ActivateAngularGeneratorForIonisation", [](G4EmParameters* a, G4bool arg0)->void { a->ActivateAngularGeneratorForIonisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseAngularGeneratorForIonisation() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseAngularGeneratorForIonisation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:168:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:169:12
     t.method("UseAngularGeneratorForIonisation", [](G4EmParameters const& a)->G4bool { return a.UseAngularGeneratorForIonisation(); }, jlcxx::arg("this"));
     t.method("UseAngularGeneratorForIonisation", [](G4EmParameters const* a)->G4bool { return a->UseAngularGeneratorForIonisation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseMottCorrection(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetUseMottCorrection(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:170:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:171:10
     t.method("SetUseMottCorrection", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseMottCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetUseMottCorrection", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseMottCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseMottCorrection() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseMottCorrection()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:171:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:172:12
     t.method("UseMottCorrection", [](G4EmParameters const& a)->G4bool { return a.UseMottCorrection(); }, jlcxx::arg("this"));
     t.method("UseMottCorrection", [](G4EmParameters const* a)->G4bool { return a->UseMottCorrection(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetIntegral(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetIntegral(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:173:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:174:10
     t.method("SetIntegral", [](G4EmParameters& a, G4bool arg0)->void { a.SetIntegral(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetIntegral", [](G4EmParameters* a, G4bool arg0)->void { a->SetIntegral(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::Integral() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::Integral()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:174:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:175:12
     t.method("Integral", [](G4EmParameters const& a)->G4bool { return a.Integral(); }, jlcxx::arg("this"));
     t.method("Integral", [](G4EmParameters const* a)->G4bool { return a->Integral(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetBirksActive(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetBirksActive(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:176:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:177:10
     t.method("SetBirksActive", [](G4EmParameters& a, G4bool arg0)->void { a.SetBirksActive(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetBirksActive", [](G4EmParameters* a, G4bool arg0)->void { a->SetBirksActive(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::BirksActive() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::BirksActive()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:177:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:178:12
     t.method("BirksActive", [](G4EmParameters const& a)->G4bool { return a.BirksActive(); }, jlcxx::arg("this"));
     t.method("BirksActive", [](G4EmParameters const* a)->G4bool { return a->BirksActive(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseICRU90Data(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetUseICRU90Data(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:179:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:180:10
     t.method("SetUseICRU90Data", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseICRU90Data(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetUseICRU90Data", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseICRU90Data(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseICRU90Data() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseICRU90Data()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:180:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:181:12
     t.method("UseICRU90Data", [](G4EmParameters const& a)->G4bool { return a.UseICRU90Data(); }, jlcxx::arg("this"));
     t.method("UseICRU90Data", [](G4EmParameters const* a)->G4bool { return a->UseICRU90Data(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetFluctuationType(G4EmFluctuationType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetFluctuationType(G4EmFluctuationType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:182:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:183:10
     t.method("SetFluctuationType", [](G4EmParameters& a, G4EmFluctuationType arg0)->void { a.SetFluctuationType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetFluctuationType", [](G4EmParameters* a, G4EmFluctuationType arg0)->void { a->SetFluctuationType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4EmFluctuationType G4EmParameters::FluctuationType() (" __HERE__ ")");
     // signature to use in the veto list: G4EmFluctuationType G4EmParameters::FluctuationType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:183:23
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:184:25
     t.method("FluctuationType", [](G4EmParameters const& a)->G4EmFluctuationType { return a.FluctuationType(); }, jlcxx::arg("this"));
     t.method("FluctuationType", [](G4EmParameters const* a)->G4EmFluctuationType { return a->FluctuationType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetPositronAtRestModelType(G4PositronAtRestModelType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetPositronAtRestModelType(G4PositronAtRestModelType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:185:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:186:10
     t.method("SetPositronAtRestModelType", [](G4EmParameters& a, G4PositronAtRestModelType arg0)->void { a.SetPositronAtRestModelType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetPositronAtRestModelType", [](G4EmParameters* a, G4PositronAtRestModelType arg0)->void { a->SetPositronAtRestModelType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4PositronAtRestModelType G4EmParameters::PositronAtRestModelType() (" __HERE__ ")");
     // signature to use in the veto list: G4PositronAtRestModelType G4EmParameters::PositronAtRestModelType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:186:29
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:187:31
     t.method("PositronAtRestModelType", [](G4EmParameters const& a)->G4PositronAtRestModelType { return a.PositronAtRestModelType(); }, jlcxx::arg("this"));
     t.method("PositronAtRestModelType", [](G4EmParameters const* a)->G4PositronAtRestModelType { return a->PositronAtRestModelType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDNAFast(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDNAFast(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:188:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:189:10
     t.method("SetDNAFast", [](G4EmParameters& a, G4bool arg0)->void { a.SetDNAFast(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetDNAFast", [](G4EmParameters* a, G4bool arg0)->void { a->SetDNAFast(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::DNAFast() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::DNAFast()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:189:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:190:12
     t.method("DNAFast", [](G4EmParameters const& a)->G4bool { return a.DNAFast(); }, jlcxx::arg("this"));
     t.method("DNAFast", [](G4EmParameters const* a)->G4bool { return a->DNAFast(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDNAStationary(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDNAStationary(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:191:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:192:10
     t.method("SetDNAStationary", [](G4EmParameters& a, G4bool arg0)->void { a.SetDNAStationary(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetDNAStationary", [](G4EmParameters* a, G4bool arg0)->void { a->SetDNAStationary(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::DNAStationary() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::DNAStationary()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:192:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:193:12
     t.method("DNAStationary", [](G4EmParameters const& a)->G4bool { return a.DNAStationary(); }, jlcxx::arg("this"));
     t.method("DNAStationary", [](G4EmParameters const* a)->G4bool { return a->DNAStationary(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDNAElectronMsc(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDNAElectronMsc(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:194:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:195:10
     t.method("SetDNAElectronMsc", [](G4EmParameters& a, G4bool arg0)->void { a.SetDNAElectronMsc(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetDNAElectronMsc", [](G4EmParameters* a, G4bool arg0)->void { a->SetDNAElectronMsc(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::DNAElectronMsc() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::DNAElectronMsc()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:195:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:196:12
     t.method("DNAElectronMsc", [](G4EmParameters const& a)->G4bool { return a.DNAElectronMsc(); }, jlcxx::arg("this"));
     t.method("DNAElectronMsc", [](G4EmParameters const* a)->G4bool { return a->DNAElectronMsc(); }, jlcxx::arg("this"));
 
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDNAMultipleIonisation(G4bool) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetDNAMultipleIonisation(G4bool)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:198:10
+    t.method("SetDNAMultipleIonisation", [](G4EmParameters& a, G4bool arg0)->void { a.SetDNAMultipleIonisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetDNAMultipleIonisation", [](G4EmParameters* a, G4bool arg0)->void { a->SetDNAMultipleIonisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+
+    DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::DNAMultipleIonisation() (" __HERE__ ")");
+    // signature to use in the veto list: G4bool G4EmParameters::DNAMultipleIonisation()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:199:12
+    t.method("DNAMultipleIonisation", [](G4EmParameters const& a)->G4bool { return a.DNAMultipleIonisation(); }, jlcxx::arg("this"));
+    t.method("DNAMultipleIonisation", [](G4EmParameters const* a)->G4bool { return a->DNAMultipleIonisation(); }, jlcxx::arg("this"));
+
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetGeneralProcessActive(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetGeneralProcessActive(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:199:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:203:10
     t.method("SetGeneralProcessActive", [](G4EmParameters& a, G4bool arg0)->void { a.SetGeneralProcessActive(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetGeneralProcessActive", [](G4EmParameters* a, G4bool arg0)->void { a->SetGeneralProcessActive(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::GeneralProcessActive() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::GeneralProcessActive()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:200:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:204:12
     t.method("GeneralProcessActive", [](G4EmParameters const& a)->G4bool { return a.GeneralProcessActive(); }, jlcxx::arg("this"));
     t.method("GeneralProcessActive", [](G4EmParameters const* a)->G4bool { return a->GeneralProcessActive(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetEnableSamplingTable(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetEnableSamplingTable(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:202:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:206:10
     t.method("SetEnableSamplingTable", [](G4EmParameters& a, G4bool arg0)->void { a.SetEnableSamplingTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetEnableSamplingTable", [](G4EmParameters* a, G4bool arg0)->void { a->SetEnableSamplingTable(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::EnableSamplingTable() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::EnableSamplingTable()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:203:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:207:12
     t.method("EnableSamplingTable", [](G4EmParameters const& a)->G4bool { return a.EnableSamplingTable(); }, jlcxx::arg("this"));
     t.method("EnableSamplingTable", [](G4EmParameters const* a)->G4bool { return a->EnableSamplingTable(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetEnablePolarisation(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetEnablePolarisation(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:205:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:209:10
     t.method("SetEnablePolarisation", [](G4EmParameters& a, G4bool arg0)->void { a.SetEnablePolarisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetEnablePolarisation", [](G4EmParameters* a, G4bool arg0)->void { a->SetEnablePolarisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::EnablePolarisation() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::EnablePolarisation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:206:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:210:12
     t.method("EnablePolarisation", [](G4EmParameters const& a)->G4bool { return a.EnablePolarisation(); }, jlcxx::arg("this"));
     t.method("EnablePolarisation", [](G4EmParameters const* a)->G4bool { return a->EnablePolarisation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::GetDirectionalSplitting() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::GetDirectionalSplitting()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:208:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:212:12
     t.method("GetDirectionalSplitting", [](G4EmParameters const& a)->G4bool { return a.GetDirectionalSplitting(); }, jlcxx::arg("this"));
     t.method("GetDirectionalSplitting", [](G4EmParameters const* a)->G4bool { return a->GetDirectionalSplitting(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDirectionalSplitting(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDirectionalSplitting(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:209:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:213:10
     t.method("SetDirectionalSplitting", [](G4EmParameters& a, G4bool arg0)->void { a.SetDirectionalSplitting(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetDirectionalSplitting", [](G4EmParameters* a, G4bool arg0)->void { a->SetDirectionalSplitting(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::QuantumEntanglement() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::QuantumEntanglement()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:211:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:215:12
     t.method("QuantumEntanglement", [](G4EmParameters const& a)->G4bool { return a.QuantumEntanglement(); }, jlcxx::arg("this"));
     t.method("QuantumEntanglement", [](G4EmParameters const* a)->G4bool { return a->QuantumEntanglement(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetQuantumEntanglement(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetQuantumEntanglement(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:212:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:216:10
     t.method("SetQuantumEntanglement", [](G4EmParameters& a, G4bool arg0)->void { a.SetQuantumEntanglement(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetQuantumEntanglement", [](G4EmParameters* a, G4bool arg0)->void { a->SetQuantumEntanglement(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::RetrieveMuDataFromFile() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::RetrieveMuDataFromFile()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:214:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:218:12
     t.method("RetrieveMuDataFromFile", [](G4EmParameters const& a)->G4bool { return a.RetrieveMuDataFromFile(); }, jlcxx::arg("this"));
     t.method("RetrieveMuDataFromFile", [](G4EmParameters const* a)->G4bool { return a->RetrieveMuDataFromFile(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetRetrieveMuDataFromFile(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetRetrieveMuDataFromFile(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:215:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:219:10
     t.method("SetRetrieveMuDataFromFile", [](G4EmParameters& a, G4bool arg0)->void { a.SetRetrieveMuDataFromFile(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetRetrieveMuDataFromFile", [](G4EmParameters* a, G4bool arg0)->void { a->SetRetrieveMuDataFromFile(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::PhotoeffectBelowKShell() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::PhotoeffectBelowKShell()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:217:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:221:12
     t.method("PhotoeffectBelowKShell", [](G4EmParameters const& a)->G4bool { return a.PhotoeffectBelowKShell(); }, jlcxx::arg("this"));
     t.method("PhotoeffectBelowKShell", [](G4EmParameters const* a)->G4bool { return a->PhotoeffectBelowKShell(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetPhotoeffectBelowKShell(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetPhotoeffectBelowKShell(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:218:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:222:10
     t.method("SetPhotoeffectBelowKShell", [](G4EmParameters& a, G4bool arg0)->void { a.SetPhotoeffectBelowKShell(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetPhotoeffectBelowKShell", [](G4EmParameters* a, G4bool arg0)->void { a->SetPhotoeffectBelowKShell(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::MscPositronCorrection() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::MscPositronCorrection()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:220:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:224:12
     t.method("MscPositronCorrection", [](G4EmParameters const& a)->G4bool { return a.MscPositronCorrection(); }, jlcxx::arg("this"));
     t.method("MscPositronCorrection", [](G4EmParameters const* a)->G4bool { return a->MscPositronCorrection(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscPositronCorrection(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscPositronCorrection(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:221:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:225:10
     t.method("SetMscPositronCorrection", [](G4EmParameters& a, G4bool arg0)->void { a.SetMscPositronCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetMscPositronCorrection", [](G4EmParameters* a, G4bool arg0)->void { a->SetMscPositronCorrection(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseEPICS2017XS() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseEPICS2017XS()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:223:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:227:12
     t.method("UseEPICS2017XS", [](G4EmParameters const& a)->G4bool { return a.UseEPICS2017XS(); }, jlcxx::arg("this"));
     t.method("UseEPICS2017XS", [](G4EmParameters const* a)->G4bool { return a->UseEPICS2017XS(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseEPICS2017XS(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetUseEPICS2017XS(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:224:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:228:10
     t.method("SetUseEPICS2017XS", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseEPICS2017XS(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetUseEPICS2017XS", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseEPICS2017XS(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::Use3GammaAnnihilationOnFly() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::Use3GammaAnnihilationOnFly()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:226:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:230:12
     t.method("Use3GammaAnnihilationOnFly", [](G4EmParameters const& a)->G4bool { return a.Use3GammaAnnihilationOnFly(); }, jlcxx::arg("this"));
     t.method("Use3GammaAnnihilationOnFly", [](G4EmParameters const* a)->G4bool { return a->Use3GammaAnnihilationOnFly(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::Set3GammaAnnihilationOnFly(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::Set3GammaAnnihilationOnFly(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:227:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:231:10
     t.method("Set3GammaAnnihilationOnFly", [](G4EmParameters& a, G4bool arg0)->void { a.Set3GammaAnnihilationOnFly(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("Set3GammaAnnihilationOnFly", [](G4EmParameters* a, G4bool arg0)->void { a->Set3GammaAnnihilationOnFly(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseRiGePairProductionModel() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::UseRiGePairProductionModel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:229:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:233:12
     t.method("UseRiGePairProductionModel", [](G4EmParameters const& a)->G4bool { return a.UseRiGePairProductionModel(); }, jlcxx::arg("this"));
     t.method("UseRiGePairProductionModel", [](G4EmParameters const* a)->G4bool { return a->UseRiGePairProductionModel(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseRiGePairProductionModel(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetUseRiGePairProductionModel(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:230:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:234:10
     t.method("SetUseRiGePairProductionModel", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseRiGePairProductionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetUseRiGePairProductionModel", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseRiGePairProductionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
+    DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::UseParallelInitialisation() (" __HERE__ ")");
+    // signature to use in the veto list: G4bool G4EmParameters::UseParallelInitialisation()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:236:12
+    t.method("UseParallelInitialisation", [](G4EmParameters const& a)->G4bool { return a.UseParallelInitialisation(); }, jlcxx::arg("this"));
+    t.method("UseParallelInitialisation", [](G4EmParameters const* a)->G4bool { return a->UseParallelInitialisation(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetUseParallelInitialisation(G4bool) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetUseParallelInitialisation(G4bool)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:237:10
+    t.method("SetUseParallelInitialisation", [](G4EmParameters& a, G4bool arg0)->void { a.SetUseParallelInitialisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
+    t.method("SetUseParallelInitialisation", [](G4EmParameters* a, G4bool arg0)->void { a->SetUseParallelInitialisation(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
+
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetOnIsolated(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetOnIsolated(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:233:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:240:10
     t.method("SetOnIsolated", [](G4EmParameters& a, G4bool arg0)->void { a.SetOnIsolated(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetOnIsolated", [](G4EmParameters* a, G4bool arg0)->void { a->SetOnIsolated(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::OnIsolated() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::OnIsolated()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:234:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:241:12
     t.method("OnIsolated", [](G4EmParameters const& a)->G4bool { return a.OnIsolated(); }, jlcxx::arg("this"));
     t.method("OnIsolated", [](G4EmParameters const* a)->G4bool { return a->OnIsolated(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::ActivateDNA() (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::ActivateDNA()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:236:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:243:10
     t.method("ActivateDNA", [](G4EmParameters& a)->void { a.ActivateDNA(); }, jlcxx::arg("this"));
     t.method("ActivateDNA", [](G4EmParameters* a)->void { a->ActivateDNA(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetIsPrintedFlag(G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetIsPrintedFlag(G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:237:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:246:10
     t.method("SetIsPrintedFlag", [](G4EmParameters& a, G4bool arg0)->void { a.SetIsPrintedFlag(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetIsPrintedFlag", [](G4EmParameters* a, G4bool arg0)->void { a->SetIsPrintedFlag(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4bool G4EmParameters::IsPrintLocked() (" __HERE__ ")");
     // signature to use in the veto list: G4bool G4EmParameters::IsPrintLocked()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:238:10
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:247:12
     t.method("IsPrintLocked", [](G4EmParameters const& a)->G4bool { return a.IsPrintLocked(); }, jlcxx::arg("this"));
     t.method("IsPrintLocked", [](G4EmParameters const* a)->G4bool { return a->IsPrintLocked(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMinEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMinEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:241:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:250:10
     t.method("SetMinEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMinEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMinEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMinEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MinKinEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MinKinEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:242:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:251:14
     t.method("MinKinEnergy", [](G4EmParameters const& a)->G4double { return a.MinKinEnergy(); }, jlcxx::arg("this"));
     t.method("MinKinEnergy", [](G4EmParameters const* a)->G4double { return a->MinKinEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMaxEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:244:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:253:10
     t.method("SetMaxEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMaxEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxKinEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MaxKinEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:245:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:254:14
     t.method("MaxKinEnergy", [](G4EmParameters const& a)->G4double { return a.MaxKinEnergy(); }, jlcxx::arg("this"));
     t.method("MaxKinEnergy", [](G4EmParameters const* a)->G4double { return a->MaxKinEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxEnergyForCSDARange(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMaxEnergyForCSDARange(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:247:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:256:10
     t.method("SetMaxEnergyForCSDARange", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxEnergyForCSDARange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMaxEnergyForCSDARange", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxEnergyForCSDARange(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxEnergyForCSDARange() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MaxEnergyForCSDARange()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:248:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:257:14
     t.method("MaxEnergyForCSDARange", [](G4EmParameters const& a)->G4double { return a.MaxEnergyForCSDARange(); }, jlcxx::arg("this"));
     t.method("MaxEnergyForCSDARange", [](G4EmParameters const* a)->G4double { return a->MaxEnergyForCSDARange(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLowestElectronEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLowestElectronEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:250:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:259:10
     t.method("SetLowestElectronEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetLowestElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLowestElectronEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetLowestElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::LowestElectronEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::LowestElectronEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:251:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:260:14
     t.method("LowestElectronEnergy", [](G4EmParameters const& a)->G4double { return a.LowestElectronEnergy(); }, jlcxx::arg("this"));
     t.method("LowestElectronEnergy", [](G4EmParameters const* a)->G4double { return a->LowestElectronEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLowestMuHadEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLowestMuHadEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:253:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:262:10
     t.method("SetLowestMuHadEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetLowestMuHadEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLowestMuHadEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetLowestMuHadEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::LowestMuHadEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::LowestMuHadEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:254:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:263:14
     t.method("LowestMuHadEnergy", [](G4EmParameters const& a)->G4double { return a.LowestMuHadEnergy(); }, jlcxx::arg("this"));
     t.method("LowestMuHadEnergy", [](G4EmParameters const* a)->G4double { return a->LowestMuHadEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLowestTripletEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLowestTripletEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:256:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:265:10
     t.method("SetLowestTripletEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetLowestTripletEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLowestTripletEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetLowestTripletEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::LowestTripletEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::LowestTripletEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:257:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:266:14
     t.method("LowestTripletEnergy", [](G4EmParameters const& a)->G4double { return a.LowestTripletEnergy(); }, jlcxx::arg("this"));
     t.method("LowestTripletEnergy", [](G4EmParameters const* a)->G4double { return a->LowestTripletEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLinearLossLimit(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLinearLossLimit(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:259:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:268:10
     t.method("SetLinearLossLimit", [](G4EmParameters& a, G4double arg0)->void { a.SetLinearLossLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLinearLossLimit", [](G4EmParameters* a, G4double arg0)->void { a->SetLinearLossLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::LinearLossLimit() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::LinearLossLimit()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:260:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:269:14
     t.method("LinearLossLimit", [](G4EmParameters const& a)->G4double { return a.LinearLossLimit(); }, jlcxx::arg("this"));
     t.method("LinearLossLimit", [](G4EmParameters const* a)->G4double { return a->LinearLossLimit(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetBremsstrahlungTh(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetBremsstrahlungTh(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:262:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:271:10
     t.method("SetBremsstrahlungTh", [](G4EmParameters& a, G4double arg0)->void { a.SetBremsstrahlungTh(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetBremsstrahlungTh", [](G4EmParameters* a, G4double arg0)->void { a->SetBremsstrahlungTh(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::BremsstrahlungTh() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::BremsstrahlungTh()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:263:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:272:14
     t.method("BremsstrahlungTh", [](G4EmParameters const& a)->G4double { return a.BremsstrahlungTh(); }, jlcxx::arg("this"));
     t.method("BremsstrahlungTh", [](G4EmParameters const* a)->G4double { return a->BremsstrahlungTh(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMuHadBremsstrahlungTh(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMuHadBremsstrahlungTh(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:264:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:273:10
     t.method("SetMuHadBremsstrahlungTh", [](G4EmParameters& a, G4double arg0)->void { a.SetMuHadBremsstrahlungTh(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMuHadBremsstrahlungTh", [](G4EmParameters* a, G4double arg0)->void { a->SetMuHadBremsstrahlungTh(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MuHadBremsstrahlungTh() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MuHadBremsstrahlungTh()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:265:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:274:14
     t.method("MuHadBremsstrahlungTh", [](G4EmParameters const& a)->G4double { return a.MuHadBremsstrahlungTh(); }, jlcxx::arg("this"));
     t.method("MuHadBremsstrahlungTh", [](G4EmParameters const* a)->G4double { return a->MuHadBremsstrahlungTh(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLambdaFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLambdaFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:267:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:276:10
     t.method("SetLambdaFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetLambdaFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetLambdaFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetLambdaFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::LambdaFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::LambdaFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:268:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:277:14
     t.method("LambdaFactor", [](G4EmParameters const& a)->G4double { return a.LambdaFactor(); }, jlcxx::arg("this"));
     t.method("LambdaFactor", [](G4EmParameters const* a)->G4double { return a->LambdaFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetFactorForAngleLimit(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetFactorForAngleLimit(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:270:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:279:10
     t.method("SetFactorForAngleLimit", [](G4EmParameters& a, G4double arg0)->void { a.SetFactorForAngleLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetFactorForAngleLimit", [](G4EmParameters* a, G4double arg0)->void { a->SetFactorForAngleLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::FactorForAngleLimit() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::FactorForAngleLimit()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:271:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:280:14
     t.method("FactorForAngleLimit", [](G4EmParameters const& a)->G4double { return a.FactorForAngleLimit(); }, jlcxx::arg("this"));
     t.method("FactorForAngleLimit", [](G4EmParameters const* a)->G4double { return a->FactorForAngleLimit(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscThetaLimit(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscThetaLimit(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:273:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:282:10
     t.method("SetMscThetaLimit", [](G4EmParameters& a, G4double arg0)->void { a.SetMscThetaLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscThetaLimit", [](G4EmParameters* a, G4double arg0)->void { a->SetMscThetaLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscThetaLimit() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscThetaLimit()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:274:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:283:14
     t.method("MscThetaLimit", [](G4EmParameters const& a)->G4double { return a.MscThetaLimit(); }, jlcxx::arg("this"));
     t.method("MscThetaLimit", [](G4EmParameters const* a)->G4double { return a->MscThetaLimit(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscEnergyLimit(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscEnergyLimit(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:276:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:285:10
     t.method("SetMscEnergyLimit", [](G4EmParameters& a, G4double arg0)->void { a.SetMscEnergyLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscEnergyLimit", [](G4EmParameters* a, G4double arg0)->void { a->SetMscEnergyLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscEnergyLimit() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscEnergyLimit()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:277:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:286:14
     t.method("MscEnergyLimit", [](G4EmParameters const& a)->G4double { return a.MscEnergyLimit(); }, jlcxx::arg("this"));
     t.method("MscEnergyLimit", [](G4EmParameters const* a)->G4double { return a->MscEnergyLimit(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscRangeFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscRangeFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:279:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:288:10
     t.method("SetMscRangeFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetMscRangeFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscRangeFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetMscRangeFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscRangeFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscRangeFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:280:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:289:14
     t.method("MscRangeFactor", [](G4EmParameters const& a)->G4double { return a.MscRangeFactor(); }, jlcxx::arg("this"));
     t.method("MscRangeFactor", [](G4EmParameters const* a)->G4double { return a->MscRangeFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscMuHadRangeFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscMuHadRangeFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:282:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:291:10
     t.method("SetMscMuHadRangeFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetMscMuHadRangeFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscMuHadRangeFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetMscMuHadRangeFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscMuHadRangeFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscMuHadRangeFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:283:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:292:14
     t.method("MscMuHadRangeFactor", [](G4EmParameters const& a)->G4double { return a.MscMuHadRangeFactor(); }, jlcxx::arg("this"));
     t.method("MscMuHadRangeFactor", [](G4EmParameters const* a)->G4double { return a->MscMuHadRangeFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscGeomFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscGeomFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:285:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:294:10
     t.method("SetMscGeomFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetMscGeomFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscGeomFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetMscGeomFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscGeomFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscGeomFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:286:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:295:14
     t.method("MscGeomFactor", [](G4EmParameters const& a)->G4double { return a.MscGeomFactor(); }, jlcxx::arg("this"));
     t.method("MscGeomFactor", [](G4EmParameters const* a)->G4double { return a->MscGeomFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscSafetyFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscSafetyFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:288:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:297:10
     t.method("SetMscSafetyFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetMscSafetyFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscSafetyFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetMscSafetyFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscSafetyFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscSafetyFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:289:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:298:14
     t.method("MscSafetyFactor", [](G4EmParameters const& a)->G4double { return a.MscSafetyFactor(); }, jlcxx::arg("this"));
     t.method("MscSafetyFactor", [](G4EmParameters const* a)->G4double { return a->MscSafetyFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscLambdaLimit(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscLambdaLimit(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:291:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:300:10
     t.method("SetMscLambdaLimit", [](G4EmParameters& a, G4double arg0)->void { a.SetMscLambdaLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscLambdaLimit", [](G4EmParameters* a, G4double arg0)->void { a->SetMscLambdaLimit(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscLambdaLimit() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscLambdaLimit()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:292:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:301:14
     t.method("MscLambdaLimit", [](G4EmParameters const& a)->G4double { return a.MscLambdaLimit(); }, jlcxx::arg("this"));
     t.method("MscLambdaLimit", [](G4EmParameters const* a)->G4double { return a->MscLambdaLimit(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscSkin(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscSkin(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:294:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:303:10
     t.method("SetMscSkin", [](G4EmParameters& a, G4double arg0)->void { a.SetMscSkin(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscSkin", [](G4EmParameters* a, G4double arg0)->void { a->SetMscSkin(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MscSkin() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MscSkin()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:295:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:304:14
     t.method("MscSkin", [](G4EmParameters const& a)->G4double { return a.MscSkin(); }, jlcxx::arg("this"));
     t.method("MscSkin", [](G4EmParameters const* a)->G4double { return a->MscSkin(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetScreeningFactor(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetScreeningFactor(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:297:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:306:10
     t.method("SetScreeningFactor", [](G4EmParameters& a, G4double arg0)->void { a.SetScreeningFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetScreeningFactor", [](G4EmParameters* a, G4double arg0)->void { a->SetScreeningFactor(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::ScreeningFactor() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::ScreeningFactor()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:298:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:307:14
     t.method("ScreeningFactor", [](G4EmParameters const& a)->G4double { return a.ScreeningFactor(); }, jlcxx::arg("this"));
     t.method("ScreeningFactor", [](G4EmParameters const* a)->G4double { return a->ScreeningFactor(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxNIELEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMaxNIELEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:300:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:309:10
     t.method("SetMaxNIELEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxNIELEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMaxNIELEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxNIELEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxNIELEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MaxNIELEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:301:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:310:14
     t.method("MaxNIELEnergy", [](G4EmParameters const& a)->G4double { return a.MaxNIELEnergy(); }, jlcxx::arg("this"));
     t.method("MaxNIELEnergy", [](G4EmParameters const* a)->G4double { return a->MaxNIELEnergy(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxEnergyFor5DMuPair(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMaxEnergyFor5DMuPair(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:303:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:312:10
     t.method("SetMaxEnergyFor5DMuPair", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxEnergyFor5DMuPair(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMaxEnergyFor5DMuPair", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxEnergyFor5DMuPair(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxEnergyFor5DMuPair() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MaxEnergyFor5DMuPair()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:304:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:313:14
     t.method("MaxEnergyFor5DMuPair", [](G4EmParameters const& a)->G4double { return a.MaxEnergyFor5DMuPair(); }, jlcxx::arg("this"));
     t.method("MaxEnergyFor5DMuPair", [](G4EmParameters const* a)->G4double { return a->MaxEnergyFor5DMuPair(); }, jlcxx::arg("this"));
 
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMinDNAElectronEnergy(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetMinDNAElectronEnergy(G4double)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:315:10
+    t.method("SetMinDNAElectronEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMinDNAElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetMinDNAElectronEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMinDNAElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MinDNAElectronEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4EmParameters::MinDNAElectronEnergy()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:316:14
+    t.method("MinDNAElectronEnergy", [](G4EmParameters const& a)->G4double { return a.MinDNAElectronEnergy(); }, jlcxx::arg("this"));
+    t.method("MinDNAElectronEnergy", [](G4EmParameters const* a)->G4double { return a->MinDNAElectronEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMinDNAProtonEnergy(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetMinDNAProtonEnergy(G4double)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:318:10
+    t.method("SetMinDNAProtonEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMinDNAProtonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetMinDNAProtonEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMinDNAProtonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MinDNAProtonEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4EmParameters::MinDNAProtonEnergy()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:319:14
+    t.method("MinDNAProtonEnergy", [](G4EmParameters const& a)->G4double { return a.MinDNAProtonEnergy(); }, jlcxx::arg("this"));
+    t.method("MinDNAProtonEnergy", [](G4EmParameters const* a)->G4double { return a->MinDNAProtonEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMinDNAIonEnergy(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetMinDNAIonEnergy(G4double)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:321:10
+    t.method("SetMinDNAIonEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMinDNAIonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetMinDNAIonEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMinDNAIonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MinDNAIonEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4EmParameters::MinDNAIonEnergy()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:322:14
+    t.method("MinDNAIonEnergy", [](G4EmParameters const& a)->G4double { return a.MinDNAIonEnergy(); }, jlcxx::arg("this"));
+    t.method("MinDNAIonEnergy", [](G4EmParameters const* a)->G4double { return a->MinDNAIonEnergy(); }, jlcxx::arg("this"));
+
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxDNAElectronEnergy(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMaxDNAElectronEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:306:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:324:10
     t.method("SetMaxDNAElectronEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxDNAElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMaxDNAElectronEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxDNAElectronEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxDNAElectronEnergy() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::MaxDNAElectronEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:307:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:325:14
     t.method("MaxDNAElectronEnergy", [](G4EmParameters const& a)->G4double { return a.MaxDNAElectronEnergy(); }, jlcxx::arg("this"));
     t.method("MaxDNAElectronEnergy", [](G4EmParameters const* a)->G4double { return a->MaxDNAElectronEnergy(); }, jlcxx::arg("this"));
 
-    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxDNAIonEnergy(G4double) (" __HERE__ ")");
-    // signature to use in the veto list: void G4EmParameters::SetMaxDNAIonEnergy(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:309:8
-    t.method("SetMaxDNAIonEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxDNAIonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
-    t.method("SetMaxDNAIonEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxDNAIonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxDNAProtonEnergy(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetMaxDNAProtonEnergy(G4double)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:327:10
+    t.method("SetMaxDNAProtonEnergy", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxDNAProtonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetMaxDNAProtonEnergy", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxDNAProtonEnergy(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
-    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxDNAIonEnergy() (" __HERE__ ")");
-    // signature to use in the veto list: G4double G4EmParameters::MaxDNAIonEnergy()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:310:12
-    t.method("MaxDNAIonEnergy", [](G4EmParameters const& a)->G4double { return a.MaxDNAIonEnergy(); }, jlcxx::arg("this"));
-    t.method("MaxDNAIonEnergy", [](G4EmParameters const* a)->G4double { return a->MaxDNAIonEnergy(); }, jlcxx::arg("this"));
+    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxDNAProtonEnergy() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4EmParameters::MaxDNAProtonEnergy()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:328:14
+    t.method("MaxDNAProtonEnergy", [](G4EmParameters const& a)->G4double { return a.MaxDNAProtonEnergy(); }, jlcxx::arg("this"));
+    t.method("MaxDNAProtonEnergy", [](G4EmParameters const* a)->G4double { return a->MaxDNAProtonEnergy(); }, jlcxx::arg("this"));
+
+    DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMaxDNAIonEnergyPerNucleon(G4double) (" __HERE__ ")");
+    // signature to use in the veto list: void G4EmParameters::SetMaxDNAIonEnergyPerNucleon(G4double)
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:330:10
+    t.method("SetMaxDNAIonEnergyPerNucleon", [](G4EmParameters& a, G4double arg0)->void { a.SetMaxDNAIonEnergyPerNucleon(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+    t.method("SetMaxDNAIonEnergyPerNucleon", [](G4EmParameters* a, G4double arg0)->void { a->SetMaxDNAIonEnergyPerNucleon(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
+
+    DEBUG_MSG("Adding wrapper for G4double G4EmParameters::MaxDNAIonEnergyPerNucleon() (" __HERE__ ")");
+    // signature to use in the veto list: G4double G4EmParameters::MaxDNAIonEnergyPerNucleon()
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:331:14
+    t.method("MaxDNAIonEnergyPerNucleon", [](G4EmParameters const& a)->G4double { return a.MaxDNAIonEnergyPerNucleon(); }, jlcxx::arg("this"));
+    t.method("MaxDNAIonEnergyPerNucleon", [](G4EmParameters const* a)->G4double { return a->MaxDNAIonEnergyPerNucleon(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetStepFunction(G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetStepFunction(G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:312:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:333:10
     t.method("SetStepFunction", [](G4EmParameters& a, G4double arg0, G4double arg1)->void { a.SetStepFunction(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
     t.method("SetStepFunction", [](G4EmParameters* a, G4double arg0, G4double arg1)->void { a->SetStepFunction(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetStepFunctionMuHad(G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetStepFunctionMuHad(G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:313:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:334:10
     t.method("SetStepFunctionMuHad", [](G4EmParameters& a, G4double arg0, G4double arg1)->void { a.SetStepFunctionMuHad(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
     t.method("SetStepFunctionMuHad", [](G4EmParameters* a, G4double arg0, G4double arg1)->void { a->SetStepFunctionMuHad(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetStepFunctionLightIons(G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetStepFunctionLightIons(G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:314:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:335:10
     t.method("SetStepFunctionLightIons", [](G4EmParameters& a, G4double arg0, G4double arg1)->void { a.SetStepFunctionLightIons(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
     t.method("SetStepFunctionLightIons", [](G4EmParameters* a, G4double arg0, G4double arg1)->void { a->SetStepFunctionLightIons(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetStepFunctionIons(G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetStepFunctionIons(G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:315:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:336:10
     t.method("SetStepFunctionIons", [](G4EmParameters& a, G4double arg0, G4double arg1)->void { a.SetStepFunctionIons(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
     t.method("SetStepFunctionIons", [](G4EmParameters* a, G4double arg0, G4double arg1)->void { a->SetStepFunctionIons(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("v2"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDirectionalSplittingRadius(G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDirectionalSplittingRadius(G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:318:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:339:10
     t.method("SetDirectionalSplittingRadius", [](G4EmParameters& a, G4double arg0)->void { a.SetDirectionalSplittingRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("r"));
     t.method("SetDirectionalSplittingRadius", [](G4EmParameters* a, G4double arg0)->void { a->SetDirectionalSplittingRadius(arg0); }, jlcxx::arg("this"), jlcxx::arg("r"));
 
     DEBUG_MSG("Adding wrapper for G4double G4EmParameters::GetDirectionalSplittingRadius() (" __HERE__ ")");
     // signature to use in the veto list: G4double G4EmParameters::GetDirectionalSplittingRadius()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:319:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:340:14
     t.method("GetDirectionalSplittingRadius", [](G4EmParameters& a)->G4double { return a.GetDirectionalSplittingRadius(); }, jlcxx::arg("this"));
     t.method("GetDirectionalSplittingRadius", [](G4EmParameters* a)->G4double { return a->GetDirectionalSplittingRadius(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDirectionalSplittingTarget(const G4ThreeVector &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDirectionalSplittingTarget(const G4ThreeVector &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:321:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:342:10
     t.method("SetDirectionalSplittingTarget", [](G4EmParameters& a, const G4ThreeVector & arg0)->void { a.SetDirectionalSplittingTarget(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
     t.method("SetDirectionalSplittingTarget", [](G4EmParameters* a, const G4ThreeVector & arg0)->void { a->SetDirectionalSplittingTarget(arg0); }, jlcxx::arg("this"), jlcxx::arg("v"));
 
     DEBUG_MSG("Adding wrapper for G4ThreeVector G4EmParameters::GetDirectionalSplittingTarget() (" __HERE__ ")");
     // signature to use in the veto list: G4ThreeVector G4EmParameters::GetDirectionalSplittingTarget()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:322:17
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:343:19
     t.method("GetDirectionalSplittingTarget", [](G4EmParameters const& a)->G4ThreeVector { return a.GetDirectionalSplittingTarget(); }, jlcxx::arg("this"));
     t.method("GetDirectionalSplittingTarget", [](G4EmParameters const* a)->G4ThreeVector { return a->GetDirectionalSplittingTarget(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetNumberOfBinsPerDecade(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetNumberOfBinsPerDecade(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:326:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:347:10
     t.method("SetNumberOfBinsPerDecade", [](G4EmParameters& a, G4int arg0)->void { a.SetNumberOfBinsPerDecade(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetNumberOfBinsPerDecade", [](G4EmParameters* a, G4int arg0)->void { a->SetNumberOfBinsPerDecade(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::NumberOfBinsPerDecade() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::NumberOfBinsPerDecade()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:327:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:348:11
     t.method("NumberOfBinsPerDecade", [](G4EmParameters const& a)->G4int { return a.NumberOfBinsPerDecade(); }, jlcxx::arg("this"));
     t.method("NumberOfBinsPerDecade", [](G4EmParameters const* a)->G4int { return a->NumberOfBinsPerDecade(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::NumberOfBins() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::NumberOfBins()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:328:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:349:11
     t.method("NumberOfBins", [](G4EmParameters const& a)->G4int { return a.NumberOfBins(); }, jlcxx::arg("this"));
     t.method("NumberOfBins", [](G4EmParameters const* a)->G4int { return a->NumberOfBins(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetVerbose(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetVerbose(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:330:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:351:10
     t.method("SetVerbose", [](G4EmParameters& a, G4int arg0)->void { a.SetVerbose(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetVerbose", [](G4EmParameters* a, G4int arg0)->void { a->SetVerbose(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::Verbose() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::Verbose()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:331:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:352:11
     t.method("Verbose", [](G4EmParameters const& a)->G4int { return a.Verbose(); }, jlcxx::arg("this"));
     t.method("Verbose", [](G4EmParameters const* a)->G4int { return a->Verbose(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetWorkerVerbose(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetWorkerVerbose(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:333:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:355:10
     t.method("SetWorkerVerbose", [](G4EmParameters& a, G4int arg0)->void { a.SetWorkerVerbose(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetWorkerVerbose", [](G4EmParameters* a, G4int arg0)->void { a->SetWorkerVerbose(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::WorkerVerbose() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::WorkerVerbose()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:334:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:356:11
     t.method("WorkerVerbose", [](G4EmParameters const& a)->G4int { return a.WorkerVerbose(); }, jlcxx::arg("this"));
     t.method("WorkerVerbose", [](G4EmParameters const* a)->G4int { return a->WorkerVerbose(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetNumberForFreeVector(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetNumberForFreeVector(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:336:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:358:10
     t.method("SetNumberForFreeVector", [](G4EmParameters& a, G4int arg0)->void { a.SetNumberForFreeVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetNumberForFreeVector", [](G4EmParameters* a, G4int arg0)->void { a->SetNumberForFreeVector(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::NumberForFreeVector() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::NumberForFreeVector()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:337:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:359:11
     t.method("NumberForFreeVector", [](G4EmParameters const& a)->G4int { return a.NumberForFreeVector(); }, jlcxx::arg("this"));
     t.method("NumberForFreeVector", [](G4EmParameters const* a)->G4int { return a->NumberForFreeVector(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetTransportationWithMsc(G4TransportationWithMscType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetTransportationWithMsc(G4TransportationWithMscType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:339:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:361:10
     t.method("SetTransportationWithMsc", [](G4EmParameters& a, G4TransportationWithMscType arg0)->void { a.SetTransportationWithMsc(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetTransportationWithMsc", [](G4EmParameters* a, G4TransportationWithMscType arg0)->void { a->SetTransportationWithMsc(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4TransportationWithMscType G4EmParameters::TransportationWithMsc() (" __HERE__ ")");
     // signature to use in the veto list: G4TransportationWithMscType G4EmParameters::TransportationWithMsc()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:340:31
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:362:33
     t.method("TransportationWithMsc", [](G4EmParameters const& a)->G4TransportationWithMscType { return a.TransportationWithMsc(); }, jlcxx::arg("this"));
     t.method("TransportationWithMsc", [](G4EmParameters const* a)->G4TransportationWithMscType { return a->TransportationWithMsc(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscStepLimitType(G4MscStepLimitType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscStepLimitType(G4MscStepLimitType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:342:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:364:10
     t.method("SetMscStepLimitType", [](G4EmParameters& a, G4MscStepLimitType arg0)->void { a.SetMscStepLimitType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscStepLimitType", [](G4EmParameters* a, G4MscStepLimitType arg0)->void { a->SetMscStepLimitType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4MscStepLimitType G4EmParameters::MscStepLimitType() (" __HERE__ ")");
     // signature to use in the veto list: G4MscStepLimitType G4EmParameters::MscStepLimitType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:343:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:365:24
     t.method("MscStepLimitType", [](G4EmParameters const& a)->G4MscStepLimitType { return a.MscStepLimitType(); }, jlcxx::arg("this"));
     t.method("MscStepLimitType", [](G4EmParameters const* a)->G4MscStepLimitType { return a->MscStepLimitType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetMscMuHadStepLimitType(G4MscStepLimitType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetMscMuHadStepLimitType(G4MscStepLimitType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:345:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:367:10
     t.method("SetMscMuHadStepLimitType", [](G4EmParameters& a, G4MscStepLimitType arg0)->void { a.SetMscMuHadStepLimitType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetMscMuHadStepLimitType", [](G4EmParameters* a, G4MscStepLimitType arg0)->void { a->SetMscMuHadStepLimitType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4MscStepLimitType G4EmParameters::MscMuHadStepLimitType() (" __HERE__ ")");
     // signature to use in the veto list: G4MscStepLimitType G4EmParameters::MscMuHadStepLimitType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:346:22
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:368:24
     t.method("MscMuHadStepLimitType", [](G4EmParameters const& a)->G4MscStepLimitType { return a.MscMuHadStepLimitType(); }, jlcxx::arg("this"));
     t.method("MscMuHadStepLimitType", [](G4EmParameters const* a)->G4MscStepLimitType { return a->MscMuHadStepLimitType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetSingleScatteringType(G4eSingleScatteringType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetSingleScatteringType(G4eSingleScatteringType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:348:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:370:10
     t.method("SetSingleScatteringType", [](G4EmParameters& a, G4eSingleScatteringType arg0)->void { a.SetSingleScatteringType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetSingleScatteringType", [](G4EmParameters* a, G4eSingleScatteringType arg0)->void { a->SetSingleScatteringType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4eSingleScatteringType G4EmParameters::SingleScatteringType() (" __HERE__ ")");
     // signature to use in the veto list: G4eSingleScatteringType G4EmParameters::SingleScatteringType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:349:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:371:29
     t.method("SingleScatteringType", [](G4EmParameters const& a)->G4eSingleScatteringType { return a.SingleScatteringType(); }, jlcxx::arg("this"));
     t.method("SingleScatteringType", [](G4EmParameters const* a)->G4eSingleScatteringType { return a->SingleScatteringType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetNuclearFormfactorType(G4NuclearFormfactorType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetNuclearFormfactorType(G4NuclearFormfactorType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:351:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:373:10
     t.method("SetNuclearFormfactorType", [](G4EmParameters& a, G4NuclearFormfactorType arg0)->void { a.SetNuclearFormfactorType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetNuclearFormfactorType", [](G4EmParameters* a, G4NuclearFormfactorType arg0)->void { a->SetNuclearFormfactorType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4NuclearFormfactorType G4EmParameters::NuclearFormfactorType() (" __HERE__ ")");
     // signature to use in the veto list: G4NuclearFormfactorType G4EmParameters::NuclearFormfactorType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:352:27
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:374:29
     t.method("NuclearFormfactorType", [](G4EmParameters const& a)->G4NuclearFormfactorType { return a.NuclearFormfactorType(); }, jlcxx::arg("this"));
     t.method("NuclearFormfactorType", [](G4EmParameters const* a)->G4NuclearFormfactorType { return a->NuclearFormfactorType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDNAeSolvationSubType(G4DNAModelSubType) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDNAeSolvationSubType(G4DNAModelSubType)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:354:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:376:10
     t.method("SetDNAeSolvationSubType", [](G4EmParameters& a, G4DNAModelSubType arg0)->void { a.SetDNAeSolvationSubType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetDNAeSolvationSubType", [](G4EmParameters* a, G4DNAModelSubType arg0)->void { a->SetDNAeSolvationSubType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4DNAModelSubType G4EmParameters::DNAeSolvationSubType() (" __HERE__ ")");
     // signature to use in the veto list: G4DNAModelSubType G4EmParameters::DNAeSolvationSubType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:355:21
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:377:23
     t.method("DNAeSolvationSubType", [](G4EmParameters const& a)->G4DNAModelSubType { return a.DNAeSolvationSubType(); }, jlcxx::arg("this"));
     t.method("DNAeSolvationSubType", [](G4EmParameters const* a)->G4DNAModelSubType { return a->DNAeSolvationSubType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetTimeStepModel(const G4ChemTimeStepModel &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetTimeStepModel(const G4ChemTimeStepModel &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:358:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:380:10
     t.method("SetTimeStepModel", [](G4EmParameters& a, const G4ChemTimeStepModel & arg0)->void { a.SetTimeStepModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("model"));
     t.method("SetTimeStepModel", [](G4EmParameters* a, const G4ChemTimeStepModel & arg0)->void { a->SetTimeStepModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("model"));
 
     DEBUG_MSG("Adding wrapper for G4ChemTimeStepModel G4EmParameters::GetTimeStepModel() (" __HERE__ ")");
     // signature to use in the veto list: G4ChemTimeStepModel G4EmParameters::GetTimeStepModel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:359:23
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:381:25
     t.method("GetTimeStepModel", [](G4EmParameters const& a)->G4ChemTimeStepModel { return a.GetTimeStepModel(); }, jlcxx::arg("this"));
     t.method("GetTimeStepModel", [](G4EmParameters const* a)->G4ChemTimeStepModel { return a->GetTimeStepModel(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetConversionType(G4int) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetConversionType(G4int)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:361:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:383:10
     t.method("SetConversionType", [](G4EmParameters& a, G4int arg0)->void { a.SetConversionType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
     t.method("SetConversionType", [](G4EmParameters* a, G4int arg0)->void { a->SetConversionType(arg0); }, jlcxx::arg("this"), jlcxx::arg("val"));
 
     DEBUG_MSG("Adding wrapper for G4int G4EmParameters::GetConversionType() (" __HERE__ ")");
     // signature to use in the veto list: G4int G4EmParameters::GetConversionType()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:362:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:384:11
     t.method("GetConversionType", [](G4EmParameters const& a)->G4int { return a.GetConversionType(); }, jlcxx::arg("this"));
     t.method("GetConversionType", [](G4EmParameters const* a)->G4int { return a->GetConversionType(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetPIXECrossSectionModel(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetPIXECrossSectionModel(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:365:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:387:10
     t.method("SetPIXECrossSectionModel", [](G4EmParameters& a, const G4String & arg0)->void { a.SetPIXECrossSectionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetPIXECrossSectionModel", [](G4EmParameters* a, const G4String & arg0)->void { a->SetPIXECrossSectionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4EmParameters::PIXECrossSectionModel() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4EmParameters::PIXECrossSectionModel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:366:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:388:21
     t.method("PIXECrossSectionModel", [](G4EmParameters& a)->const G4String & { return a.PIXECrossSectionModel(); }, jlcxx::arg("this"));
     t.method("PIXECrossSectionModel", [](G4EmParameters* a)->const G4String & { return a->PIXECrossSectionModel(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetPIXEElectronCrossSectionModel(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetPIXEElectronCrossSectionModel(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:368:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:390:10
     t.method("SetPIXEElectronCrossSectionModel", [](G4EmParameters& a, const G4String & arg0)->void { a.SetPIXEElectronCrossSectionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetPIXEElectronCrossSectionModel", [](G4EmParameters* a, const G4String & arg0)->void { a->SetPIXEElectronCrossSectionModel(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4EmParameters::PIXEElectronCrossSectionModel() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4EmParameters::PIXEElectronCrossSectionModel()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:369:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:391:21
     t.method("PIXEElectronCrossSectionModel", [](G4EmParameters& a)->const G4String & { return a.PIXEElectronCrossSectionModel(); }, jlcxx::arg("this"));
     t.method("PIXEElectronCrossSectionModel", [](G4EmParameters* a)->const G4String & { return a->PIXEElectronCrossSectionModel(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetLivermoreDataDir(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetLivermoreDataDir(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:371:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:393:10
     t.method("SetLivermoreDataDir", [](G4EmParameters& a, const G4String & arg0)->void { a.SetLivermoreDataDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetLivermoreDataDir", [](G4EmParameters* a, const G4String & arg0)->void { a->SetLivermoreDataDir(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4EmParameters::LivermoreDataDir() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4EmParameters::LivermoreDataDir()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:372:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:394:21
     t.method("LivermoreDataDir", [](G4EmParameters& a)->const G4String & { return a.LivermoreDataDir(); }, jlcxx::arg("this"));
     t.method("LivermoreDataDir", [](G4EmParameters* a)->const G4String & { return a->LivermoreDataDir(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::AddPAIModel(const G4String &, const G4String &, const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::AddPAIModel(const G4String &, const G4String &, const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:375:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:397:10
     t.method("AddPAIModel", [](G4EmParameters& a, const G4String & arg0, const G4String & arg1, const G4String & arg2)->void { a.AddPAIModel(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("particle"), jlcxx::arg("region"), jlcxx::arg("type"));
     t.method("AddPAIModel", [](G4EmParameters* a, const G4String & arg0, const G4String & arg1, const G4String & arg2)->void { a->AddPAIModel(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("particle"), jlcxx::arg("region"), jlcxx::arg("type"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::ParticlesPAI() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::ParticlesPAI()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:378:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:398:34
     t.method("ParticlesPAI", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.ParticlesPAI(); }, jlcxx::arg("this"));
     t.method("ParticlesPAI", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->ParticlesPAI(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::RegionsPAI() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::RegionsPAI()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:379:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:399:34
     t.method("RegionsPAI", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.RegionsPAI(); }, jlcxx::arg("this"));
     t.method("RegionsPAI", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->RegionsPAI(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::TypesPAI() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::TypesPAI()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:380:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:400:34
     t.method("TypesPAI", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.TypesPAI(); }, jlcxx::arg("this"));
     t.method("TypesPAI", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->TypesPAI(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::AddMicroElec(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::AddMicroElec(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:382:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:402:10
     t.method("AddMicroElec", [](G4EmParameters& a, const G4String & arg0)->void { a.AddMicroElec(arg0); }, jlcxx::arg("this"), jlcxx::arg("region"));
     t.method("AddMicroElec", [](G4EmParameters* a, const G4String & arg0)->void { a->AddMicroElec(arg0); }, jlcxx::arg("this"), jlcxx::arg("region"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::RegionsMicroElec() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::RegionsMicroElec()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:383:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:403:34
     t.method("RegionsMicroElec", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.RegionsMicroElec(); }, jlcxx::arg("this"));
     t.method("RegionsMicroElec", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->RegionsMicroElec(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::AddDNA(const G4String &, const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::AddDNA(const G4String &, const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:385:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:405:10
     t.method("AddDNA", [](G4EmParameters& a, const G4String & arg0, const G4String & arg1)->void { a.AddDNA(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("type"));
     t.method("AddDNA", [](G4EmParameters* a, const G4String & arg0, const G4String & arg1)->void { a->AddDNA(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("type"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::RegionsDNA() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::RegionsDNA()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:386:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:406:34
     t.method("RegionsDNA", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.RegionsDNA(); }, jlcxx::arg("this"));
     t.method("RegionsDNA", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->RegionsDNA(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::TypesDNA() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::TypesDNA()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:387:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:407:34
     t.method("TypesDNA", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.TypesDNA(); }, jlcxx::arg("this"));
     t.method("TypesDNA", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->TypesDNA(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::AddPhysics(const G4String &, const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::AddPhysics(const G4String &, const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:389:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:409:10
     t.method("AddPhysics", [](G4EmParameters& a, const G4String & arg0, const G4String & arg1)->void { a.AddPhysics(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("type"));
     t.method("AddPhysics", [](G4EmParameters* a, const G4String & arg0, const G4String & arg1)->void { a->AddPhysics(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("type"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::RegionsPhysics() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::RegionsPhysics()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:390:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:410:34
     t.method("RegionsPhysics", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.RegionsPhysics(); }, jlcxx::arg("this"));
     t.method("RegionsPhysics", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->RegionsPhysics(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for const std::vector<G4String> & G4EmParameters::TypesPhysics() (" __HERE__ ")");
     // signature to use in the veto list: const std::vector<G4String> & G4EmParameters::TypesPhysics()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:391:32
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:411:34
     t.method("TypesPhysics", [](G4EmParameters const& a)->const std::vector<G4String> & { return a.TypesPhysics(); }, jlcxx::arg("this"));
     t.method("TypesPhysics", [](G4EmParameters const* a)->const std::vector<G4String> & { return a->TypesPhysics(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetSubCutRegion(const G4String &) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetSubCutRegion(const G4String &)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:393:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:413:10
     t.method("SetSubCutRegion", [](G4EmParameters& a)->void { a.SetSubCutRegion(); }, jlcxx::arg("this"), jlcxx::arg("region"));
     t.method("SetSubCutRegion", [](G4EmParameters& a, const G4String & arg0)->void { a.SetSubCutRegion(arg0); }, jlcxx::arg("this"), jlcxx::arg("region"));
     t.method("SetSubCutRegion", [](G4EmParameters* a)->void { a->SetSubCutRegion(); }, jlcxx::arg("this"), jlcxx::arg("region"));
@@ -1126,55 +1198,55 @@ struct JlG4EmParameters: public Wrapper {
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetDeexActiveRegion(const G4String &, G4bool, G4bool, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetDeexActiveRegion(const G4String &, G4bool, G4bool, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:395:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:415:10
     t.method("SetDeexActiveRegion", [](G4EmParameters& a, const G4String & arg0, G4bool arg1, G4bool arg2, G4bool arg3)->void { a.SetDeexActiveRegion(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("fdeex"), jlcxx::arg("fauger"), jlcxx::arg("fpixe"));
     t.method("SetDeexActiveRegion", [](G4EmParameters* a, const G4String & arg0, G4bool arg1, G4bool arg2, G4bool arg3)->void { a->SetDeexActiveRegion(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("region"), jlcxx::arg("fdeex"), jlcxx::arg("fauger"), jlcxx::arg("fpixe"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetProcessBiasingFactor(const G4String &, G4double, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetProcessBiasingFactor(const G4String &, G4double, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:398:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:417:10
     t.method("SetProcessBiasingFactor", [](G4EmParameters& a, const G4String & arg0, G4double arg1, G4bool arg2)->void { a.SetProcessBiasingFactor(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("procname"), jlcxx::arg("val"), jlcxx::arg("wflag"));
     t.method("SetProcessBiasingFactor", [](G4EmParameters* a, const G4String & arg0, G4double arg1, G4bool arg2)->void { a->SetProcessBiasingFactor(arg0, arg1, arg2); }, jlcxx::arg("this"), jlcxx::arg("procname"), jlcxx::arg("val"), jlcxx::arg("wflag"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::ActivateForcedInteraction(const G4String &, const G4String &, G4double, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::ActivateForcedInteraction(const G4String &, const G4String &, G4double, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:401:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:419:10
     t.method("ActivateForcedInteraction", [](G4EmParameters& a, const G4String & arg0, const G4String & arg1, G4double arg2, G4bool arg3)->void { a.ActivateForcedInteraction(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("procname"), jlcxx::arg("region"), jlcxx::arg("length"), jlcxx::arg("wflag"));
     t.method("ActivateForcedInteraction", [](G4EmParameters* a, const G4String & arg0, const G4String & arg1, G4double arg2, G4bool arg3)->void { a->ActivateForcedInteraction(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("procname"), jlcxx::arg("region"), jlcxx::arg("length"), jlcxx::arg("wflag"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::ActivateSecondaryBiasing(const G4String &, const G4String &, G4double, G4double) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::ActivateSecondaryBiasing(const G4String &, const G4String &, G4double, G4double)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:406:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:422:10
     t.method("ActivateSecondaryBiasing", [](G4EmParameters& a, const G4String & arg0, const G4String & arg1, G4double arg2, G4double arg3)->void { a.ActivateSecondaryBiasing(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("name"), jlcxx::arg("region"), jlcxx::arg("factor"), jlcxx::arg("energyLimit"));
     t.method("ActivateSecondaryBiasing", [](G4EmParameters* a, const G4String & arg0, const G4String & arg1, G4double arg2, G4double arg3)->void { a->ActivateSecondaryBiasing(arg0, arg1, arg2, arg3); }, jlcxx::arg("this"), jlcxx::arg("name"), jlcxx::arg("region"), jlcxx::arg("factor"), jlcxx::arg("energyLimit"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetEmSaturation(G4EmSaturation *) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetEmSaturation(G4EmSaturation *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:412:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:426:10
     t.method("SetEmSaturation", [](G4EmParameters& a, G4EmSaturation * arg0)->void { a.SetEmSaturation(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
     t.method("SetEmSaturation", [](G4EmParameters* a, G4EmSaturation * arg0)->void { a->SetEmSaturation(arg0); }, jlcxx::arg("this"), jlcxx::arg("arg0"));
 
     DEBUG_MSG("Adding wrapper for G4EmSaturation * G4EmParameters::GetEmSaturation() (" __HERE__ ")");
     // signature to use in the veto list: G4EmSaturation * G4EmParameters::GetEmSaturation()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:414:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:428:21
     t.method("GetEmSaturation", [](G4EmParameters& a)->G4EmSaturation * { return a.GetEmSaturation(); }, jlcxx::arg("this"));
     t.method("GetEmSaturation", [](G4EmParameters* a)->G4EmSaturation * { return a->GetEmSaturation(); }, jlcxx::arg("this"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::SetFluctuationsForRegion(const G4String &, G4bool) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::SetFluctuationsForRegion(const G4String &, G4bool)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:417:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:431:10
     t.method("SetFluctuationsForRegion", [](G4EmParameters& a, const G4String & arg0, G4bool arg1)->void { a.SetFluctuationsForRegion(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("regionName"), jlcxx::arg("flag"));
     t.method("SetFluctuationsForRegion", [](G4EmParameters* a, const G4String & arg0, G4bool arg1)->void { a->SetFluctuationsForRegion(arg0, arg1); }, jlcxx::arg("this"), jlcxx::arg("regionName"), jlcxx::arg("flag"));
 
     DEBUG_MSG("Adding wrapper for void G4EmParameters::DefineFluctuationFlags(std::vector<G4bool> *) (" __HERE__ ")");
     // signature to use in the veto list: void G4EmParameters::DefineFluctuationFlags(std::vector<G4bool> *)
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:423:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:437:10
     t.method("DefineFluctuationFlags", [](G4EmParameters& a, std::vector<G4bool> * arg0)->void { a.DefineFluctuationFlags(arg0); }, jlcxx::arg("this"), jlcxx::arg("theFluctFlags"));
     t.method("DefineFluctuationFlags", [](G4EmParameters* a, std::vector<G4bool> * arg0)->void { a->DefineFluctuationFlags(arg0); }, jlcxx::arg("this"), jlcxx::arg("theFluctFlags"));
 
     DEBUG_MSG("Adding wrapper for const G4String & G4EmParameters::GetDirLEDATA() (" __HERE__ ")");
     // signature to use in the veto list: const G4String & G4EmParameters::GetDirLEDATA()
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4EmParameters.hh:425:19
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4EmParameters.hh:439:21
     t.method("GetDirLEDATA", [](G4EmParameters const& a)->const G4String & { return a.GetDirLEDATA(); }, jlcxx::arg("this"));
     t.method("GetDirLEDATA", [](G4EmParameters const* a)->const G4String & { return a->GetDirLEDATA(); }, jlcxx::arg("this"));
   }

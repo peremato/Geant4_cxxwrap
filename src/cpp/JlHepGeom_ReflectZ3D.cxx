@@ -18,7 +18,7 @@ struct JlHepGeom_ReflectZ3D: public Wrapper {
 
   JlHepGeom_ReflectZ3D(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type HepGeom::ReflectZ3D (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Geometry/Transform3D.h:698:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Geometry/Transform3D.h:698:9
     jlcxx::TypeWrapper<HepGeom::ReflectZ3D>  t = jlModule.add_type<HepGeom::ReflectZ3D>("HepGeom!ReflectZ3D",
       jlcxx::julia_base_type<HepGeom::Reflect3D>());
     type_ = std::unique_ptr<jlcxx::TypeWrapper<HepGeom::ReflectZ3D>>(new jlcxx::TypeWrapper<HepGeom::ReflectZ3D>(jlModule, t));
@@ -30,7 +30,7 @@ struct JlHepGeom_ReflectZ3D: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void HepGeom::ReflectZ3D::ReflectZ3D(double) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/CLHEP/Geometry/Transform3D.h:702:5
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/CLHEP/Geometry/Transform3D.h:702:5
     t.constructor<double>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("z")    );
   }
 

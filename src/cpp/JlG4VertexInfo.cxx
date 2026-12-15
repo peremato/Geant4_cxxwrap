@@ -17,7 +17,7 @@ struct JlG4VertexInfo: public Wrapper {
 
   JlG4VertexInfo(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4VertexInfo (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:112:8
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:113:8
     jlcxx::TypeWrapper<G4VertexInfo>  t = jlModule.add_type<G4VertexInfo>("G4VertexInfo");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4VertexInfo>>(new jlcxx::TypeWrapper<G4VertexInfo>(jlModule, t));
   }
@@ -27,13 +27,13 @@ struct JlG4VertexInfo: public Wrapper {
     t.template constructor<>(/*finalize=*/jlcxx::finalize_policy::yes    );
 
     DEBUG_MSG("Adding id methods  to provide read access to the field id (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:114:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:115:11
     // signature to use in the veto list: G4VertexInfo::id
     t.method("id", [](const G4VertexInfo& a) -> G4int { return a.id; }, jlcxx::arg("this"));
     t.method("id", [](G4VertexInfo& a) -> G4int { return a.id; }, jlcxx::arg("this"));
     t.method("id", [](const G4VertexInfo* a) -> G4int { return a->id; }, jlcxx::arg("this"));
     t.method("id", [](G4VertexInfo* a) -> G4int { return a->id; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:114:9
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:115:11
     // signature to use in the veto list: G4VertexInfo::id
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding id! methods to provide write access to the field id (" __HERE__ ")");
@@ -43,13 +43,13 @@ struct JlG4VertexInfo: public Wrapper {
     t.method("id!", [](G4VertexInfo* a, G4int val) -> G4int { return a->id = val; }, jlcxx::arg("this"), jlcxx::arg("value"));
 
     DEBUG_MSG("Adding mag2 methods  to provide read access to the field mag2 (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:115:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:116:14
     // signature to use in the veto list: G4VertexInfo::mag2
     t.method("mag2", [](const G4VertexInfo& a) -> G4double { return a.mag2; }, jlcxx::arg("this"));
     t.method("mag2", [](G4VertexInfo& a) -> G4double { return a.mag2; }, jlcxx::arg("this"));
     t.method("mag2", [](const G4VertexInfo* a) -> G4double { return a->mag2; }, jlcxx::arg("this"));
     t.method("mag2", [](G4VertexInfo* a) -> G4double { return a->mag2; }, jlcxx::arg("this"));
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/G4TessellatedSolid.hh:115:12
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/G4TessellatedSolid.hh:116:14
     // signature to use in the veto list: G4VertexInfo::mag2
     // with ! suffix to veto the setter only.
     DEBUG_MSG("Adding mag2! methods to provide write access to the field mag2 (" __HERE__ ")");

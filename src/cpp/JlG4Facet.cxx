@@ -17,7 +17,7 @@ struct JlG4Facet: public Wrapper {
 
   JlG4Facet(jlcxx::Module& jlModule): Wrapper(jlModule){
     DEBUG_MSG("Adding wrapper for type G4Facet (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:216:7
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:216:7
     jlcxx::TypeWrapper<G4Facet>  t = jlModule.add_type<G4Facet>("G4Facet");
     type_ = std::unique_ptr<jlcxx::TypeWrapper<G4Facet>>(new jlcxx::TypeWrapper<G4Facet>(jlModule, t));
   }
@@ -28,7 +28,7 @@ struct JlG4Facet: public Wrapper {
 
 
     DEBUG_MSG("Adding wrapper for void G4Facet::G4Facet(G4int, G4int, G4int, G4int, G4int, G4int, G4int, G4int) (" __HERE__ ")");
-    // defined in /Users/mato/.julia/artifacts/dab13867e915d950a241b9408199c91b5ac55220/include/Geant4/HepPolyhedron.h:225:3
+    // defined in /Users/mato/.julia/artifacts/17fdb15d1329e3302e03442a637e40aa38e79e9e/include/Geant4/HepPolyhedron.h:225:3
     t.constructor<G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("v1")    );
     t.constructor<G4int, G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("f1")    );
     t.constructor<G4int, G4int, G4int>(/*finalize=*/jlcxx::finalize_policy::yes, jlcxx::arg("this"), jlcxx::arg("v1"), jlcxx::arg("f1"), jlcxx::arg("v2")    );
